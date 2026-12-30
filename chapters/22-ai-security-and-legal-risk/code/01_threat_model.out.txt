@@ -1,0 +1,8 @@
+                            text from   private   a way
+                            strangers   data      out
+answers from the handbook   -           -         -
+notes about a client        -           yes       -
+a summary of a mail         yes         -         -
+looks up who wrote          yes         yes       -
+answers mails alone         yes         yes       yes   ALL THREE
+opens links in mails        yes         yes       yes   ALL THREE

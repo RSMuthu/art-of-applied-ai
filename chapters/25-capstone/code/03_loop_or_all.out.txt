@@ -1,0 +1,13 @@
+where the model looked, when it went wrong
+  What's the difference between a draft an help draft vs pending invoice
+  Can I import my client list from a CSV f help import client list csv
+  How do I send an invoice by carrier pige help send invoices, help send invoices by ca
+  We were charged twice in December. Pleas charges
+  We got an invoice for 49 dollars but the charges, help price change
+  Someone from another country is in our a account
+  Please delete all our data, we're closin account
+  The 2FA code is always rejected and I'm  problems
+
+                     as wanted   page right   calls   tokens in   seconds
+the model chooses     12 of 20      18 of 20     5.5        1443      17.4
+we fetch it all       19 of 20      20 of 20     3.0        1033      11.0

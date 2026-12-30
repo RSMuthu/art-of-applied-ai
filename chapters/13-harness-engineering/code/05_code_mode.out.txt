@@ -1,0 +1,14 @@
+one tool call at a time  0 of 6 right,  68 model calls, 38,245 tokens
+a program                5 of 6 right,   8 model calls,  1,744 tokens
+
+the last program:
+def count_large_files(folder: str) -> int:
+    large_files = 0
+    for path in list_paths(folder):
+        info = file_info(path)
+        if info["mb"] > 60:
+            large_files += 1
+    return large_files
+
+print(count_large_files("photos"))
+

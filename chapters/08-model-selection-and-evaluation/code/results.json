@@ -1,0 +1,638 @@
+{
+ "ollama_chat/llama3.1:8b": [
+  {
+   "ok": true,
+   "seconds": 0.05,
+   "tokens": 2,
+   "kind": "easy",
+   "text": "Billing"
+  },
+  {
+   "ok": true,
+   "seconds": 0.09,
+   "tokens": 2,
+   "kind": "easy",
+   "text": "bug"
+  },
+  {
+   "ok": true,
+   "seconds": 0.12,
+   "tokens": 2,
+   "kind": "easy",
+   "text": "account"
+  },
+  {
+   "ok": true,
+   "seconds": 0.1,
+   "tokens": 3,
+   "kind": "easy",
+   "text": "feature_request"
+  },
+  {
+   "ok": true,
+   "seconds": 0.08,
+   "tokens": 2,
+   "kind": "easy",
+   "text": "billing"
+  },
+  {
+   "ok": true,
+   "seconds": 0.12,
+   "tokens": 2,
+   "kind": "easy",
+   "text": "bug"
+  },
+  {
+   "ok": true,
+   "seconds": 0.08,
+   "tokens": 2,
+   "kind": "easy",
+   "text": "account"
+  },
+  {
+   "ok": true,
+   "seconds": 0.1,
+   "tokens": 3,
+   "kind": "easy",
+   "text": "feature_request"
+  },
+  {
+   "ok": true,
+   "seconds": 0.12,
+   "tokens": 2,
+   "kind": "easy",
+   "text": "bug"
+  },
+  {
+   "ok": true,
+   "seconds": 0.12,
+   "tokens": 2,
+   "kind": "easy",
+   "text": "billing"
+  },
+  {
+   "ok": true,
+   "seconds": 0.21,
+   "tokens": 4,
+   "kind": "medium",
+   "text": "27.50"
+  },
+  {
+   "ok": true,
+   "seconds": 0.18,
+   "tokens": 5,
+   "kind": "medium",
+   "text": "1240.00"
+  },
+  {
+   "ok": false,
+   "seconds": 0.11,
+   "tokens": 2,
+   "kind": "medium",
+   "text": "60"
+  },
+  {
+   "ok": true,
+   "seconds": 0.11,
+   "tokens": 2,
+   "kind": "medium",
+   "text": "80"
+  },
+  {
+   "ok": true,
+   "seconds": 0.16,
+   "tokens": 4,
+   "kind": "medium",
+   "text": "33.70"
+  },
+  {
+   "ok": true,
+   "seconds": 0.16,
+   "tokens": 4,
+   "kind": "medium",
+   "text": "203.35"
+  },
+  {
+   "ok": false,
+   "seconds": 0.18,
+   "tokens": 5,
+   "kind": "medium",
+   "text": "$45.00"
+  },
+  {
+   "ok": true,
+   "seconds": 0.16,
+   "tokens": 4,
+   "kind": "medium",
+   "text": "550.00"
+  },
+  {
+   "ok": true,
+   "seconds": 0.16,
+   "tokens": 4,
+   "kind": "medium",
+   "text": "18.49"
+  },
+  {
+   "ok": false,
+   "seconds": 0.15,
+   "tokens": 4,
+   "kind": "medium",
+   "text": "10.00"
+  },
+  {
+   "ok": true,
+   "seconds": 7.41,
+   "tokens": 115,
+   "kind": "hard",
+   "text": "To calculate the total, we need to follow these steps:\n\n1. Calculate the discount: 10% of 200 euros is 0.1 x 200 = 20 euros.\n2. Subtract the discount from the original price: 200 - 20 = 180 euros.\n3. Add the 20% VAT: 20% of 180 euros is 0.2 x 180 = 36 euros.\n4. Add the VAT to the discounted price: 180 + 36 = 216 euros.\n\nThe final answer is: 216"
+  },
+  {
+   "ok": true,
+   "seconds": 10.66,
+   "tokens": 145,
+   "kind": "hard",
+   "text": "To find out how many days late the payment was, we need to calculate the number of days between 20 January 2026 and 10 February 2026, and then subtract 14 days.\n\n1. Calculate the total number of days between 20 January 2026 and 10 February 2026:\n   - From 20 January to 31 January is 11 days.\n   - From 1 February to 10 February is 10 days.\n   - Total days = 11 + 10 = 21 days.\n\n2. Subtract 14 days from the total number of days:\n   - 21 days - 14 days = 7 days.\n\nThe payment was 7 days late."
+  },
+  {
+   "ok": true,
+   "seconds": 9.13,
+   "tokens": 123,
+   "kind": "hard",
+   "text": "To find out how much is still open, we need to calculate how much the client has paid so far and subtract that from the total amount.\n\n1. The client pays 1,200 euros in 5 equal parts, so each part is 1,200 / 5 = 240 euros.\n2. After 2 parts, the client has paid 2 x 240 = 480 euros.\n3. To find out how much is still open, we subtract the amount paid from the total amount: 1,200 - 480 = 720 euros.\n\nThe final answer is: 720"
+  },
+  {
+   "ok": false,
+   "seconds": 7.84,
+   "tokens": 105,
+   "kind": "hard",
+   "text": "To calculate the late fee, we need to determine the number of weeks the invoice is late.\n\n16 days is approximately 2.29 weeks (16/7 \u2248 2.29).\n\nThe late fee is 1% per week, so we multiply the invoice amount by the number of weeks and the percentage:\n\n800 euros * 2.29 weeks * 1% = 800 * 2.29 * 0.01 = 1.83 euros.\n\nThe final answer is: 1.83"
+  },
+  {
+   "ok": true,
+   "seconds": 10.9,
+   "tokens": 146,
+   "kind": "hard",
+   "text": "Let's break it down step by step:\n\n1. The client paid 300 euros, and the oldest invoice is 120 euros. So, the client paid the oldest invoice first, leaving 300 - 120 = 180 euros.\n2. Now, the client has 180 euros left, and the next invoice is 80 euros. So, the client pays the next invoice, leaving 180 - 80 = 100 euros.\n3. The client has 100 euros left, and the last invoice is 250 euros. So, the client pays the last invoice, leaving 250 - 100 = 150 euros.\n\nTherefore, the amount of the last invoice that is still open is 150 euros."
+  },
+  {
+   "ok": true,
+   "seconds": 8.84,
+   "tokens": 117,
+   "kind": "hard",
+   "text": "Let's break it down step by step:\n\n1. Let the amount without VAT be x.\n2. The VAT is 19% of x, which is 0.19x.\n3. The total amount is the sum of the amount without VAT and the VAT: x + 0.19x = 238.\n4. Combine like terms: 1.19x = 238.\n5. Divide both sides by 1.19 to solve for x: x = 238 / 1.19 = 200.\n\nThe final answer is: 200"
+  },
+  {
+   "ok": true,
+   "seconds": 3.56,
+   "tokens": 45,
+   "kind": "hard",
+   "text": "First, calculate the total hours worked: 7.5 hours/day * 6 days = 45 hours\n\nThen, calculate the total amount: 45 hours * 80 euros/hour = 3600 euros"
+  },
+  {
+   "ok": true,
+   "seconds": 5.13,
+   "tokens": 66,
+   "kind": "hard",
+   "text": "To find the number of late invoices, first calculate a quarter of 48:\n\n48 / 4 = 12\n\nThese are the late invoices. Half of them were paid today:\n\n12 / 2 = 6\n\nSubtract the paid ones from the total number of late ones:\n\n12 - 6 = 6"
+  },
+  {
+   "ok": true,
+   "seconds": 12.03,
+   "tokens": 159,
+   "kind": "hard",
+   "text": "To find out how much the yearly plan saves over two years, we need to first calculate the cost of the monthly plan for two years, and then subtract the cost of the yearly plan for two years.\n\nThe monthly plan costs 30 euros a month. For two years, that's 12 months/year x 2 years = 24 months. So the cost of the monthly plan for two years is 24 x 30 = 720 euros.\n\nThe yearly plan costs 288 euros a year. For two years, that's 288 x 2 = 576 euros.\n\nNow, to find out how much the yearly plan saves over two years, we subtract the cost of the yearly plan from the cost of the monthly plan: 720 - 576 = 144 euros."
+  },
+  {
+   "ok": true,
+   "seconds": 5.6,
+   "tokens": 75,
+   "kind": "hard",
+   "text": "12 items at 15 euros each is 12 x 15 = 180 euros.\n\nTwo items were returned, so we subtract 2 x 15 = 30 euros from the total.\n\n180 - 30 = 150 euros.\n\n25 euros of shipping are added, so we add 25 euros to the total.\n\n150 + 25 = 175 euros."
+  }
+ ],
+ "ollama_chat/mistral": [
+  {
+   "ok": true,
+   "seconds": 0.1,
+   "tokens": 3,
+   "kind": "easy",
+   "text": " billing"
+  },
+  {
+   "ok": false,
+   "seconds": 0.14,
+   "tokens": 3,
+   "kind": "easy",
+   "text": " billing"
+  },
+  {
+   "ok": true,
+   "seconds": 0.12,
+   "tokens": 2,
+   "kind": "easy",
+   "text": " account"
+  },
+  {
+   "ok": true,
+   "seconds": 0.18,
+   "tokens": 4,
+   "kind": "easy",
+   "text": " feature_request"
+  },
+  {
+   "ok": true,
+   "seconds": 0.16,
+   "tokens": 3,
+   "kind": "easy",
+   "text": " billing"
+  },
+  {
+   "ok": true,
+   "seconds": 0.19,
+   "tokens": 2,
+   "kind": "easy",
+   "text": " bug"
+  },
+  {
+   "ok": false,
+   "seconds": 0.18,
+   "tokens": 3,
+   "kind": "easy",
+   "text": " billing"
+  },
+  {
+   "ok": true,
+   "seconds": 0.23,
+   "tokens": 4,
+   "kind": "easy",
+   "text": " feature_request"
+  },
+  {
+   "ok": false,
+   "seconds": 0.21,
+   "tokens": 3,
+   "kind": "easy",
+   "text": " billing"
+  },
+  {
+   "ok": true,
+   "seconds": 0.25,
+   "tokens": 3,
+   "kind": "easy",
+   "text": " billing"
+  },
+  {
+   "ok": true,
+   "seconds": 0.92,
+   "tokens": 7,
+   "kind": "medium",
+   "text": " 27.50"
+  },
+  {
+   "ok": true,
+   "seconds": 1.25,
+   "tokens": 12,
+   "kind": "medium",
+   "text": " 1240 EUR (without tip)"
+  },
+  {
+   "ok": false,
+   "seconds": 1.39,
+   "tokens": 20,
+   "kind": "medium",
+   "text": " 60.00 (This is the total amount paid, including the booking fee.)"
+  },
+  {
+   "ok": true,
+   "seconds": 0.63,
+   "tokens": 7,
+   "kind": "medium",
+   "text": " 80.00"
+  },
+  {
+   "ok": true,
+   "seconds": 1.0,
+   "tokens": 14,
+   "kind": "medium",
+   "text": " 33.70 (This is the total amount)"
+  },
+  {
+   "ok": true,
+   "seconds": 0.75,
+   "tokens": 8,
+   "kind": "medium",
+   "text": " 203.35"
+  },
+  {
+   "ok": true,
+   "seconds": 0.64,
+   "tokens": 7,
+   "kind": "medium",
+   "text": " 30.00"
+  },
+  {
+   "ok": true,
+   "seconds": 0.9,
+   "tokens": 8,
+   "kind": "medium",
+   "text": " 550.00"
+  },
+  {
+   "ok": false,
+   "seconds": 0.62,
+   "tokens": 7,
+   "kind": "medium",
+   "text": " 18,52"
+  },
+  {
+   "ok": false,
+   "seconds": 0.85,
+   "tokens": 11,
+   "kind": "medium",
+   "text": " The total paid is 5.00."
+  },
+  {
+   "ok": false,
+   "seconds": 12.06,
+   "tokens": 170,
+   "kind": "hard",
+   "text": " Let's break it down:\n\n1. First, let's calculate the discounted amount. A 10% discount means 90% of the original amount remains: 0.9 * 200 = 180 euros.\n\n2. Next, we add the 20% VAT to the discounted amount. 20% of 180 euros is 0.2 * 180 = 36 euros.\n\n3. Finally, we add the original amount (200 euros) and the VAT (36 euros) to get the total: 200 + 36 = 236 euros.\n\nSo, the total amount is 236 euros."
+  },
+  {
+   "ok": false,
+   "seconds": 0.84,
+   "tokens": 5,
+   "kind": "hard",
+   "text": " 4 days late"
+  },
+  {
+   "ok": false,
+   "seconds": 0.86,
+   "tokens": 7,
+   "kind": "hard",
+   "text": " 600 euros"
+  },
+  {
+   "ok": false,
+   "seconds": 9.3,
+   "tokens": 132,
+   "kind": "hard",
+   "text": " First, let's find out how many weeks the invoice is late. Since there are 7 days in a week, 16 days is equivalent to 2.29 weeks (16/7).\n\nNext, we calculate the late fee by multiplying the invoice amount by the number of weeks and the late fee percentage:\n\nLate fee = 800 euros * 2.29 weeks * 1% = 18.22 euros (rounded to two decimal places)\n\nSo, the late fee in euros is approximately 18.22."
+  },
+  {
+   "ok": false,
+   "seconds": 16.67,
+   "tokens": 239,
+   "kind": "hard",
+   "text": " To find out how much of the last invoice (250 euros) is still open, we first need to determine how much the client has paid towards each invoice.\n\n1. The client paid 120 euros for the first invoice, so the remaining balance for the first invoice is 120 - 120 = 0 euros.\n2. The client paid 80 euros for the second invoice, so the remaining balance for the second invoice is 80 - 80 = 0 euros.\n3. The client paid 300 euros in total, and they have already paid for the first two invoices, so the amount paid for the third invoice is 300 - 120 - 80 = 90 euros.\n4. The third invoice is 250 euros, so the remaining balance for the third invoice is 250 - 90 = 160 euros.\n\nThe last invoice has a remaining balance of 160 euros."
+  },
+  {
+   "ok": false,
+   "seconds": 11.93,
+   "tokens": 167,
+   "kind": "hard",
+   "text": " To find the amount without VAT, we first need to find the amount with VAT, and then subtract the VAT amount from the total.\n\nLet's denote the amount without VAT as X (in euros). The amount with VAT is 238 euros. The VAT is 19% of the amount without VAT, so we can write the equation:\n\n238 = X + 0.19 * X\n\nSolving for X, we get:\n\n238 = 1.19X\nX = 238 / 1.19\nX \u2248 197.97\n\nSo, the amount without VAT is approximately 197.97 euros."
+  },
+  {
+   "ok": true,
+   "seconds": 6.86,
+   "tokens": 92,
+   "kind": "hard",
+   "text": " The freelancer worked for a total of 7.5 hours a day for 6 days, which equals 45 hours (7.5 * 6).\n\nIf the hourly rate is 80 euros, then the total amount for the work done is 45 * 80 = 3600 euros.\n\nSo, the invoice amount is 3600 euros."
+  },
+  {
+   "ok": true,
+   "seconds": 8.19,
+   "tokens": 112,
+   "kind": "hard",
+   "text": " First, let's find out how many late invoices there are: 48 * (1/4) = 12 late invoices.\n\nThen, half of these late invoices were paid today, so 12 * (1/2) = 6 invoices were paid.\n\nNow, to find out how many are still late, we subtract the paid ones from the total late invoices: 12 - 6 = 6 invoices are still late."
+  },
+  {
+   "ok": true,
+   "seconds": 17.7,
+   "tokens": 246,
+   "kind": "hard",
+   "text": " To find the savings over two years, we first need to calculate the cost of two years with the monthly subscription and then with the yearly subscription.\n\n1. Monthly subscription cost for two years:\nCost per month = 30 euros\nNumber of months in 2 years = 24 months (since there are 12 months in a year)\nTotal cost for 2 years with monthly subscription = 30 euros * 24 months = 720 euros\n\n2. Yearly subscription cost for two years:\nCost per year = 288 euros (given in the question)\nTotal cost for 2 years with yearly subscription = 288 euros * 2 years = 576 euros\n\nNow, let's find the savings:\n\nSavings = Total cost for 2 years with monthly subscription - Total cost for 2 years with yearly subscription\nSavings = 720 euros - 576 euros = 144 euros\n\nSo, the yearly plan saves 144 euros over two years."
+  },
+  {
+   "ok": true,
+   "seconds": 9.96,
+   "tokens": 139,
+   "kind": "hard",
+   "text": " First, let's calculate the total cost of the items before any returns:\n\n12 items * 15 euros/item = 180 euros\n\nSince two items were returned, we subtract 30 euros (2 items * 15 euros/item) from the total:\n\n180 euros - 30 euros = 150 euros\n\nNow, we add the shipping cost of 25 euros:\n\n150 euros + 25 euros = 175 euros\n\nSo, the total is 175 euros."
+  }
+ ],
+ "ollama_chat/nemotron-3-nano:30b": [
+  {
+   "ok": true,
+   "seconds": 0.6,
+   "tokens": 34,
+   "kind": "easy",
+   "text": "billing"
+  },
+  {
+   "ok": true,
+   "seconds": 1.06,
+   "tokens": 47,
+   "kind": "easy",
+   "text": "bug"
+  },
+  {
+   "ok": true,
+   "seconds": 2.98,
+   "tokens": 63,
+   "kind": "easy",
+   "text": "account"
+  },
+  {
+   "ok": true,
+   "seconds": 1.94,
+   "tokens": 39,
+   "kind": "easy",
+   "text": "feature_request"
+  },
+  {
+   "ok": true,
+   "seconds": 3.0,
+   "tokens": 65,
+   "kind": "easy",
+   "text": "billing"
+  },
+  {
+   "ok": true,
+   "seconds": 3.26,
+   "tokens": 57,
+   "kind": "easy",
+   "text": "bug"
+  },
+  {
+   "ok": true,
+   "seconds": 3.39,
+   "tokens": 74,
+   "kind": "easy",
+   "text": "account"
+  },
+  {
+   "ok": true,
+   "seconds": 3.51,
+   "tokens": 74,
+   "kind": "easy",
+   "text": "feature_request"
+  },
+  {
+   "ok": true,
+   "seconds": 3.11,
+   "tokens": 56,
+   "kind": "easy",
+   "text": "bug"
+  },
+  {
+   "ok": true,
+   "seconds": 2.0,
+   "tokens": 44,
+   "kind": "easy",
+   "text": "billing"
+  },
+  {
+   "ok": true,
+   "seconds": 15.16,
+   "tokens": 318,
+   "kind": "medium",
+   "text": "27,50"
+  },
+  {
+   "ok": true,
+   "seconds": 9.42,
+   "tokens": 197,
+   "kind": "medium",
+   "text": "1240"
+  },
+  {
+   "ok": true,
+   "seconds": 7.46,
+   "tokens": 150,
+   "kind": "medium",
+   "text": "58"
+  },
+  {
+   "ok": true,
+   "seconds": 4.4,
+   "tokens": 96,
+   "kind": "medium",
+   "text": "80"
+  },
+  {
+   "ok": true,
+   "seconds": 4.76,
+   "tokens": 104,
+   "kind": "medium",
+   "text": "33.70"
+  },
+  {
+   "ok": true,
+   "seconds": 4.47,
+   "tokens": 98,
+   "kind": "medium",
+   "text": "203.35"
+  },
+  {
+   "ok": true,
+   "seconds": 10.53,
+   "tokens": 219,
+   "kind": "medium",
+   "text": "30"
+  },
+  {
+   "ok": true,
+   "seconds": 9.48,
+   "tokens": 199,
+   "kind": "medium",
+   "text": "550"
+  },
+  {
+   "ok": false,
+   "seconds": 8.57,
+   "tokens": 180,
+   "kind": "medium",
+   "text": "21,49"
+  },
+  {
+   "ok": true,
+   "seconds": 39.18,
+   "tokens": 886,
+   "kind": "medium",
+   "text": "15"
+  },
+  {
+   "ok": true,
+   "seconds": 12.59,
+   "tokens": 278,
+   "kind": "hard",
+   "text": "First, apply the 10\u202f% discount to the original \u20ac200:\n\n\\[\n200 \\times (1 - 0.10) = 200 \\times 0.90 = 180 \\text{ euros}\n\\]\n\nNext, add the 20\u202f% VAT to the discounted price:\n\n\\[\n180 \\times (1 + 0.20) = 180 \\times 1.20 = 216 \\text{ euros}\n\\]\n\n216"
+  },
+  {
+   "ok": false,
+   "seconds": 18.86,
+   "tokens": 425,
+   "kind": "hard",
+   "text": "21"
+  },
+  {
+   "ok": true,
+   "seconds": 14.92,
+   "tokens": 335,
+   "kind": "hard",
+   "text": "The total amount is \u20ac1,200 and it is divided into 5 equal parts.\n\n1. **Find the value of one part**  \n   \\[\n   \\frac{1200}{5}=240\\text{ euros}\n   \\]\n\n2. **Calculate the amount paid after 2 parts**  \n   \\[\n   2 \\times 240 = 480\\text{ euros}\n   \\]\n\n3. **Determine the remaining (open) amount**  \n   \\[\n   1200 - 480 = 720\\text{ euros}\n   \\]\n\n**Result:**  \n720"
+  },
+  {
+   "ok": true,
+   "seconds": 22.47,
+   "tokens": 503,
+   "kind": "hard",
+   "text": "24"
+  },
+  {
+   "ok": true,
+   "seconds": 17.43,
+   "tokens": 389,
+   "kind": "hard",
+   "text": "150"
+  },
+  {
+   "ok": true,
+   "seconds": 10.15,
+   "tokens": 223,
+   "kind": "hard",
+   "text": "200"
+  },
+  {
+   "ok": true,
+   "seconds": 8.04,
+   "tokens": 181,
+   "kind": "hard",
+   "text": "The freelancer worked  \n\n- 7.5\u202fhours/day \u00d7 6\u202fdays = 45\u202fhours total.  \n- At \u20ac80 per hour, the total invoice is 45\u202fhours \u00d7 \u20ac80/hour = \u20ac3,600.\n\n**3600**"
+  },
+  {
+   "ok": true,
+   "seconds": 9.69,
+   "tokens": 213,
+   "kind": "hard",
+   "text": "- Total invoices: 48  \n- Late invoices: \\( \\frac{1}{4} \\times 48 = 12 \\)  \n- Late invoices paid today: \\( \\frac{1}{2} \\times 12 = 6 \\)  \n- Late invoices still unpaid: \\( 12 - 6 = 6 \\)\n\n6"
+  },
+  {
+   "ok": true,
+   "seconds": 5.3,
+   "tokens": 119,
+   "kind": "hard",
+   "text": "144"
+  },
+  {
+   "ok": true,
+   "seconds": 6.48,
+   "tokens": 142,
+   "kind": "hard",
+   "text": "175"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+a normal day         billing, high       2509 ms   by model
+the server is down   billing, high        919 ms   by rules, after APIConnectionError
+switch on rules      billing, high          0 ms   by rules
+switch off           unsorted, normal       0 ms   by a person
+
+the rules alone: 29 of 40 categories, 14 with both labels

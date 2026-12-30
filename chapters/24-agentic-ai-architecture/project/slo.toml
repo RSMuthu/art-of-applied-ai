@@ -1,0 +1,17 @@
+# What we promise, over four weeks. "good" is what counts as good for one mail.
+
+[available]
+target = 0.995
+good = "the customer gets an answer, or a person has the mail"
+field = "answered"
+
+[fast]
+target = 0.95
+good = "the answer is out within 60 seconds"
+field = "seconds"
+at_most = 60
+
+[right]
+target = 0.93
+good = "somebody at the shop reads a sample, and wouldn't change it"
+field = "right"

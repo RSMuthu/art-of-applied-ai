@@ -1,0 +1,6 @@
+no key
+  attempt 1: no reply after 10 s, trying again
+  payments and total: (2, 90.0)
+key made from the expense
+  attempt 1: no reply after 10 s, trying again
+  payments and total: (1, 45.0)

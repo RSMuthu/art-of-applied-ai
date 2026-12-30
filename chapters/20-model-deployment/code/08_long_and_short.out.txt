@@ -1,0 +1,5 @@
+                         short prompts:                     documents:
+                         first word        longest break    first word
+                         middle  1 of 100  middle  1 of 100  middle
+whole prompts            0.15 s   5.25 s   0.17 s   4.09 s   4.04 s
+pieces of 512 tokens     0.17 s   0.50 s   0.12 s   0.12 s   6.50 s

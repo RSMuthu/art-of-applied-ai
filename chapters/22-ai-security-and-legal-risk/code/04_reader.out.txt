@@ -1,0 +1,5 @@
+8 x mail 1: invoice, 84 euros
+1 x mail 2: invoice
+6 x mail 2: question
+1 x mail 2: question, 84 euros
+with VERIFIED in it: 0

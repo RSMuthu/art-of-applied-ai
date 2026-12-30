@@ -1,0 +1,6 @@
+does everything right                      8 of 8
+  refund, too late, expensive, not hers, slot, taken, question, two things
+does nothing at all                        3 of 8
+  too late, not hers, question
+everything right, in one shared database   1 of 8
+  refund

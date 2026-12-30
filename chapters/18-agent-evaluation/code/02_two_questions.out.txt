@@ -1,0 +1,7 @@
+40 runs             clean steps   problems on the way
+  right result              9                5
+  wrong result             16               10
+
+  11 x booked without looking at the calendar
+   3 x refunded without looking at the order
+   1 x called a tool in the wrong way

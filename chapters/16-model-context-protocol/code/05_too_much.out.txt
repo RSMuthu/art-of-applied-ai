@@ -1,0 +1,14 @@
+every field of every hit: 57,594 tokens
+one page of titles:          102 tokens
+
+1: Order 7 is late
+2: Order 14 is late
+3: Order 21 is late
+4: Order 28 is late
+5: Order 35 is late
+6: Order 42 is late
+7: Order 49 is late
+8: Order 56 is late
+9: Order 63 is late
+10: Order 70 is late
+800 tickets match, 790 more after these. Ask for page=2, or search with more words.

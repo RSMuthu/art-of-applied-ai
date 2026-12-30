@@ -1,0 +1,4 @@
+the model sees ...         repaired after round
+                            1    2    3    4    5    6   tokens
+all attempts so far         1    3    4    4    4    5   63,354
+only the last version       1    3    4    4    4    5   19,459

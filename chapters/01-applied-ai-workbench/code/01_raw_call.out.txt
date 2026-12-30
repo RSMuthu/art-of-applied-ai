@@ -1,0 +1,9 @@
+An invoice is a document sent by a seller to a buyer, detailing the goods or services provided, the price charged, and payment terms, typically used to request payment for a transaction. 
+
+prompt_eval_count          19 tokens
+eval_count                 38 tokens
+load_duration            1.08 s
+prompt_eval_duration     0.10 s
+eval_duration            0.82 s
+total_duration           2.00 s
+writing speed              46 tokens/s

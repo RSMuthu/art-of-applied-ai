@@ -1,0 +1,4 @@
+no seed:     94.3%  90.5%  95.6%  89.9%
+seed 0:      73.9%  73.9%  73.9%  73.9%
+4 neurons, 20 seeds: median 91.7%, worst 56.5%, best 96.5%
+6 neurons, 20 seeds: median 95.6%, worst 59.6%, best 96.8%

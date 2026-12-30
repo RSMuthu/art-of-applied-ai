@@ -1,0 +1,13 @@
+19.1 GB are free. One token needs 131 KB, and the longest chat 1.1 GB
+a chat has 949 tokens in the middle, and 3,716 or more in 1 of 20
+
+a room of 8,192 tokens for each:   17 people, and 12% of the memory is really used
+pages of 16 tokens, as needed:  111 people
+
+and if all of them keep talking?
+                  now         twice as long  four times as long
+   20 people     3.2 GB           6.1 GB          10.4 GB       
+   40 people     6.0 GB          11.6 GB          20.3 GB  full!
+   60 people    10.2 GB          19.3 GB  full!   33.9 GB  full!
+   80 people    14.0 GB          26.8 GB  full!   46.2 GB  full!
+  100 people    17.1 GB          33.0 GB  full!   57.1 GB  full!

@@ -1,0 +1,4 @@
+model                 easy   medium   hard   all   s per answer   tokens written
+llama3.1:8b             10        7      9    26            2.8            1,156
+mistral                  7        7      4    18            3.5            1,440
+nemotron-3-nano:30b     10        9      9    28            8.8            5,808

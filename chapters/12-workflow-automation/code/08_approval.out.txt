@@ -1,0 +1,11 @@
+CR-77:
+    posted 108.48, approved by the rule for small amounts
+MZ-311:
+    waiting for a person: {'question': 'Pay this?', 'invoice': 'MZ-311', 'total': 59040.0}
+XX-1:
+    waiting for a person: {'question': 'Pay this?', 'invoice': 'XX-1', 'total': 8900.0}
+-- two days later --
+MZ-311:
+    posted 59,040.00, approved by Camille
+XX-1:
+    rejected, nothing is posted

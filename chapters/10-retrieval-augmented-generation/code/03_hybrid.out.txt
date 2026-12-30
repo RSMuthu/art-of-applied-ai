@@ -1,0 +1,7 @@
+411 chunks, right one in the first five
+search by        words   codes   place   parts     all
+(questions)         12       8      10      10      40
+meaning             12       7      10       5      34
+words                4       7       9      10      30
+both, all            7       8      10       9      34
+both, top 10        10       8      10      10      38

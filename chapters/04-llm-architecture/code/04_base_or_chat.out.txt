@@ -1,0 +1,10 @@
+--- the question alone: 9 tokens in, ended by length
+I need to create an invoice for a client who has ordered a custom piece of furniture. The client has paid a deposit of $500, and the remaining balance is $1,500. I want to include a payment schedule in the order, so 
+
+--- in the template: 18 tokens in, ended by length
+I'd be happy to help you with an invoice. What do you need help with specifically? Do you want to:
+
+* Create a new invoice template?
+* Fill out an existing invoice with specific details?
+* Understand the format and requirements for a particular 
+

@@ -1,0 +1,10 @@
+           right      calls   tokens   seconds
+workflow   11 of 12      12      842        26
+agent      10 of 12      24    5,773        89
+
+workflow: I'm sending 4820 back, it's the wrong colour. What do I do?
+  ('person', '')
+agent: I'm sending 4820 back, it's the wrong colour. What do I do?
+  ('person', '')
+agent: 5015 has arrived, but I don't want it any more.
+  ('person', '')

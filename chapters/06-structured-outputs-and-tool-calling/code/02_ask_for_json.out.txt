@@ -1,0 +1,7 @@
+of 12 receipts     is JSON   right shape   all true
+say please              0             0          0
+  first answer: Here is the extracted expense in JSON format: ``` { "vendor": "Taxi Berlin", "total": 23.40, "currency": "EUR", "date"
+JSON mode              12            10          8
+a schema               12            12          9
+only a schema          12            12          3
+  first answer: { "vendor": "Taxi Berlin", "total": 23.40, "currency": "EUR", "date": "1403-02-26", "category": "travel" }

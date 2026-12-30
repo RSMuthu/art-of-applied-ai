@@ -1,0 +1,8 @@
+06:00  A takes: sort the new mails
+06:01  B takes: check the open invoices
+06:02  B dies
+06:03  A is done: sort the new mails
+06:05  A takes: write the morning report
+06:07  A is done: write the morning report
+06:11  A takes: check the open invoices
+06:15  A is done: check the open invoices

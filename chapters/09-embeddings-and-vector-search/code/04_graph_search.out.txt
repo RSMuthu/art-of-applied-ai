@@ -1,0 +1,8 @@
+20,000 points, 24 links each
+ef      recall@10   points compared
+ 10           90%               367
+ 20           97%               492
+ 50          100%               810
+100          100%             1,246
+200          100%             1,946
+all          100%            20,000

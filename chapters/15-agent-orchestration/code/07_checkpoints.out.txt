@@ -1,0 +1,9 @@
+first start
+  reads boathouse
+  reads farmhouse
+  reads lake-house ... and somebody pulls the plug
+  saved: 6 messages, next step: tools
+second start, without a new message
+  reads lake-house
+  reads old-mill
+  -> I've read all four.

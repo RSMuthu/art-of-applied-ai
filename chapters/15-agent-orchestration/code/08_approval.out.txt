@@ -1,0 +1,19 @@
+Pay 18 euros to the bakery for the bread.
+  paid: [('bakery', 18.0)]
+  the agent says: 18.0 euros are on their way to bakery.
+
+Pay the deposit of 300 euros to the farmhouse.
+  asked: pay {'receiver': 'farmhouse', 'euros': 300} -> approve
+  paid: [('farmhouse', 300.0)]
+  the agent says: 300.0 euros are on their way to farmhouse.
+
+Pay 1370 euros to the farmhouse.
+  asked: pay {'receiver': 'farmhouse', 'euros': 1370} -> edit
+  paid: [('farmhouse', 300.0)]
+  the agent says: Note: a human reviewer replaced this tool call before it ran. The call
+
+Pay the deposit of 300 euros to the castle.
+  asked: pay {'receiver': 'castle', 'euros': 300} -> reject
+  paid: nothing
+  the agent says: You can't pay the castle.
+

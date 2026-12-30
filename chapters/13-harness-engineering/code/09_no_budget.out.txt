@@ -1,0 +1,4 @@
+limits                        steps      tokens
+one night, no limits          2,000  40,379,500   Stopped: too many steps.
+30,000 tokens                    37      29,790   Stopped: the token budget is used up.
+30,000 tokens and 8 steps         8       4,150   Stopped: too many steps.

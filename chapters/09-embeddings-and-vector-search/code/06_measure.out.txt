@@ -1,0 +1,22 @@
+chunks               how many   recall@1   recall@5    MRR
+400 characters            143        46%        58%   0.53
+    cut in two: How many days off do I get this year?
+    place 16: Can I work from my sister's place in Spain for a month?
+    place 6: I've lost the receipt. Do I still get my money?
+    place 15: I clicked on a strange link. Who do I tell?
+    place 32: What do I get if my friend starts here as a mechanic?
+    cut in two: Who does the patent belong to?
+    place 10: Can the largest customer leave if the company is sold?
+    place 6: Which customer brings in the most money?
+    place 13: Why do the trailers rust?
+    place 8: How often was the copilot wrong?
+1,200, overlap 200         59        50%        79%   0.64
+    place 7: I clicked on a strange link. Who do I tell?
+    place 34: What do I get if my friend starts here as a mechanic?
+    place 8: Which customer brings in the most money?
+    place 30: What does the injured rider want?
+    place 6: My client clicks on the payment link and sees nothing.
+by structure              272        62%        88%   0.74
+    place 28: I clicked on a strange link. Who do I tell?
+    place 15: Can the largest customer leave if the company is sold?
+    place 11: Why don't we run our own model?

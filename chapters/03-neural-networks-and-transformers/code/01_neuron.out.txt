@@ -1,0 +1,10 @@
+one neuron, 4,913 settings tried, best: 75% right
+
+card  address  |  card only  address only  |  check it?
+   0        0  |          0             0  |          0
+   0        1  |          0             1  |          1
+   1        0  |          1             0  |          1
+   1        1  |          0             0  |          0
+three neurons in two layers: 100% right
+
+same weights, without dropping the negatives: [0 0 0 0]

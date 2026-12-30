@@ -1,0 +1,9 @@
+first run
+  read the mail        done
+  check the sums       done
+  -- somebody pulls the plug --
+second run
+  read the mail        already done
+  check the sums       already done
+  ask for approval     done
+  post to the ledger   done

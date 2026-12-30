@@ -1,0 +1,24 @@
+two weeks ago, 6 tickets
+  labels:         2 feature_request, 1 account, 1 bug, 1 billing, 1 how_to
+  far from all:   0
+  new words:      -
+
+last week, 6 tickets
+  labels:         2 feature_request, 1 account, 1 billing, 1 how_to, 1 bug
+  far from all:   0
+  new words:      -
+
+this week, 14 tickets
+  labels:         8 billing, 2 bug, 2 how_to, 1 account, 1 feature_request
+  far from all:   1
+  new words:      card (6), have (3), when (3), pay (3), payment (3)
+
+the labels of the new ones
+  how_to, low      Which cards can my clients use with Tallybook Pay?
+  billing, normal  A client paid by card on Tuesday. When does the money reach my bank?
+  billing, normal  Tallybook Pay wants to verify my business. Which papers do you need?
+  billing, normal  One client disputes a card payment of 300 dollars. What do I have to do now?
+  billing, normal  Can I switch on card payments for some clients only?
+  billing, normal  The pay button is missing on the invoices that I send to France.
+  billing, normal  How much do you keep from each card payment?
+  billing, normal  My client paid the same invoice twice by card. How do I send one payment back?

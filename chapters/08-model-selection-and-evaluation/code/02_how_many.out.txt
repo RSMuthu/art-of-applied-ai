@@ -1,0 +1,11 @@
+score        could be anything in
+ 24 of  30   63% to 93%
+ 26 of  30   73% to 97%
+240 of 300   75% to 84%
+260 of 300   83% to 90%
+
+B is right 85% of the time, A 80%. How often does A look as good?
+   30 cases   37%
+  100 cases   20%
+  300 cases   6%
+ 1000 cases   0%

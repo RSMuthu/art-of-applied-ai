@@ -1,0 +1,17 @@
+Kestrel tickets, protocol 2026-07-28
+  tool      search_tickets(words, status), only reads: True
+  tool      read_ticket(number), only reads: True
+  tool      assign_ticket(number, team), only reads: False
+  resource  ticket://{number}
+  prompt    triage: Sort one ticket: which team, and what's the next step?
+
+search_tickets {'words': 'brakes card'}
+  4712: Charged twice / 4716: Brakes squeak
+assign_ticket {'number': 4711, 'team': 'logistics'}
+  4711 belongs to logistics now.
+read_ticket {'number': 12}
+  ERROR Error executing tool read_ticket: There's no ticket 12. The numbers go from 47
+assign_ticket {'number': 4711, 'team': 'marketing'}
+  ERROR Error executing tool assign_ticket: 1 validation error for assign_ticketArgume
+  ERROR team
+  ERROR   Input should be 'workshop', 'shop', 'accounts' or 'logistics' [type=literal_

@@ -1,0 +1,12 @@
+call if  right  precision  recall  cost of 2,000 invoices
+p>=0.10   46%        40%     98%  $10,976
+p>=0.25   68%        53%     84%  $9,644
+p>=0.50   77%        71%     61%  $10,691
+p>=0.75   73%        84%     31%  $13,915
+p>=0.90   68%        92%     12%  $16,340
+
+cheapest on these rows: p>=0.30
+worked out by hand:     p>=0.24  (call when p x $25 is more than $6)
+on 2,000 fresh invoices, p>=0.50 costs $11,226
+on 2,000 fresh invoices, p>=0.30 costs $9,669
+ROC AUC: 0.82  (a late invoice outranks an on-time one this often)

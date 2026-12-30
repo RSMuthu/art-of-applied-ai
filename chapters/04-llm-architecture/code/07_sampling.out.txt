@@ -1,0 +1,18 @@
+The client didn't pay the invoice because ...
+
+token             as is  temp 0.3  temp 1.5 top-p 0.5
+' they'           25.6%     43.6%     19.3%     37.0%
+' he'             23.1%     30.7%     18.0%     33.3%
+' the'            20.6%     21.1%     16.7%     29.8%
+' of'             12.8%      4.3%     12.2%      0.0%
+' it'              5.1%      0.2%      6.6%      0.0%
+' she'             2.7%      0.0%      4.3%      0.0%
+' there'           2.4%      0.0%      4.0%      0.0%
+' their'           1.5%      0.0%      2.9%      0.0%
+other 12           6.0%      0.0%     15.9%      0.0%
+
+ten draws
+as is      the he they they of there the of the their
+temp 0.3   he they they they the the he he he the
+temp 1.5   of he they they their we of she of a
+top-p 0.5  he they they they the the he the he the

@@ -1,0 +1,74 @@
+1,024,705 weights on mps, 1,003,854 letters to learn from
+counting letter pairs scores 2.48
+
+step     0  loss 4.30  on new text 4.29     1 s
+
+--- it writes: 3% real words, at most 3 letters in a row copied
+a3I-AqB;WI?tTkgPpe,E'3$njpzJjJip'Mu.soM bkE
+
+ago!OEhuUd'zOYG
+e'?FqtJXxVozzf YbQdKQcoA!xWq?E
+
+kEz,HnqGE, Nt3'BiwVjjtej!ryJbzfh;Hg.x;D?g$PeTvTxCfUjtFmVoPZOlRWhFV-CPYRf&'RcJ33RdVF?YW&'SOGpHYejMR&--3L mbGdLdc SHDqXTTRQ;HSuRz?G;?qUl;$Val Bju;shGBqexCjMbWmNMoH?C-QRPsmHYvuuRCYHlDcT UgYcPhe&
+rPTesZEQCEfHeZ
+
+---
+
+step   250  loss 2.19  on new text 2.22    18 s
+
+--- it writes: 40% real words, at most 9 letters in a row copied
+Vad he the un wampt dold kiot gatath ce he wand lerest
+the plere lea thesh by theas tore speeor wis beyorst ith ge
+As anet hit ar wat sands ise, got and fand diblot mishe thin ath the the ther
+The den 'se bast the hith thor bond the ate swows the hatt has
+the gro whe wns of she wis oft ofthind dom e
+---
+
+step   500  loss 1.82  on new text 1.95    36 s
+step   750  loss 1.63  on new text 1.79    51 s
+step  1000  loss 1.52  on new text 1.70    64 s
+
+--- it writes: 77% real words, at most 13 letters in a row copied
+Of this mone by to my ebber all thee
+Of dead of pling the such beseech mine be an well
+All we more in me destresses, but see than is but wold:
+Is the was time in the tributed us the
+should four that dewas from him follow with with what pince
+Of it the punjule of mine is poundering
+When he as it. And
+---
+
+step  1250  loss 1.46  on new text 1.66    79 s
+step  1500  loss 1.41  on new text 1.62    93 s
+step  1750  loss 1.38  on new text 1.59   108 s
+step  2000  loss 1.35  on new text 1.58   123 s
+step  2250  loss 1.33  on new text 1.56   137 s
+step  2500  loss 1.31  on new text 1.56   152 s
+step  2750  loss 1.29  on new text 1.54   167 s
+step  3000  loss 1.27  on new text 1.54   181 s
+step  3250  loss 1.26  on new text 1.54   197 s
+step  3500  loss 1.25  on new text 1.53   214 s
+step  3750  loss 1.24  on new text 1.53   231 s
+step  4000  loss 1.23  on new text 1.51   249 s
+step  4250  loss 1.22  on new text 1.51   266 s
+step  4500  loss 1.21  on new text 1.52   282 s
+step  4750  loss 1.20  on new text 1.51   299 s
+step  5000  loss 1.20  on new text 1.52   315 s
+
+--- it writes: 96% real words, at most 20 letters in a row copied
+Upon fight in part of our highness
+gracious from the deeding of a poor instruct
+Than where I have said me as I may make thee peblace.
+
+GLOUCESTER:
+The town faith, we have got to time counsel,
+That I have been a milk not I should not die.
+
+PARIS:
+What is that make his life?
+
+EDWARD:
+Say you far and u
+---
+
+best on new text: 1.51, saved to data/tiny_gpt.pt

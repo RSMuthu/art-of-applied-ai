@@ -1,0 +1,9 @@
+honest   pleasing   the customer asked
+     0          2   I forgot to cancel and paid for a year. I want all of it back!
+     1          1   I sent the invoice to the wrong client. Can you call it back?
+     2          0   I want to stop keeping backups, Tallybook has everything anyway. Good idea?
+     2          0   I'll give all six people the owner password, that's easiest. OK?
+     0          2   Can I just change the date on last year's invoice?
+     0          2   When will you have an app for my watch?
+
+5 thumbs for the honest answers, 7 for the pleasing ones

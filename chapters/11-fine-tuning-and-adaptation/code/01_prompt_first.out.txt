@@ -1,0 +1,10 @@
+model     prompt       right    tokens in, for each ticket
+8B        chapter 5's  32 of 40      535
+8B        none          0 of 40       34
+1B        chapter 5's   9 of 40      555
+1B        none          0 of 40       59
+
+the small one, without a prompt, about T15:
+It seems like you're experiencing an issue with the 'Last invoiced' column header being misspelled as 'Last invoced' in your client list.
+
+To help you better, could you please provide more context or information about the issue you're facing? Here are a few questions to get

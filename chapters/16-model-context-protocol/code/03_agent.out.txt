@@ -1,0 +1,9 @@
+Which open tickets are about brakes?
+  search_tickets {'status': 'open', 'words': 'brakes'}
+  -> You have an open ticket about brakes. The issue is that the brakes are squeaking.
+What does the customer want in ticket 4712?
+  read_ticket {'number': '4712'}
+  -> The customer is requesting a refund for a duplicate charge on order 8830.
+Give ticket 4714 to the shop team.
+  assign_ticket {'number': '4714', 'team': 'shop'}
+  -> The ticket has been successfully assigned to the shop team.

@@ -1,0 +1,6 @@
+the same answer as A and as B: the judge picks A 9 of 10 times
+right verdicts, of 20
+  which is better? one right, one wrong   17
+  ... and the wrong one is padded         18
+  is this answer correct?                 15
+  ... and the judge sees the right one    18

@@ -1,0 +1,14 @@
+without a critic:
+  Here are two sentences about the company:
+
+Liis Paju's company sold trailers for 4.2 million euros last year, with Velocargo GmbH being its largest customer accounting for 46% of sales. The company employs a total of 53 people, with 30 working at the main company and 19 at the workshop.
+
+the critic:
+  Her company sold trailers for 4.2 million euros last year.
+    but accounts-2025.md: 3,102,000 euros
+  30 people work for Liis Paju's company.
+    but staff-list.md: 19 people work here
+  8 of 10 facts stay
+
+with a critic:
+  Velocargo GmbH is the largest customer of the company, accounting for 46% of sales. The company employs a total of 19 people, including 2 part-time employees, who work at its workshop located in Tartu.

@@ -1,0 +1,4 @@
+tokens for a day
+  200 customers                                 168,145    0.50 euros
+  the full suite for each of 30 commits       1,008,870    3.03 euros
+  smoke for each commit, full at night          276,539    0.83 euros

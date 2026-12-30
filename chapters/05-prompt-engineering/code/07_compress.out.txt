@@ -1,0 +1,5 @@
+full + 6 turns   both  80%   category  88%   urgency  90%   unparsed  0%     535 in /   14 out tokens   1.02s
+compact + 6 turns both  72%   category  80%   urgency  90%   unparsed  0%     464 in /   14 out tokens   0.64s
+compact, inline  both  75%   category  80%   urgency  95%   unparsed  0%     377 in /   14 out tokens   0.87s
+compact + 2 turns both  68%   category  78%   urgency  90%   unparsed  0%     292 in /   14 out tokens   0.51s
+compact, 0 shot  both  62%   category  72%   urgency  90%   unparsed  0%     191 in /   14 out tokens   0.58s

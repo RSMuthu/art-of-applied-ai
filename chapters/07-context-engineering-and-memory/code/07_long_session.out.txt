@@ -1,0 +1,4 @@
+invoices   tokens   right of 9   first answer, s   missed
+      12      654            9               4.4   
+     100    3,647            9              23.7   
+     300   10,414            9              83.8   

@@ -1,0 +1,12 @@
+apiVersion: harnessweaver/v1
+kind: Tool
+metadata: { name: list_files, version: 1.0.0, owner: kestrel-it }
+spec:
+  handler: "guarded_agent.drive:list_files"
+  description: 'List all files in a folder with their sizes. Use "" for the whole drive.'
+  input_schema:
+    type: object
+    properties: { folder: { type: string } }
+    required: [folder]
+  side_effect: read
+  risk: low

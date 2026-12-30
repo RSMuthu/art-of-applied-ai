@@ -1,0 +1,9 @@
+514,787 characters, 1,000 rules
+first rules:  ' t'  ' a'  'he'  'in'  'on'  'te'  're'  ' the'
+last rules:   'new'  ' generic'  ' field'  ' inser'  'ses' 
+
+ 28 letters,   5 tokens:  the| function| returns| a| value
+ 22 letters,   9 tokens:  the| inv|o|i|ce| is| over|d|ue
+ 27 letters,  19 tokens:  d|ie| R|ec|h|n|un|g| is|t| |ü|b|er|f|ä|l|li|g
+ 10 letters,   7 tokens:  st|ra|w|b|er|r|y
+ 11 letters,  11 tokens:  1|2|3|4|5| |+| |6|7|8

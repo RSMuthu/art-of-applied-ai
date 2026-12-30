@@ -1,0 +1,8 @@
+                         answered   middle wait   calls to the dead model
+no plan                      0           30 s               600
+try again                    0          120 s             2,400
+second model               600           36 s               600
+second model and fuse      600            6 s                14
+
+and if the browser, our service and the gateway each try four times?
+  one click, 64 calls

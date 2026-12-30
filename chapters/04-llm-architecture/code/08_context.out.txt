@@ -1,0 +1,4 @@
+invoices  window   tokens read   fact in front   fact at the end
+      50    2048           739   found           found
+     200    2048         1,026   lost            found
+     200    8192         2,839   found           found

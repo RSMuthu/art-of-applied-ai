@@ -1,0 +1,6 @@
+                                      first word   last word
+a short prompt, a short answer             0.1 s       0.4 s
+3,000 tokens of price list in it          12.2 s      12.5 s
+the same list, another question            0.1 s       0.5 s
+the question before the list              12.2 s      12.6 s
+a short prompt, a long answer              0.2 s      12.7 s

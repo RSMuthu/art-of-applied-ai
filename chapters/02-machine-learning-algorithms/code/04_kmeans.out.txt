@@ -1,0 +1,29 @@
+40 tickets, 768 numbers each
+
+k=2  spread 19.35
+k=3  spread 18.35
+k=4  spread 17.61
+k=5  spread 16.56
+k=6  spread 16.11
+k=7  spread 15.43
+k=8  spread 14.61
+
+group 0: 4 account
+  Please transfer ownership of our workspace from me (I'm leaving the company 
+  We need to remove a former employee's access today, but the remove button is
+
+group 1: 4 feature_request, 1 how_to, 1 billing
+  Would love it if Tallybook could send invoices over WhatsApp, most of our cl
+  Is there a way to set default payment terms to Net 30 for all new clients?
+
+group 2: 6 billing
+  We were charged twice for the March invoice run. $1,240 left our account twi
+  Our plan says 5 users but we were billed for 7. Can you check and correct th
+
+group 3: 3 account, 2 bug, 1 feature_request, 1 how_to
+  I can't log in. The 2FA code from my authenticator is always rejected and I'
+  Dark mode please! The white screen is painful at night.
+
+group 4: 8 bug, 6 how_to, 2 feature_request, 1 billing
+  Since about 9am nobody on our team can open any invoice. The page spins and 
+  How do I add my company logo to the invoice template? I looked in settings b

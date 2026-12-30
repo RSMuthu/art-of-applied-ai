@@ -1,0 +1,4 @@
+                             right   calls   tokens   one by one   at the same time
+one call with everything     10 of 10     1    2,522         27 s             27 s
+one agent                     9 of 10     2    8,071        172 s            172 s
+three agents                  7 of 10     6    6,193        110 s             61 s

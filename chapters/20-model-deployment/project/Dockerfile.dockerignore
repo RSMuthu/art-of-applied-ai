@@ -1,0 +1,6 @@
+*
+!pyproject.toml
+!uv.lock
+!chapters/20-model-deployment/project/gateway.toml
+!chapters/20-model-deployment/project/ai_gateway
+**/__pycache__

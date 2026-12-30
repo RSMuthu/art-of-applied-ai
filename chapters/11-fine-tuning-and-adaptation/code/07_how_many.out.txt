@@ -1,0 +1,6 @@
+exercises            both right   category right   of 40
+390, as written              22               35
+50 good ones                 16               28
+150 good ones                22               35
+362 good ones                24               34
+362, category only            -               35

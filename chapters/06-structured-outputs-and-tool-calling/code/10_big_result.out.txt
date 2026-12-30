@@ -1,0 +1,6 @@
+really: 59 payments, 12,475 euros
+
+dump: 1,649 prompt tokens
+  There are 40 payments to Figma. The total amount in euros is 13,419.
+summary: 166 prompt tokens
+  Based on the provided data, there are 59 payments to Figma, and the total amount is 12,475 euros.

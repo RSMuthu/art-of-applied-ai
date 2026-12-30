@@ -1,0 +1,9 @@
+tested    demo-support 51e2da581633
+  Unique identifier for each invoice to track transactions.
+
+next day  demo-support 043af53f6761
+  Identifier unique de chaque facture émise par une entreprise.
+
+startup check: REFUSE TO START, expected 51e2da581633
+own copy  demo-pinned  51e2da581633
+  Unique identifier for each invoice to track transactions.

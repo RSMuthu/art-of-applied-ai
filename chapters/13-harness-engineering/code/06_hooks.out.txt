@@ -1,0 +1,10 @@
+SHOP_API_KEY=[secret]
+
+Error: There's no file reports/q1.md. In that folder are: 2025-q4.md, 2026-q1.
+Error: There's no file reports/q1.md. In that folder are: 2025-q4.md, 2026-q1.
+Error: You've done exactly this twice. Try another way, or give up.
+
+the log:
+  read_file {"path": ".env"} -> 22 characters
+  read_file {"path": "reports/q1.md"} -> 93 characters
+  read_file {"path": "reports/q1.md"} -> 93 characters

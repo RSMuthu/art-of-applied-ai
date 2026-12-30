@@ -1,0 +1,27 @@
+billing high: Tallybook is charging us for the 'Premium' plan, but our account name is 'Tallybook - Test', not 'Tallybook', which suggests incorrect billing information.
+
+billing normal: Tallybook's plans are unclearly priced. Can you refund our company for the last month since we're struggling to make sense of your pricing structure. Please clarify fees for add-ons.
+
+billing low: Hi, I've noticed that your pricing plans don't seem to be clearly displayed in the app. Could you please provide a detailed breakdown of your pricing tiers, including any potential discounts for annual payments?
+
+bug high: Having a major issue with PDF invoices. When sent, they're being generated with a default logo of a different company. Can't keep sending out incorrect invoices to clients.
+
+bug normal: Invoices keep repeating every month. Clients are getting confused. Can you fix so it only shows one per month? Found workaround by changing date, but this isn't ideal.
+
+bug low: The "Save as Draft" button on the invoice editor seems to be working intermittently, occasionally saving the changes but often not. I've tried clicking the button multiple times with inconsistent results.
+
+account high: I'm having trouble logging in to Tallybook. I'm getting a strange message that says I'm logged in, but I still need to enter my password. This is on my main computer and my iPhone.
+
+account normal: Cannot access Tallybook after new user added. Existing admin left company, new one not recognised. Stuck in login loop. Previous admin not responding. Please help.
+
+account low: I'm the accountant for our small business and I'm having trouble accessing Tallybook after losing my phone. Can I recover the account linked to the lost device?
+
+how_to normal: Hi, I'm trying to set payment terms on our invoices but I can't find the correct field. It's currently set up this way in the account. How can I add or change payment terms?
+
+how_to low: I'm having trouble setting reminders in Tallybook. Can you point me to the right settings? I'm having trouble finding where to set how many days before an invoice is due the reminder goes out.
+
+feature_request normal: Currently using Tallybook for invoicing, but a major issue is that I need to link client contracts to specific invoices, which isn't currently a feature. Workaround is using a separate document, but ideally would be integrated within the app.
+
+feature_request low: I need to link invoices to online accounting software like QuickBooks or Xero. It would save me hours of manual data entry, but currently, this feature is not available in Tallybook.
+
+390 tickets

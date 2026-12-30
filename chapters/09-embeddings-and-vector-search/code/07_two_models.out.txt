@@ -1,0 +1,4 @@
+167 paragraphs, 42 queries, 166 numbers per vector
+old index, old query    98% right
+new index, new query    93% right
+old index, new query     2% right

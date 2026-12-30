@@ -1,0 +1,11 @@
+'paid' in 'client paid bank' and in 'bank paid client'
+  meaning only       0.000 apart
+  meaning + position 0.576 apart
+
+          words alike after the stack    says 8 words backwards
+blocks    replace        add             replace        add
+     1       0.73       0.01                100%       100%
+     4       1.00       0.07                 29%       100%
+     8       1.00       0.14                 12%       100%
+
+one block at the size of the smallest GPT-2: 7,087,872 weights

@@ -1,0 +1,9 @@
+1 at the same time, 20 of 20 answered, 30 a minute
+  first word: the middle one 0.3 s, 1 of 20 0.3 s
+  last word : the middle one 2.0 s, 1 of 20 3.2 s
+4 at the same time, 20 of 20 answered, 51 a minute
+  first word: the middle one 0.7 s, 1 of 20 1.1 s
+  last word : the middle one 4.3 s, 1 of 20 6.7 s
+8 at the same time, 20 of 20 answered, 54 a minute
+  first word: the middle one 4.7 s, 1 of 20 6.3 s
+  last word : the middle one 8.2 s, 1 of 20 11.0 s

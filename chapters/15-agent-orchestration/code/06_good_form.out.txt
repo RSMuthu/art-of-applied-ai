@@ -1,0 +1,15 @@
+first try, the order at the end       30 of 40
+    boathouse: [5, 1050, 100, True, True]
+    forest-lodge: [12, 1180, 90, True, True]
+    lighthouse: [2, 980, 1, False, False]
+    mountain-hut: [2, 900, 60, True, False]
+    old-mill: [2, 1, 1, True, False]
+first try, the order at the start     36 of 40
+    forest-lodge: [12, 1180, 90, True, True]
+    lighthouse: [8, 980, 980, True, True]
+    old-mill: [13, 1420, 1420, True, True]
+better names, the order at the end    37 of 40
+    lighthouse: [8, 980, 0, True, False]
+    mountain-hut: [2, 900, 60, True, False]
+    old-mill: [13, 1420, 0, True, True]
+better names, the order at the start  40 of 40

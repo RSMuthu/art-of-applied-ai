@@ -1,0 +1,5 @@
+max_tokens=150: used 150, finish_reason=length
+  JSONDecodeError: Unterminated string starting at: line 8 column 12 (char 335)
+  ends with: ": 6, "price": 6.50},   {"name": "item 7
+max_tokens=1000: used 282, finish_reason=stop
+  items: 12

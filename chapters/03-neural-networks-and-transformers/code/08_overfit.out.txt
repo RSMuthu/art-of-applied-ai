@@ -1,0 +1,12 @@
+100 rows     loss on them    loss on 2,000 new rows
+step    0          0.687                    0.694
+step   50          0.292                    0.432
+step  100          0.233                    0.493
+step  200          0.143                    0.725
+step  500          0.021                    1.930
+step 1000          0.002                    3.315
+step 1500          0.001                    4.179
+
+keep the best checkpoint: step 50, loss 0.432
+dropout 0.5  last step 1.486, best 0.428 at 50
+2,000 rows   last step 0.404, best 0.389 at 500

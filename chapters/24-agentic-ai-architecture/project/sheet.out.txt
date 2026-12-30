@@ -1,0 +1,13 @@
+360,000 mails a month cost 1,562 $, or 0.43 cents each
+busiest hour: 5.5 calls at the same time, so ask for 8
+
+nobody has measured these. What if they're 50% higher?
+  calls_a_mail          +50%
+  large_model_share     +31%
+  cached_share          -25%
+  retries                +2%
+
+promise    judged    good   target   budget left
+available   5,000   99.6%    99.5%           28%
+fast        4,982   97.0%    95.0%           41%
+right         204   90.2%    93.0%            0%   nothing new goes live

@@ -1,0 +1,56 @@
+# Every number that the design stands on. Who says so, and since when?
+# source = "measured", "contract", or "guess"
+
+[mails_a_day]
+value = 12000
+source = "measured"
+from = "mail server, 40 shops, October and November"
+checked = 2026-12-01
+
+[peak_factor]
+value = 4.0
+source = "measured"
+from = "busiest hour of the summer sale, against the average hour"
+checked = 2026-08-03
+
+[calls_a_mail]
+value = 3.2
+source = "guess"
+from = "read, look up, write, and sometimes check"
+checked = 2026-12-10
+
+[input_tokens]
+value = 2400
+source = "measured"
+from = "trial with 500 mails of three shops"
+checked = 2026-12-10
+
+[cached_share]
+value = 0.5
+source = "guess"
+from = "rules and shop profile come first and stay the same"
+checked = 2026-12-10
+
+[output_tokens]
+value = 180
+source = "measured"
+from = "trial with 500 mails of three shops"
+checked = 2026-12-10
+
+[retries]
+value = 0.04
+source = "guess"
+from = "no provider tells you that before you sign"
+checked = 2026-12-10
+
+[large_model_share]
+value = 0.10
+source = "guess"
+from = "mails that the small model isn't sure about"
+checked = 2026-12-10
+
+[seconds_a_call]
+value = 3.0
+source = "measured"
+from = "trial, middle of all calls"
+checked = 2026-12-10

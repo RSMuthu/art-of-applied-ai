@@ -1,0 +1,8 @@
+by hand: 0.96 and 0.0
+768 numbers for each sentence, the first five: [ 0.071  0.061 -0.212  0.014  0.036]
+How do I get my money back?          1.00  0.77  0.73  0.65  0.71  0.65
+Our refund policy                    0.77  1.00  0.70  0.62  0.67  0.62
+I want to return these shoes.        0.73  0.70  1.00  0.64  0.57  0.63
+The bank of the river is muddy.      0.65  0.62  0.64  1.00  0.68  0.62
+The bank charges a monthly fee.      0.71  0.67  0.57  0.68  1.00  0.58
+Wie bekomme ich mein Geld zurück?    0.65  0.62  0.63  0.62  0.58  1.00

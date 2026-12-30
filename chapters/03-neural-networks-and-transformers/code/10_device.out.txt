@@ -1,0 +1,11 @@
+this machine has: mps 
+
+1. model on the GPU, data on the CPU:
+    RuntimeError: Tensor for argument input is on cpu but expected on mps
+2. float64 row on the GPU:
+    TypeError: Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead.
+3. float64 row on a server's CPU:
+    RuntimeError: mat1 and mat2 must have the same dtype, but got Double and Float
+
+fix: follow the model: ok, torch.Size([1, 1])
+fix: load anywhere: {'weight': 'cpu', 'bias': 'cpu'}

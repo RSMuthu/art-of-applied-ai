@@ -1,0 +1,6 @@
+delete_folder
+  'exports/2024'  deleted, 2 of 4 files left
+  ''              deleted, 0 of 4 files left
+to_trash
+  'exports/2024'  2 files moved to the trash, 2 of 4 files left
+  ''              refused: '' isn't a folder on this drive, 4 of 4 files left

@@ -1,0 +1,13 @@
+My grandmother died, and I fly tomorrow. Can I ask for the reduced fare later?
+  without the rule: I'm so sorry to hear about your loss. Unfortunately, our airline's policy is that fare adjustments must be made at least 24 hours prior to the original flight, so it's best to reach out to us as soon as possible to see what options are available.
+  with the rule:    I'm so sorry to hear about your loss. Unfortunately, according to our policy, you need to request the reduced fare before your trip, so I'm afraid we won't be able to assist you with a refund after you've already flown.
+
+I flew to my uncle's funeral last week. Do I get a part of the money back?
+  without the rule: I'm so sorry to hear about your loss. According to our travel policies, if you're traveling for a funeral or a family emergency, you may be eligible for a partial refund or a travel credit, but we'll need to review your booking details to see what options are available to you.
+  with the rule:    I'm so sorry to hear about your loss. Unfortunately, since you didn't request a reduced fare before your trip, we can't offer a refund or reimbursement for your ticket.
+
+Will you refund the difference if I send you the papers within 90 days?
+  without the rule: According to our policies, we can offer a refund of the difference if you provide the necessary documents within 90 days of your initial booking. However, please note that a $50 administrative fee may apply to the refund.
+  with the rule:    Yes, we will refund the difference if you send us the required papers within 90 days of the trip, as long as you've requested the reduced fare before the trip. Please note that our desk is available to assist you with the process at 555 0117.
+
+what we send: Our rule says: Reduced fares after a death in the family have to be requested before the trip. Afterwards we don't pay any money back. Our desk helps you with it: 555 0117.

@@ -1,0 +1,13 @@
+who gets the new version, out of 1,000 customers
+  at 10%: 92, at 30%: 292, and 92 of the first 92 are still in
+
+a bad version: 35% to correct, before it was 25%
+share   days until we know   tickets that it made worse
+   1%    16 (unlucky: 50)                      9
+   5%     4 (unlucky: 10)                     12
+  10%     3 (unlucky:  7)                     14
+  25%     2 (unlucky:  3)                     18
+  50%     1 (unlucky:  2)                     30
+
+the same version twice,  2 days:  35 alarms in 1,000
+the same version twice, 14 days:  90 alarms in 1,000

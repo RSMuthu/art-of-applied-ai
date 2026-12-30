@@ -1,0 +1,5 @@
+                                                       found   wrongly blamed
+Does the page say that?               the whole answer 5 of 5   3 of 3 answers
+Does the page say that?               each sentence    5 of 5   8 of 19 sentences
+Is that true, according to the page?  the whole answer 5 of 5   0 of 3 answers
+Is that true, according to the page?  each sentence    5 of 5   2 of 19 sentences

@@ -1,0 +1,14 @@
+WRONG None  really    23.4   ...23.40 euros were
+WRONG None  really    27.5   ...hat was paid in total: 27.50 EUR
+ok    45.0  really    45.0   ...* Total amount paid: $45.00
+ok    33.7  really    33.7   ...was paid in total?**: $33.70
+WRONG 60.0  really    58.0   ...* Total paid: £60.00
+WRONG None  really  1240.0   ...* Total amount paid: 1.240,00 EUR
+ok    40.0  really    40.0   ...* Total paid: $40.00
+WRONG None  really   18.49   ...* Total paid: 18.49 €
+WRONG None  really  203.35   ...total amount paid was 203.35 EUR, on 30
+ok    9.8   really     9.8   ...* Total amount paid: £9.80
+ok    64.99 really   64.99   ...* Total paid: $64.99
+ok    80.0  really    80.0   ...was paid in total?**: $80.00
+
+6 of 12 right

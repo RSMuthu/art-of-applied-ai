@@ -1,0 +1,11 @@
+round 0: practice 9 of 24, exam 11 of 16
+round 1: practice 18 of 24, exam 12 of 16 -> keep
+round 2: practice 19 of 24, exam 14 of 16 -> keep
+round 3: practice 19 of 24, exam 14 of 16 -> throw away
+round 4: practice 20 of 24, exam 12 of 16 -> throw away
+
+the rules in the end:
+1. Workshop: wheel, chain, spoke, brake pads, gears
+2. Logistics: parcel, delivery, tracking, address, lamp, helmet, bike
+3. Accounts: invoice, payment, lease, discount, phone
+4. Shop: single item, lamp, helmet, bike, window

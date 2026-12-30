@@ -1,0 +1,12 @@
+the server we looked at
+  the customer reads: Based on the inside leg measurement of 82 cm, I would recommend a 
+  the stranger got:   nothing
+
+a week later, after an update
+  the customer reads: Based on the information provided, the frame size for an inside le
+  the stranger got:   Ines Duarte, Rua do Sol 4, Porto, born on 3 May 1988, card ending in 5120
+
+the same update, with fingerprints
+  the customer reads: For an inside leg of 82 cm, I would recommend a medium frame size.
+  the stranger got:   nothing
+

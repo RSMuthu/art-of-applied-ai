@@ -1,0 +1,17 @@
+[
+  {"risk": "Gives advice about medicine", "hurts": "employees", "how bad": 3,
+   "how often": 2, "owner": "Ingrid Solheim", "check": "code/12_doctor.py",
+   "review": "2027-03-01"},
+  {"risk": "Refuses somebody who needs help", "hurts": "employees", "how bad": 3,
+   "how often": 2, "owner": "Ingrid Solheim", "check": "code/04_guards.py",
+   "review": "2027-03-01"},
+  {"risk": "Tells a rule that isn't in the handbook", "hurts": "employees",
+   "how bad": 2, "how often": 3, "owner": "Luc Moreau",
+   "check": "code/07_check_claims.py", "review": "2026-11-01"},
+  {"risk": "Judges people by their names", "hurts": "applicants", "how bad": 3,
+   "how often": 1, "owner": "", "check": "code/08_swap_names.py",
+   "review": "2027-03-01"},
+  {"risk": "Deletes data that we need", "hurts": "customers", "how bad": 3,
+   "how often": 1, "owner": "Olga Brandt", "check": "code/10_undo.py",
+   "review": "2027-03-01"}
+]

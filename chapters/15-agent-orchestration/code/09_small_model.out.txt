@@ -1,0 +1,5 @@
+the agent has ...              first prompt    solved    tokens
+all 8 tools                           2,432    0 of 6    15,892
+3 tools                                 802    0 of 6     6,052
+8 tools and a list of files           2,479    4 of 6    17,060
+3 tools and a list of files             849    5 of 6     7,488

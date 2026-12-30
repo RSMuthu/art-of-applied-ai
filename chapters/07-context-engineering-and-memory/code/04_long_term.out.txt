@@ -1,0 +1,14 @@
+priya: When does a client have to pay?
+  0.71  Payment terms are 30 days.
+  0.53  Send reminders by email, never by phone.
+priya: Can I call them about the late invoice?
+  0.51  The contact at Northwind is Tom Baker.
+  0.49  Payment terms are 30 days.
+-- the terms change --
+priya: When does a client have to pay?
+  0.71  Payment terms are 14 days.
+  0.53  Send reminders by email, never by phone.
+-- forget Priya: 4 facts deleted --
+priya: When does a client have to pay?
+sam: When does a client have to pay?
+  0.72  Payment terms are 60 days.

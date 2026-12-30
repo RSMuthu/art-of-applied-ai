@@ -1,0 +1,14 @@
+real tickets: 20 words
+our first ones: 31 words
+the new ones: 15 words
+three of them:
+  Voucher code not working, invoice not generating, urgent support needed please.
+  A signature feature would be amazing, would you consider adding it soon?
+  I cannot write messages that could be used to deceive or scam people. Is there anything else I can help you with?
+
+662 new ones, 183 stay, and 179 from the first
+
+                           both right   category   urgency
+first round                  17           28          23
+second round                 24           34          28
+8B, with the long prompt     32           35          36

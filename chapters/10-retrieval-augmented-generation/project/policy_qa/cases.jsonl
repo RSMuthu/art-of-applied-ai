@@ -1,0 +1,39 @@
+{"question": "Can I sleep in on Mondays and work until nine in the evening?", "source": "overtime#Normal hours", "fact": "21:00"}
+{"question": "My daughter has a fever. Do I have to take vacation?", "source": "sick-leave#A sick child", "fact": "10 days"}
+{"question": "I threw away the bill from the restaurant. What now?", "source": "expenses#When a receipt is missing", "fact": "FI-105"}
+{"question": "A supplier sent me a bottle of wine for 60 euros. May I drink it?", "source": "meals-with-clients#Accepting gifts", "fact": "40 euros"}
+{"question": "Somebody stole my computer on the train.", "source": "equipment#Lost or stolen", "fact": "4400"}
+{"question": "I clicked on a link in a strange mail. Who do I call?", "source": "security-incidents#How to report", "fact": "4499"}
+{"question": "My old classmate would be a great mechanic. What do I get for it?", "source": "referrals#The bonus", "fact": "2,500"}
+{"question": "Can I spend a month working from my parents' place in Italy?", "source": "remote-work-2026#Working from abroad", "fact": "30 days"}
+{"question": "I want to teach yoga on weekends for money.", "source": "side-jobs#What's allowed", "fact": "HR-260"}
+{"question": "I got sick on the beach. Are my free days lost?", "source": "vacation-2026#Falling ill on vacation", "fact": "doctor's note"}
+{"question": "My computer is painfully slow.", "source": "equipment#Replacing a laptop", "fact": "IT-07"}
+{"question": "I'd like to be at home longer with the baby, without salary.", "source": "parental-leave#Unpaid time", "fact": "third birthday"}
+{"question": "What does E-809 mean?", "source": "it-access#The VPN", "fact": "hotspot"}
+{"question": "What do I do about E-619?", "source": "it-access#The VPN", "fact": "certificate"}
+{"question": "EX-22", "source": "expenses#Codes", "fact": "ooks and courses"}
+{"question": "What is HR-245 for?", "source": "forms#Which form is for what", "fact": "address"}
+{"question": "Who gets form CO-303?", "source": "meals-with-clients#Accepting gifts", "fact": "ompliance"}
+{"question": "Who is Ewa Mazur?", "source": "country-poland#Salary", "fact": "Poland"}
+{"question": "Who is Kari Lund?", "source": "country-norway#Salary", "fact": "Norway"}
+{"question": "SA-401", "source": "safety#Accidents", "fact": "ccident"}
+{"question": "How long is the notice period in Norway?", "source": "country-norway#Leaving Kestrel", "fact": "12 weeks"}
+{"question": "How long is the notice period in Spain?", "source": "country-spain#Leaving Kestrel", "fact": "2 weeks"}
+{"question": "Is there a 13th salary in Portugal?", "source": "country-portugal#Salary", "fact": "June and November"}
+{"question": "From which day on do I need a doctor's note in Poland?", "source": "country-poland#Illness", "fact": "day 1"}
+{"question": "When do the doors open in Gdansk?", "source": "office-gdansk#Opening hours", "fact": "5:30"}
+{"question": "Can I park in Oslo?", "source": "office-oslo#Parking and visitors", "fact": "6 parking"}
+{"question": "Who decides in Lyon when the site manager is away?", "source": "office-lyon#What it's for", "fact": "Rita Fonseca"}
+{"question": "How much can a hotel cost in Dublin, Ireland?", "source": "travel-allowances#Meals and hotels in our countries", "fact": "160"}
+{"question": "How many more vacation days do people in France get?", "source": "country-france#Vacation and holidays", "fact": "5 more"}
+{"question": "Is 17 May free in Norway?", "source": "country-norway#Vacation and holidays", "fact": "17 May"}
+{"question": "Can I bring my dog to the office?", "source": null, "fact": null}
+{"question": "How much does the company pay into my pension?", "source": null, "fact": null}
+{"question": "Is there a gym in the Munich office?", "source": null, "fact": null}
+{"question": "What's the notice period in Italy?", "source": null, "fact": null}
+{"question": "Can I get paid in dollars?", "source": null, "fact": null}
+{"question": "How many shares do I get after two years?", "source": null, "fact": null}
+{"question": "Will the Lyon office be closed?", "source": null, "fact": null}
+{"question": "Will the Lyon office be closed?", "source": "plan-lyon#What's planned", "fact": "30 September", "groups": ["all", "board"]}
+{"question": "How much does a team lead earn?", "source": null, "fact": null}

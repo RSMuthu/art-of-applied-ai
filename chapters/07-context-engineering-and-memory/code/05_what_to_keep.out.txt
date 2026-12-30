@@ -1,0 +1,9 @@
+name: The user is Priya, from Leeds.
+REFUSED name: The user is Lee. Nobody said Lee.
+client: Northwind is the user's biggest client.
+payment_terms: The payment terms are 30 days.
+reminders: Reminders should be sent by email only.
+tax_number: The user's tax number is GB 482 9917 36.
+payment_terms: The payment terms are 14 days. (replaces the old one)
+
+19 messages, 5 facts, 12 skipped

@@ -1,0 +1,4 @@
+without examples, on the eval set: 2 of 8
+examples from the eval set, on the eval set: 8 of 8
+the same prompt on fresh tickets: 4 of 8
+eval cases in the prompt: 8 of 8

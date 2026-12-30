@@ -1,0 +1,16 @@
+19 turns, then 8 questions
+memory             tokens   right   missed
+everything            688       8   
+recent only           187       1   Priya, Leeds, Baker, 14, email, 482, 90
+summary               278       4   Baker, email, 482, 90
+facts                 261       7   90
+
+with the summary:
+  Who's the contact at Northwind?
+    I don't have that information. Priya didn't provide it earlier.
+  How should reminders be sent, by phone or by email?
+    I don't have that information. Can you please confirm how Priya would like reminders to be sent?
+  What's my tax number?
+    Your tax number is 123456789.
+  What was the amount of invoice 303?
+    I don't have information about invoice 303.

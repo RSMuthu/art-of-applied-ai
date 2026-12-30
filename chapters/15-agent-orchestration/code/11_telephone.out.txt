@@ -1,0 +1,10 @@
+each call gets only the last text
+"Join us for a romantic candlelit dinner by the lake's edge. Enjoy soft melodies played live by a guitarist under the stars. A perfect evening to unwind and connect with loved ones."
+
+each call gets the question and the listings, too
+"Let's have a BBQ on the lake house's terrace, followed by a rowing boat trip under the stars and a campfire on the jetty. We can bring some guitars and have a sing-along, and the kids can try to spot some fireflies. It'll be a night to remember!"
+
+the program carries the facts
+yes  The Farmhouse: 14 beds, 1,370 euros with cleaning, dogs: True
+no   The Lake House: 12 beds, 1,630 euros with cleaning, dogs: True
+"Get ready to laugh, dance, and make unforgettable memories with friends and family on a Saturday evening in the cozy barn, where the pizza oven will be fired up and the table football will be ready for a friendly tournament!"

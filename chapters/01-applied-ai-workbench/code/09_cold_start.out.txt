@@ -1,0 +1,7 @@
+first request, model unloaded: 3.52s
+second request:                0.11s
+unloads at 2026-12-22T20:48, now 2026-12-22T20:43
+
+warm-up at startup:            1.05s
+first request after it:        0.16s
+unloads at 2026-12-23T20:43

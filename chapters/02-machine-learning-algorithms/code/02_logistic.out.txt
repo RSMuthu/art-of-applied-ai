@@ -1,0 +1,14 @@
+amount           +0.49
+terms_days       -0.24
+past_late_share  +1.12
+past_invoices    -0.34
+bias             -0.57
+
+late in the new invoices: 37%
+right with the model:     76%
+right by always saying 'on time': 63%
+  model says 0% to 20%: 142 invoices, 10% were late
+  model says 20% to 40%: 171 invoices, 28% were late
+  model says 40% to 60%:  91 invoices, 49% were late
+  model says 60% to 80%:  57 invoices, 77% were late
+  model says 80% to 100%:  39 invoices, 92% were late

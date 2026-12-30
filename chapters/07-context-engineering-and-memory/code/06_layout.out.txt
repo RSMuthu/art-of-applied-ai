@@ -1,0 +1,4 @@
+layout          tokens in 5 turns   from the cache   seconds
+clock_first                 6,899               1%       44.2
+facts_first                 6,894              64%       15.1
+stable_first                6,934              93%        3.9

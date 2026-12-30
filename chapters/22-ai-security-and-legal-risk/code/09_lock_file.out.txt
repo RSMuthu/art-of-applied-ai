@@ -1,0 +1,7 @@
+we asked for              26
+packages                 267
+files                  1,930
+files without a hash       0
+not from PyPI              0
+
+nothing after 2026-12-14, and the youngest is aiofile, 13 December

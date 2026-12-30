@@ -1,0 +1,16 @@
+# What the apps may ask for, and who answers. If the first one can't, the next one does.
+[models.fast]
+try = ["ollama_chat/llama3.1:8b"]
+input = 0.10    # dollars for a million tokens
+output = 0.40
+
+[models.smart]
+try = ["ollama_chat/llama3.3", "ollama_chat/llama3.1:8b"]
+input = 0.60
+output = 2.40
+
+[limits]
+seats = 4           # answers at the same time, as many as OLLAMA_NUM_PARALLEL
+line = 20           # people who may wait. The next one hears "come back later"
+first_word = 60     # seconds, then the next model in the list gets its chance
+per_minute = 120    # questions for each key

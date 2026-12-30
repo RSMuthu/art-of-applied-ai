@@ -1,0 +1,9 @@
+gateway for all models           4 weeks   used by 2   a platform
+traces and costs                 5 weeks   used by 2   a platform
+eval runner                      6 weeks   used by 1   belongs to shop mails
+prompt editor for everybody      9 weeks   used by 0   a guess
+agent framework                 14 weeks   used by 0   a guess
+search as a service              8 weeks   used by 1   belongs to chat
+GPU cluster                     11 weeks   used by 0   a guess
+
+57 weeks of work: 9 for something shared, 34 for something that nobody uses

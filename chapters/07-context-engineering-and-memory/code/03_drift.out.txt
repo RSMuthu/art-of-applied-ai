@@ -1,0 +1,14 @@
+turns   kept of 7: rolling   from the source
+    6                    6                 6
+   12                    2                 6
+   18                    3                 6
+
+ROLLING
+Here is a summary of the conversation for the new assistant:
+
+Priya's studio has 8 new invoices (301-306, 308, 309, 310, 311) and 1 new request (307). Northwind's payment terms are now 14 days. New invoices include payments to Ember, Fjord, Acme, Birch, Cobalt, and Dune. Please be aware of these new requests and payment terms.
+
+FROM THE SOURCE
+Here's a summary of the conversation for the assistant who takes over:
+
+Priya is the owner of a design studio in Leeds. She has a client named Northwind with contact Tom Baker. Her payment terms are 14 days (previously 30 days), and she prefers email reminders only. She needs invoices created for the following clients: Acme, Birch, Cobalt, Dune, Ember, Fjord, and Northwind (Tom Baker).

@@ -1,0 +1,4 @@
+prefixes                      answer first   answer above its lookalike
+none                              3 of 8                    3 of 8
+document for both                 0 of 8                    0 of 8
+query and document                6 of 8                    7 of 8

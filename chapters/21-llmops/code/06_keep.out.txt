@@ -1,0 +1,3 @@
+four answers                     4 with numbers, 4 with words
+after the cleaning at night      3 with numbers, 2 with words
+the bakery wants to be forgotten 3 with numbers, 1 with words

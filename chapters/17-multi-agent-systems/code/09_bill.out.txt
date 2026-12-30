@@ -1,0 +1,6 @@
+the same task, on five days
+  day 1:  16 agents,  84,407 tokens    with a cap: 12 agents, 60,257, stopped
+  day 2:  16 agents, 100,237 tokens    with a cap: 12 agents, 78,883, stopped
+  day 3:   4 agents,  25,716 tokens    with a cap:  4 agents, 25,716, done
+  day 4:  91 agents, 533,060 tokens    with a cap: 12 agents, 63,952, stopped
+  day 5:   4 agents,  30,191 tokens    with a cap:  4 agents, 30,191, done

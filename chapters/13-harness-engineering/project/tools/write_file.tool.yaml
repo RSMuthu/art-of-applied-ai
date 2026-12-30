@@ -1,0 +1,12 @@
+apiVersion: harnessweaver/v1
+kind: Tool
+metadata: { name: write_file, version: 1.0.0, owner: kestrel-it }
+spec:
+  handler: "guarded_agent.drive:write_file"
+  description: Create a text file, or replace the text of an existing one.
+  input_schema:
+    type: object
+    properties: { path: { type: string }, text: { type: string } }
+    required: [path, text]
+  side_effect: write_internal
+  risk: medium

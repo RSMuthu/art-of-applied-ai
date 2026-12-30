@@ -1,0 +1,20 @@
+gradient limit: None
+  step   0  loss         27.8  gradient size      12.89
+  step  50  loss        0.494  gradient size      3.266
+  step  98  loss       0.7482  gradient size      10.21
+  step  99  loss         5717  gradient size  1.041e+04
+  step 100  loss    9.766e+28  gradient size        inf
+  step 101  loss          nan  gradient size        nan
+  step 199  loss          nan  gradient size        nan
+  step 200  loss          nan  gradient size        nan
+  step 398  loss          nan  gradient size        nan
+gradient limit: 5.0
+  step   0  loss         27.8  gradient size      12.89
+  step  50  loss        17.84  gradient size      15.19
+  step  98  loss        1.108  gradient size      20.24
+  step  99  loss         6379  gradient size       8323
+  step 100  loss       0.6452  gradient size      2.326
+  step 101  loss       0.7268  gradient size      7.653
+  step 199  loss         1324  gradient size       2654
+  step 200  loss       0.4938  gradient size      4.381
+  step 398  loss       0.5224  gradient size      3.061

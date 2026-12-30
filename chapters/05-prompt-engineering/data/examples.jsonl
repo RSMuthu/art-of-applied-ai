@@ -1,0 +1,6 @@
+{"id": "E1", "text": "The invoice editor crashes whenever we click Save, so nothing we create gets stored. Tried two browsers.", "category": "bug", "urgency": "high"}
+{"id": "E2", "text": "We were charged sales tax although we're tax-exempt. Certificate attached. Please fix it from next month.", "category": "billing", "urgency": "normal"}
+{"id": "E3", "text": "Where can I change the colour of the invoice header?", "category": "how_to", "urgency": "low"}
+{"id": "E4", "text": "Our only admin left the company and we're locked out. Nobody can approve invoices. Can you reset admin access?", "category": "account", "urgency": "high"}
+{"id": "E5", "text": "Please add Spanish as an invoice language.", "category": "feature_request", "urgency": "low"}
+{"id": "E6", "text": "The footer text on the dashboard overlaps the sidebar on small screens.", "category": "bug", "urgency": "low"}

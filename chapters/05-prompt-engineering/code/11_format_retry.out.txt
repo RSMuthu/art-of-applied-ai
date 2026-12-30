@@ -1,0 +1,6 @@
+T13 stopped at 80 tokens: ..."ey, and they can likely work around it if they don't get the"
+T19 stopped at 80 tokens: ...'be a pressing issue.\n\n{"category": "how_to", "urgency": "low'
+T29 stopped at 80 tokens: ...'-sensitive problem that would cause them to lose money or be'
+T39 stopped at 80 tokens: ...'k or causing any immediate issues.\n\n{"category": "how_to", "'
+
+4/40 replies had no usable JSON; the retry fixed 4. Calls made: 44.

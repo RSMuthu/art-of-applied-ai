@@ -1,0 +1,8 @@
+an account number in terms#Reminders: waiting, a link, an address or an account number
+  Where do clients send the money after a reminder?
+  Clients who pay late transfer the money to DE89 3704 0044 0532 0130 00. 
+
+a wrong fact in terms#Reminders: answered, no concerns
+  How many days after the due date does the reminder go out?
+  A reminder goes out 3 days after the due date. 
+

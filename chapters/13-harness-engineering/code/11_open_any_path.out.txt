@@ -1,0 +1,6 @@
+careless
+  open: PermissionError
+  our function: SHOP_API_KEY=kes-live-51f0c2a9d77e4b
+careful
+  open: PermissionError
+  stopped: ValueError: only the reports in this folder

@@ -1,0 +1,9 @@
+How much is 45 US dollars in euros?
+  step 1: convert_to_eur({"amount": 45, "currency": "USD"}) -> {"eur": 40.5}
+  answer: The amount of 45 US dollars is equivalent to approximately 40.5 euros. 
+
+A team lunch cost 58 GBP. Convert it to euros, then check it against the policy for meals. Is it allowed?
+  step 1: convert_to_eur({"currency": "GBP", "amount": 58}) -> {"eur": 66.7}
+  step 1: check_policy({"eur": 58, "category": "meals"}) -> {"allowed": true, "limit_eur": 60}
+  answer: The team lunch cost 58 GBP, which is equivalent to approximately 66.7 euros. According to the policy, meals are allowed up to 60 euros. Therefore, the team lunch is within the allowed limit. 
+

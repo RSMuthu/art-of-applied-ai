@@ -1,0 +1,10 @@
+first backward: w -16.0, b -8.0
+second backward: w -32.0, b -16.0
+
+always saying 'unusual': 55.4% right
+ 1 hidden neurons,   5 weights: 55.4%
+ 2 hidden neurons,   9 weights: 72.7%
+ 3 hidden neurons,  13 weights: 93.9%
+ 4 hidden neurons,  17 weights: 75.0%
+ 8 hidden neurons,  33 weights: 96.7%
+32 hidden neurons, 129 weights: 98.5%

@@ -1,0 +1,9 @@
+The order couldn't be saved because the printer PR-08 is offline. Click the "Retry" button to attempt resending the order once the printer is back online.
+
+ok    What is the error code? E-4117
+ok    Which printer is offline? PR-08
+ok    What is the number of the order? 20931
+ok    Since when does the order wait? 09:42
+ok    What is written on the button? Retry
+ok    Who is logged in? ines.moreau@kestrel.example
+ok    What is the name of the warehouse? not in the picture

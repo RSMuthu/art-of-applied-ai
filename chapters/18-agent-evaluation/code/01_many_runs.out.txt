@@ -1,0 +1,8 @@
+refund       - - - - -   0 of 5
+too late     - + + + +   4 of 5
+expensive    - - - - -   0 of 5
+not hers     - - - + -   1 of 5
+slot         + + + + +   5 of 5
+taken        - - - - -   0 of 5
+question     + - + + +   4 of 5
+two things   - - - - -   0 of 5

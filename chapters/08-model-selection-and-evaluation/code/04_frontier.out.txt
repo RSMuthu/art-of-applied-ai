@@ -1,0 +1,3 @@
+llama3.1:8b            87%     2.8 s   on the frontier
+mistral                60%     3.5 s   beaten: llama3.1:8b
+nemotron-3-nano:30b    93%     8.8 s   on the frontier

@@ -1,0 +1,11 @@
+-> {"jsonrpc": "2.0", "id": 1, "method": "server/discover", "params": {}}
+<- {"result": {"resultType": "complete", "supportedVersions": ["2026-07-28"], "capabiliti
+-> {"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}}
+<- {"result": {"resultType": "complete", "tools": [{"name": "read_ticket", "description":
+-> {"jsonrpc": "2.0", "id": 3, "method": "tools/call", "params": {"name": "read_ticket", 
+<- {"result": {"resultType": "complete", "content": [{"type": "text", "text": "4711: The 
+-> {"jsonrpc": "2.0", "id": 4, "method": "tools/call", "params": {"name": "read_ticket", 
+<- {"result": {"resultType": "complete", "content": [{"type": "text", "text": "There's no
+tools: ['read_ticket']
+4711: error=False, 4711: The gears jump
+9999: error=True, There's no ticket 9999. The numbers go from 4711 to 4716.

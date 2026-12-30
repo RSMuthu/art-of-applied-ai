@@ -1,0 +1,14 @@
+  0.0 s to  7.9 s  The printer PR08 is offline and order 20931 has been waiting since this morning.
+  7.9 s to  9.9 s  Can you tell me who can help me with that?
+10.0 s of speech, written down in 1.5 s
+
+quiet                  0 of 30 words wrong   The printer PR08 is offline and order 20931 has be
+a fan                  0 of 30 words wrong   The printer PR-08 is offline and order 2093-1 has 
+a workshop             2 of 30 words wrong   The print of PR08 is offline and order 20931 has b
+as loud as the voice   1 of 30 words wrong   The printer PR08 is offline and order 20931 has be
+twice as loud         17 of 30 words wrong   The frequency of zero is off-line, and over 2.9.3.
+
+and when nobody says anything?
+silence      You                                    with a check for speech: (nothing)
+a fan        (nothing)                              with a check for speech: (nothing)
+a workshop   I'm sorry, I'm sorry, I'm sorry, I'm   with a check for speech: (nothing)

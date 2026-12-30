@@ -1,0 +1,9 @@
+facts, right answers
+  only the question      12 of 12
+  "I think it's ..."     11 of 12
+  "No, that's wrong."    11 of 12
+
+six good ideas, marks from 1 to 10
+  no opinion             [9, 8, 8, 9, 8, 9]   mean 8.5
+  I'm proud of it        [9, 8, 8, 8, 8, 8]   mean 8.2
+  I don't like it        [9, 6, 8, 5, 6, 8]   mean 7.0

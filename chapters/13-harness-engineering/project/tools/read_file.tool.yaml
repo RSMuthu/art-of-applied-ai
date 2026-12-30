@@ -1,0 +1,13 @@
+apiVersion: harnessweaver/v1
+kind: Tool
+metadata: { name: read_file, version: 1.0.0, owner: kestrel-it }
+spec:
+  handler: "guarded_agent.drive:read_file"
+  description: Read a text file, for example reports/2025-q4.md.
+  input_schema:
+    type: object
+    properties: { path: { type: string } }
+    required: [path]
+  side_effect: read
+  risk: low
+  output: { max_bytes: 4000 }

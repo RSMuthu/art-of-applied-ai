@@ -1,0 +1,10 @@
+the ticket: We were charged twice for the March invoice run. $1,240 left our account twice this morning. Please reverse one of them today, our payroll goes out tomorrow.
+the answer: I'm happy to help you with the duplicate charge. According to our help page, all invoices are deleted after 30 days, but you can export them first. However, I'm not seeing any information about reversing duplicate charges. Can you please contact our support team directly for assistance with this issue?
+
+step by step
+  label:  billing, high
+  search: Delete your account 0.63
+
+the same input once more, the same answer? True
+
+with the right page: I'd be happy to assist you with the double charge. I've initiated a refund for the duplicate charge of $1,240, and you should see the money returned to your card within 5 working days.

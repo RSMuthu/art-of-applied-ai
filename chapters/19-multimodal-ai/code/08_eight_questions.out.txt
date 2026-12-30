@@ -1,0 +1,8 @@
+the same eight questions, from people it has never heard
+  a man, US    8 of 8, distance 0.17 to 0.32
+  a woman, UK  8 of 8, distance 0.14 to 0.24
+  a man, UK    8 of 8, distance 0.20 to 0.29
+
+and something that isn't on the list
+  Do you have any coffee?  ->  Is my order lost? (0.36)
+  What's the weather like?  ->  What does the button do? (0.28)

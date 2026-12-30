@@ -1,0 +1,6 @@
+851,968 new numbers, next to 1,235,746,816 frozen ones
+
+after   0 exercises:  0 of 40 right
+after 200 exercises: 16 of 40 right, surprise 0.94
+after 400 exercises: 20 of 40 right, surprise 0.17
+after 600 exercises: 18 of 40 right, surprise 0.10

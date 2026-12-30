@@ -1,0 +1,7 @@
+bits     size   tickets   hesitates between   What is the capital of France?
+  16  3.09 GB   23 of 40          16 words   The capital of France is Paris.
+   8  1.64 GB   22 of 40          16 words   The capital of France is Paris.
+   6  1.25 GB   22 of 40          16 words   The capital of France is Paris.
+   4  0.87 GB   21 of 40          19 words   The capital of France is Paris.
+   3  0.68 GB   15 of 40          32 words   Paris.
+   2  0.48 GB    6 of 40      27,863 words   立edBy TDK gtsyONmattuzetp

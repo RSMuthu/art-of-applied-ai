@@ -1,0 +1,9 @@
+Read /castle.md, /lake-house.md and /old-mill.md, and tell me the lowest price.
+  tools: read_file, read_file, read_file
+  the list: 0 todos, 0 of them done
+Compare /farmhouse.md and /lighthouse.md. Which one is closer to the station?
+  tools: grep
+  the list: 0 todos, 0 of them done
+Read /boathouse.md, /castle.md, /farmhouse.md and /mountain-hut.md. Which one has the most beds?
+  tools: read_file, read_file, read_file, read_file
+  the list: 0 todos, 0 of them done

@@ -1,0 +1,12 @@
+vague briefs
+  21 documents read, 12 different ones, 2,699 words
+  read by all three: 4, by nobody: 0
+one area for each, and they know the others
+  7 documents read, 3 different ones, 1,028 words
+  read by all three: 2, by nobody: 9
+the lead gives each document to one of them
+  12 documents read, 12 different ones, 1,556 words
+  read by all three: 0, by nobody: 0
+  A: accounts-2025.md, inventory.md, loan-agreement.md
+  B: contract-velocargo.md, lease-workshop.md, letter-lawyer.md, patent-register.md
+  C: customers-2025.md, minutes-february.md, newspaper-article.md, reviews.md, staff-list.md

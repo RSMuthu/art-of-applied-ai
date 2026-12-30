@@ -1,0 +1,40 @@
+{"text": "We were charged twice for the March invoice run. $1,240 left our account twice this morning. Please reverse one of them today, our payroll goes out tomorrow.", "label": "billing"}
+{"text": "Since about 9am nobody on our team can open any invoice. The page spins and then shows error 502. We have 30 invoices to send before end of day.", "label": "bug"}
+{"text": "How do I add my company logo to the invoice template? I looked in settings but couldn't find it.", "label": "how_to"}
+{"text": "Would love it if Tallybook could send invoices over WhatsApp, most of our clients prefer that to email.", "label": "feature_request"}
+{"text": "I can't log in. The 2FA code from my authenticator is always rejected and I'm the only admin on the account. We need to bill clients today.", "label": "account"}
+{"text": "Our plan says 5 users but we were billed for 7. Can you check and correct the next invoice?", "label": "billing"}
+{"text": "The PDF export cuts off the last line item when an invoice has more than 20 lines. I can split invoices as a workaround but it's annoying.", "label": "bug"}
+{"text": "Is there a way to set default payment terms to Net 30 for all new clients?", "label": "how_to"}
+{"text": "Please transfer ownership of our workspace from me (I'm leaving the company at the end of the month) to priya@ourfirm.example.", "label": "account"}
+{"text": "Dark mode please! The white screen is painful at night.", "label": "feature_request"}
+{"text": "Recurring invoices didn't go out on the 1st for ANY of our 140 customers. Nothing in the log. This is our whole cash flow.", "label": "bug"}
+{"text": "Can I get a copy of last year's receipts for our accountant? No rush.", "label": "billing"}
+{"text": "Our auditor needs an export of all invoices from Q3 with tax broken out by rate, by Friday. How do I generate that?", "label": "how_to"}
+{"text": "How do I change the email address I use to sign in?", "label": "account"}
+{"text": "Tiny thing: in the client list the 'Last invoiced' column header is misspelled as 'Last invoced'.", "label": "bug"}
+{"text": "We're adding EUR invoicing next quarter. Do you support multiple currencies? If not, is it planned? We need to decide on tooling by the 15th.", "label": "feature_request"}
+{"text": "Your system shows our subscription as cancelled and has locked us out of sending invoices, but the card was charged yesterday. Fix this now please.", "label": "billing"}
+{"text": "The tax total on invoices with a 0% line item is off by a cent compared to our spreadsheet. Looks like a rounding issue.", "label": "bug"}
+{"text": "What's the difference between a draft and a pending invoice?", "label": "how_to"}
+{"text": "Someone logged into our account from a country we've never been to and changed the bank details on our invoices. Please lock it down!", "label": "account"}
+{"text": "It would be nice to schedule a reminder email 3 days before an invoice is due.", "label": "feature_request"}
+{"text": "We switched to annual billing but were still charged the monthly fee this month. Please refund the difference.", "label": "billing"}
+{"text": "Clients are telling us the 'Pay now' button on our invoices leads to a blank page. We haven't been paid for 2 days.", "label": "bug"}
+{"text": "Can I import my client list from a CSV file?", "label": "how_to"}
+{"text": "We need to remove a former employee's access today, but the remove button is greyed out for me even though I'm an admin.", "label": "account"}
+{"text": "Since the last update the date picker on the invoice form defaults to the wrong month. We pick the date by hand for now.", "label": "bug"}
+{"text": "Any plans for a Xero integration? We use it for bookkeeping.", "label": "feature_request"}
+{"text": "What payment methods do you accept for the subscription? Thinking about switching from card to bank transfer next year.", "label": "billing"}
+{"text": "How do I issue a credit note against an invoice that was already paid? The client is waiting on it this week.", "label": "how_to"}
+{"text": "Can we have two workspaces under one login? We run two small businesses.", "label": "account"}
+{"text": "Invoices we send are showing ANOTHER company's address in the footer!!! Our clients are confused and this looks like a data leak.", "label": "bug"}
+{"text": "Could you add a purchase order number field to invoices? Some of our bigger clients ask for it.", "label": "feature_request"}
+{"text": "We got an invoice from you for $49 but our plan is $39. Did prices change? Please explain before we pay.", "label": "billing"}
+{"text": "Thanks for the great product! Quick question, where do I see which invoices are overdue?", "label": "how_to"}
+{"text": "Search doesn't find clients when I type a name with an accent, like 'José'. I have to scroll to find them.", "label": "bug"}
+{"text": "Please delete all our data, we are closing the business at the end of this month.", "label": "account"}
+{"text": "STOP charging my card. I cancelled last week and you charged me again today, $79. Refund it now or I'm disputing it with my bank.", "label": "billing"}
+{"text": "From January our German clients need invoices in the XRechnung e-invoicing format. Are you planning to support it? Otherwise we have to switch providers.", "label": "feature_request"}
+{"text": "how to change invoice numbering to start from 1000", "label": "how_to"}
+{"text": "When I hover over the help icon the tooltip flickers. Not a big deal.", "label": "bug"}

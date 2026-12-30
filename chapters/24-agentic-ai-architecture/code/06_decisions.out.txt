@@ -1,0 +1,20 @@
+06_old_records
+  0001-agent-framework.md
+      ! no section "Consequences"
+      ! no section "Look again when"
+      ! only one option, so nobody has decided anything
+  0002-vector-database.md
+      ! replaced by 0007, and that one doesn't exist
+  0003-large-model.md
+      ! no section "Look again when"
+      ! what does "Sort of agreed" mean?
+  3 of 3 need work
+
+decisions
+  0001-one-gateway.md
+  0002-an-agent-for-each-mail.md
+  0003-we-rent-no-gpus.md
+  0004-workflow-first.md
+  0005-a-second-model-and-then-a-person.md
+  0 of 5 need work
+

@@ -1,0 +1,40 @@
+apiVersion: harnessweaver/v1
+kind: Harness
+metadata: { name: guarded-agent, owner: kestrel-it }
+
+plugins:
+  local: [guarded_agent.plugin]
+
+models:
+  provider: kestrel.litellm
+  default: small
+  aliases: { small: "ollama_chat/llama3.1:8b" }
+
+tools:
+  manifests: ["tools/*.tool.yaml"]
+
+policy:
+  rules:
+    - id: interns-only-look
+      when: "tool.side_effect != 'read' && 'intern' in principal.roles"
+      effect: deny
+      reason: interns can look, and that's all
+
+middleware:
+  - { use: kestrel.ask_before_overwriting }
+
+guardrails:
+  tool_result:
+    - { id: keys, use: secrets.scan, action: redact }
+
+budgets:
+  per_run: { max_tokens: 30000, max_tool_calls: 12, deadline: 5m }
+
+approvals: { approver_role: owner, timeout: 24h, on_timeout: reject }
+
+tasks:
+  files:
+    runner: { use: direct, max_steps: 8 }
+    prompt: files@1
+    output: str
+    tools: [list_files, read_file, write_file, delete_file]

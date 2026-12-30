@@ -1,0 +1,17 @@
+structured       both  65%   category  75%   urgency  90%   unparsed  0%     262 in /   14 out tokens   1.40s
+
+Misses:
+  T10  want feature_request/low     got {'category': 'how_to', 'urgency': 'low'}
+  T11  want bug/high    got {'category': 'billing', 'urgency': 'high'}
+  T12  want billing/low     got {'category': 'how_to', 'urgency': 'low'}
+  T14  want account/low     got {'category': 'account', 'urgency': 'normal'}
+  T15  want bug/low     got {'category': 'how_to', 'urgency': 'low'}
+  T16  want feature_request/normal  got {'category': 'how_to', 'urgency': 'normal'}
+  T18  want bug/normal  got {'category': 'billing', 'urgency': 'normal'}
+  T22  want billing/normal  got {'category': 'billing', 'urgency': 'high'}
+  T28  want billing/low     got {'category': 'how_to', 'urgency': 'low'}
+  T30  want account/low     got {'category': 'feature_request', 'urgency': 'low'}
+  T31  want bug/high    got {'category': 'billing', 'urgency': 'high'}
+  T36  want account/normal  got {'category': 'account', 'urgency': 'high'}
+  T38  want feature_request/normal  got {'category': 'feature_request', 'urgency': 'high'}
+  T40  want bug/low     got {'category': 'how_to', 'urgency': 'low'}

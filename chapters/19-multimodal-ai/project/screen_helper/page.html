@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Screen helper</title>
+<style>
+  body { font: 18px/1.5 system-ui; max-width: 34rem; margin: 2rem auto; padding: 0 1rem }
+  label, button, input { display: block; margin: .8rem 0; font: inherit }
+  [name=question] { width: 100%; box-sizing: border-box; padding: .4rem }
+</style>
+<h1>What does my screen say?</h1>
+<form>
+  <label>A screenshot
+    <input type="file" name="picture" accept="image/png,image/jpeg,image/webp" required>
+  </label>
+  <label>Your question
+    <input name="question" maxlength="500" placeholder="What went wrong here?">
+  </label>
+  <button type="button" id="record">Or ask it out loud</button>
+  <button>Ask</button>
+</form>
+<div id="answer" aria-live="polite"></div>
+<script>
+const form = document.querySelector("form"), answer = document.querySelector("#answer")
+const record = document.querySelector("#record")
+let recorder, sound, playing = Promise.resolve()
+
+function play(source) {  // one after the other
+  playing = playing.then(() => new Promise(done => {
+    const audio = new Audio(source)
+    audio.onended = audio.onerror = done
+    audio.play().catch(done)
+  }))
+}
+
+record.onclick = async () => {
+  if (recorder?.state === "recording") return recorder.stop()
+  const stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+  const parts = []
+  recorder = new MediaRecorder(stream)
+  recorder.ondataavailable = event => parts.push(event.data)
+  recorder.onstop = () => {
+    sound = new Blob(parts)
+    stream.getTracks().forEach(track => track.stop())
+    record.textContent = "Or ask it out loud"
+    form.requestSubmit()
+  }
+  recorder.start()
+  record.textContent = "Stop, that was my question"
+}
+
+form.onsubmit = async event => {
+  event.preventDefault()
+  const data = new FormData(form)
+  if (sound) { data.set("sound", sound); data.set("question", ""); sound = null }
+  answer.textContent = ""
+  play("wait.wav")
+  const reply = await fetch("ask", { method: "POST", body: data })
+  if (!reply.ok) {
+    const { detail } = await reply.json()
+    return say(typeof detail === "string" ? detail : "Something is missing.")
+  }
+  const reader = reply.body.pipeThrough(new TextDecoderStream()).getReader()
+  let rest = ""
+  for (let part; !(part = await reader.read()).done;) {
+    const lines = (rest + part.value).split("\n")
+    rest = lines.pop()
+    for (const line of lines.map(JSON.parse)) {
+      say(line.sentence ?? `You asked: ${line.question}`)
+      if (line.wav) play(`data:audio/wav;base64,${line.wav}`)
+    }
+  }
+}
+
+function say(text) {
+  answer.append(Object.assign(document.createElement("p"), { textContent: text }))
+}
+</script>
+</html>

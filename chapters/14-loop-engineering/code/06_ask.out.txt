@@ -1,0 +1,9 @@
+votes for yes, and what's right:
+  5y  2y  5y  0n  0n  1n  0n  0y  4n  5y  5y  3y  2n  3n
+
+ask a person ...       questions   wrong   euros decided wrongly
+never                          0       4     2,371
+if the votes differ            6       1     1,450
+above 400 euros                5       2        31
+either of the two              9       0         0
+always                        14       0         0

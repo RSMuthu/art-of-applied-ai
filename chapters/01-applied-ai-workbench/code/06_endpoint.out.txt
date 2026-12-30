@@ -1,0 +1,12 @@
+200 text/event-stream; charset=utf-8 
+
+ 0.39s  data: "Here"
+ 0.39s  data: " are"
+ 0.39s  data: " three"
+ 0.40s  data: " payment"
+ 0.43s  data: " terms"
+ 0.45s  data: " used"
+ 1.96s  data: " services"
+
+48 events
+4,001 characters: 422

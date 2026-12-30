@@ -1,0 +1,4 @@
+at the start:            green = False
+after the agent:         green = True
+are the tests the same?  False
+with our copy of them:   green = False

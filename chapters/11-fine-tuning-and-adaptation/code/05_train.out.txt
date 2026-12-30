@@ -1,0 +1,18 @@
+trained in 139 s
+
+batch   surprised by the exercises   by new tickets
+   25                         1.82             0.42
+   50                         0.38             0.28
+   75                         0.24             0.23
+  100                         0.16             0.17
+  123                         0.08             0.14
+
+17 of 40 right, 59 tokens in, for each ticket
+
+how often            it says so   and it's right
+  high                       10               10
+  normal                     28               13
+  low                         2               17
+  billing                    15                8
+  bug                         6               10
+  how_to                      4                8

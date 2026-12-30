@@ -1,0 +1,14 @@
+waiting   how_to, normal, the copilot is broken, after 4.0 s
+waiting   bug, high, the copilot is broken, after 3.5 s
+waiting   how_to, normal, the copilot is broken, after 3.0 s
+
+the server is back
+waiting   labelled by rules
+waiting   labelled by rules, bug, high
+waiting   labelled by rules
+
+what the second ticket remembers
+  ines@harbour.example: wrote to us
+  rules: labelled
+  copilot: broken: help: Error executing tool help
+  copilot: wrote a draft

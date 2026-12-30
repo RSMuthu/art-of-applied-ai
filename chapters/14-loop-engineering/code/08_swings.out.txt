@@ -1,0 +1,4 @@
+the discount from 10 pieces on: fails for [(1, True)]
+the discount for members: fails for [(10, False)]
+compare with last: stops after 500 rounds
+compare with best: stops after 4 rounds

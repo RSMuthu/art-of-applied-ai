@@ -1,0 +1,5 @@
+plain text, before:       ['prompts', 'traces', 'search_index', 'exams']
+the prompts are deleted:  ['traces', 'search_index', 'exams']
+with marks, before:       ['people']
+her rows are deleted:     []
+her son:                  ['prompts', 'traces', 'search_index', 'exams']

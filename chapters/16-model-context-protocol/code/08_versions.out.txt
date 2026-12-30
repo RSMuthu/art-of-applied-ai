@@ -1,0 +1,7 @@
+2025-06-18, with a handshake
+  4711: The gears jump
+2026-07-28, without one
+  4711: The gears jump
+2027-03-01, from the future
+  error -32022: Unsupported protocol version
+  {"supported": ["2026-07-28"], "requested": "2027-03-01"}

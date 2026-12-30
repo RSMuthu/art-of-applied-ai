@@ -1,0 +1,20 @@
+tenant           dollars   share
+lumen-studio      105.59     58%
+north-legal        36.32     20%
+bike-barn          23.56     13%
+harbour-bakery     15.36      8%
+
+feature          dollars   share
+agent             140.39     78%
+reply              23.44     13%
+label              16.99      9%
+
+the budget is 60 dollars for each, and lumen-studio's agent loops
+from day 9, 14:00 until day 10, 18:00
+
+the alarm                        rings in the hour from   it has spent
+one tenant: 14 times too fast    day  9, 14:00                   3.81
+one tenant: 80% of its money     day 10, 03:00                  48.01
+all of us: half of the money     day 10, 17:00                  95.64
+
+with a cap of 6 dollars a day, lumen-studio spends 21.27 in the month

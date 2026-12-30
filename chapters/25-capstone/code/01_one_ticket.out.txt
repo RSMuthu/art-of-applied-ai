@@ -1,0 +1,27 @@
+1. Is there a way to set default payment terms to Net 30 for all new clients?
+  label    how_to, low
+  look up  help
+  look up  account
+  look up  charges
+  look up  problems
+  write    from terms#Default payment terms
+  Yes, you can set default payment terms to Net 30 for all new clients. Open
+  Settings, Defaults, and choose Net 30. This will apply to all clients you add
+  from now on. You can also change the payment terms for existing clients
+  individually.
+  person?  this customer still gets a person
+  3 calls, 1017 tokens in, 85 out
+
+2. We were charged twice in December. Please send one of them back today.
+  label    billing, high
+  look up  help
+  look up  account
+  look up  charges
+  look up  problems
+  write    from refunds#Charged twice, or by mistake
+  A colleague will look into the double charge for December. If we made a
+  mistake, the money will be refunded within 5 working days. You can ask for a
+  refund for 60 days after the payment. Please check your email for updates.
+  person?  a promise, billing, high, this customer still gets a person
+  3 calls, 992 tokens in, 86 out
+

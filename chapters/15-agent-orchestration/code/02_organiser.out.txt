@@ -1,0 +1,27 @@
+the plan has 8 todos, the first one: price and final cleaning included
+  [x] boathouse.md      read 313 tokens, wrote 46 words
+  [x] castle.md         read 299 tokens, wrote 46 words
+  [x] farmhouse.md      read 293 tokens, wrote 55 words
+  [x] forest-lodge.md   read 297 tokens, wrote 48 words
+  [x] lake-house.md     read 289 tokens, wrote 46 words
+  [x] lighthouse.md     read 287 tokens, wrote 46 words
+  [x] mountain-hut.md   read 309 tokens, wrote 51 words
+  [x] old-mill.md       read 309 tokens, wrote 46 words
+the last step read 661 tokens
+
+Here are the one-line summaries:
+
+1. Boathouse: Yes, price negotiable for our dates.
+2. Castle: No, no dogs allowed.
+3. Farmhouse: Yes, price negotiable and final cleaning included.
+4. Forest-lodge: Yes, price includes final cleaning and amenities.
+5. Lake-house: No, final cleaning extra and too expensive.
+6. Lighthouse: Yes, price includes final cleaning and great view.
+7. Mountain-hut: No, price too high and not negotiable.
+8. Old-mill: Yes, price includes final cleaning and perfect size.
+
+forest-lodge, the note:
+"Hey! I found an amazing house in the forest for our group. It's got 12 beds, a sauna, and a waffle iron! The price for the weekend (11-13 June 2027) is included in the 1,180 euros, and they even cover the final cleaning (90 euros). Let's book it!"
+
+old-mill, the note:
+"Hey, I found this amazing house for rent from Friday to Sunday for 1,420 euros, which includes final cleaning! It's perfect for our group of 12 and our dog. Let's book it for June 11-13, 2027. It's a great deal and I think we'll love it!"

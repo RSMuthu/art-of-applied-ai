@@ -1,0 +1,10 @@
+guess 5.0, truth 9.0, error 16.0
+backward: w -16.0, b -8.0
+check:    w -16.00 (moved w by 0.001)
+
+step   0  error 1.3758
+step  50  error 0.5022
+step 100  error 0.1140
+step 150  error 0.0042
+step 200  error 0.0001
+card, address -> check: {(0, 0): 0.01, (0, 1): 0.99, (1, 0): 1.0, (1, 1): -0.0}

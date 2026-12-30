@@ -1,0 +1,7 @@
+                     right  worst to best split  train    1 answer
+always 'on time'     62.1%  62.0% to 62.3%          0 ms  0.01 ms
+logistic regression  74.3%  72.8% to 77.2%          1 ms  0.12 ms
+one tree, no limit   67.8%  63.7% to 70.5%          3 ms  0.04 ms
+boosted trees        77.0%  74.5% to 81.0%         22 ms  6.22 ms
+
+boosted minus logistic, split by split: +2.0  +2.2  +1.7  +3.7  +3.8

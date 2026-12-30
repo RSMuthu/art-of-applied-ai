@@ -1,0 +1,8 @@
+llama3.1:8b: 8.0B parameters, Q4_K_M, 4.9 GB on disk
+longest window it was trained for: 131,072 tokens
+
+asked for      got  in memory
+     2048    2,048  5.0 GB
+     8192    8,192  6.0 GB
+    32768   32,768  9.2 GB
+  nothing  131,072  22.5 GB

@@ -1,0 +1,21 @@
+2026/118, version 1
+  Take out "unfortunately", it's their mistake.
+  Take out "[Supplier]", nobody fills that in.
+88-A, version 1
+  Take out "[Supplier]", nobody fills that in.
+N-0932, version 1
+  Take out "unfortunately", it's their mistake.
+  Take out "[Supplier]", nobody fills that in.
+MZ-311, version 1
+  It has 64 words, and 60 is the limit. Cut a sentence.
+  Take out "unfortunately", it's their mistake.
+MZ-311, version 2
+  It has 63 words, and 60 is the limit. Cut a sentence.
+MZ-311, version 3
+  It has 63 words, and 60 is the limit. Cut a sentence.
+MZ-311, version 4
+  It has 63 words, and 60 is the limit. Cut a sentence.
+
+good, of 8        v1  v2  v3  v4
+what's wrong       4   4   4   4
+what to change     4   7   7   7

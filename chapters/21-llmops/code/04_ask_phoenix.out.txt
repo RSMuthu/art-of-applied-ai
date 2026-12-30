@@ -1,0 +1,9 @@
+step                 how many   middle   slowest
+ticket                     12  4151 ms   5182 ms
+chat llama3.1:8b           12  4100 ms   5007 ms
+search                     12    54 ms    361 ms
+
+the tickets where the search was least sure
+  0.50  Cancel your plan
+  0.55  Late payments
+  0.61  Your logo

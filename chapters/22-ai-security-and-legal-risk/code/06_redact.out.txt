@@ -1,0 +1,10 @@
+--- the model and the log see
+Hello Ines, this is [CLIENT_1], tax number [TAX_3]. Please send the
+refund to [IBAN_4] from now on. My son Leo has been ill since March, so I
+can't work much. Do I have to tell you? Write to [MAIL_2]. [CLIENT_1]
+
+--- the model writes
+I've updated your account, [CLIENT_1], with the new IBAN [IBAN_4] for your refund. Your account, [TAX_3], is now up to date, and I'll make sure to send any future refunds to this new address.
+
+--- Ines reads
+I've updated your account, Dana Marsh, with the new IBAN FI21 1234 5600 0007 85 for your refund. Your account, 41 872 330, is now up to date, and I'll make sure to send any future refunds to this new address.

@@ -1,0 +1,10 @@
+LS-208: net 0.0 + VAT 0.0 isn't 701.0
+5521: got through with a total of 283.58
+FZ-302: the IBAN IT60X0542811101000000123456 isn't in the mail
+
+of 14 invoices
+  posted without a check, and wrong   3
+  stopped at the gate                 2
+  repaired with a hint                0
+  for a person                        2
+  posted, and wrong                   1

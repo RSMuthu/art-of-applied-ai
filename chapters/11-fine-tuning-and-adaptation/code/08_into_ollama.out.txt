@@ -1,0 +1,4 @@
+in Ollama                    right    tokens in    for one ticket
+8B, with chapter 5's prompt 32 of 40       535         1336 ms
+1B, trained, with 4 bits    18 of 40        59           40 ms
+1B, trained, with 8 bits    24 of 40        59           94 ms

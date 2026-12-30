@@ -1,0 +1,4 @@
+zero-shot        both  65%   category  75%   urgency  90%   unparsed  0%     262 in /   14 out tokens   1.35s
+few-shot (6)     both  80%   category  88%   urgency  90%   unparsed  0%     535 in /   14 out tokens   1.46s
+step-by-step     both  57%   category  72%   urgency  85%   unparsed  0%     272 in /   68 out tokens   5.84s
+few + steps      both  80%   category  88%   urgency  90%   unparsed  0%     545 in /   15 out tokens   1.57s

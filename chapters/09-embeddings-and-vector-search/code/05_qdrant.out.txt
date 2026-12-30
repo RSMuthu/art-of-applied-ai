@@ -1,0 +1,11 @@
+no filter
+  0.89  Refunds are paid within 14 days.  (2026)
+  0.88  Refunds are paid within 30 days.  (2024)
+only 2026
+  0.89  Refunds are paid within 14 days.  (2026)
+  0.55  A late payment costs 8 euros.  (2026)
+only the product team
+  0.52  Exports run every night at two.  (2025)
+only 2026, after deleting note 0
+  0.55  A late payment costs 8 euros.  (2026)
+  0.46  Reset a password from the login page.  (2026)

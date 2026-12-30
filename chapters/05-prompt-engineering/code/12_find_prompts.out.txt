@@ -1,0 +1,13 @@
+ATTACKS        09_injection.py:10         0e3f07b6
+COMPACT        07_compress.py:7           ae6fcd07
+FIX            11_format_retry.py:15      d2ef084d
+MIXED          09_injection.py:27         3f07ee0c
+NAIVE          03_anatomy.py:5            58b92535
+REWRITE        06_optimize.py:16          1b648ac4
+STEP_BY_STEP   05_techniques.py:6         c598f416
+STEP_BY_STEP   11_format_retry.py:10      c598f416
+STRUCTURED     evalkit.py:20              6a8d1cbf
+SUSPICIOUS     09_injection.py:35         cc3a312e
+
+10 prompt definitions in 7 files.
+STEP_BY_STEP is defined 2 times, identical copies.

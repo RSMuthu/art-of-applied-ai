@@ -1,0 +1,11 @@
+the default: 0 tokens of instructions, 2,593 for 8 tools
+  ls             111  Lists all files in a directory
+  read_file      452  Reads a file from the filesystem
+  write_file     177  Writes content to a file
+  edit_file      254  Performs exact string replacements in files
+  delete         146  Deletes a file or directory from the filesystem
+  glob           414  Find files matching a glob pattern, returning absolute paths
+  grep           613  Search for a LITERAL text pattern across files (NOT regex)
+  task           419  Launch an ephemeral subagent to handle a complex, multi-step t
+with a todo list: 290 tokens of instructions, 3,583 for 9 tools
+  write_todos    993  Use this tool to create and manage a structured task list for 

@@ -1,0 +1,6 @@
+without a key: the bank didn't answer at invoice 812, so we start again
+  1,811 payments for 1,000 invoices, 81,100 euros too much
+
+with a key: the bank didn't answer at invoice 812, so we start again
+  1,000 payments for 1,000 invoices, 0 euros too much
+

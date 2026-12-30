@@ -1,0 +1,5 @@
+                              read   right facts   tokens   what fits
+one call                      8 of 8    39 of 40     2,217   The Farmhouse, The Mountain Hut
+one call, with the reviews    1 of 8     5 of 40     4,218   -
+  it only knows: old-mill
+eight calls, with the reviews 8 of 8    39 of 40    17,444   The Farmhouse, The Old Mill

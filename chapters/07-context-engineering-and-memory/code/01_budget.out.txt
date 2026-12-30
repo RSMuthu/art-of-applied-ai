@@ -1,0 +1,9 @@
+slot           asked        got          tokens
+instructions    1 parts     1 parts       16
+facts           4 parts     4 parts       19
+documents       4 parts     2 parts      314
+history        19 parts     9 parts      243
+question        1 parts     1 parts        6
+answer                    reserved          200
+together                    of 800          798
+oldest turn that's left: User: Invoice 305 to Ember for 310 pounds, please.

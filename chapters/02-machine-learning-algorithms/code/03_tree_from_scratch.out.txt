@@ -1,0 +1,26 @@
+past_late_share <= 0.40?
+  yes: past_late_share <= 0.24?
+    yes: 23% late
+    no:  45% late
+  no:  past_late_share <= 0.54?
+    yes: 68% late
+    no:  92% late
+
+two levels deeper, for clients who are rarely late:
+amount <= 723.03?
+  yes: past_late_share <= 0.10?
+    yes: 7% late
+    no:  23% late
+  no:  past_invoices <= 2.00?
+    yes: 88% late
+    no:  20% late
+
+one tree     seen   new
+depth  2      72%   74%
+depth  4      77%   78%
+depth 12      94%   68%
+
+boosting     seen   new
+ 1 trees      62%   63%
+10 trees      76%   77%
+60 trees      77%   79%

@@ -1,0 +1,17 @@
+41 files use the gateway library
+15 files have a side door
+  01/01_raw_call.py            /api/chat
+  01/02_window_memory.py       /api/chat
+  01/09_cold_start.py          /api/chat
+  01/12_moved_tag.py           /api/chat
+  04/02_tokens.py              /api/generate
+  04/03_letters.py             /api/chat
+  04/04_base_or_chat.py        /api/generate
+  04/06_prefill_decode.py      /api/generate
+  04/07_sampling.py            /api/generate
+  04/13_repeats.py             /api/generate
+  05/08_prefix_cache.py        /api/chat
+  06/03_mask.py                /api/generate
+  07/06_layout.py              /api/chat
+  10/04_rerank.py              /api/chat
+  10/core.py                   /api/chat

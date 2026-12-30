@@ -1,0 +1,9 @@
+word            pieces              letter  python  model  spelled out
+strawberry      str|aw|berry        r            3      3            4
+invoice         invoice             i            2      2            3
+bookkeeping     book|keeping        e            2      3            5
+mississippi     miss|issippi        s            4      4            7
+accommodation   accom|modation      c            2      3            3
+reimbursement   re|im|bursement     e            3      5            7
+receivable      rece|ivable         e            3      4            5
+outstanding     out|standing        n            2      2            2

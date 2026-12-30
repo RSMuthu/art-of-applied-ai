@@ -1,0 +1,18 @@
+answered  How do I add my company logo to the invoice template?
+          -
+answered  Can I import my client list from a CSV file?
+          -
+waiting   What's the difference between a draft and a pending invoice?
+          the copilot is broken
+
+what the gateway has seen
+  ollama_chat/llama3.1:8b: 523 + 15 tokens, first 3.5 s, all 3.9 s, $0.000058
+  ollama_chat/llama3.1:8b: 384 + 74 tokens, first 0.7 s, all 5.8 s, $0.000068
+  ollama_chat/llama3.1:8b: 94 + 3 tokens, first 0.6 s, all 0.7 s, $0.000011
+  ollama_chat/llama3.1:8b: 522 + 15 tokens, first 0.3 s, all 1.1 s, $0.000058
+  ollama_chat/llama3.1:8b: 405 + 68 tokens, first 1.4 s, all 5.6 s, $0.000068
+  ollama_chat/llama3.1:8b: 87 + 3 tokens, first 0.1 s, all 0.2 s, $0.000010
+  ollama_chat/llama3.1:8b: 523 + 15 tokens, first 0.2 s, all 1.0 s, $0.000058
+  "POST /v1/chat/completions HTTP/1.1" 429 Too Many Requests
+  "POST /v1/chat/completions HTTP/1.1" 429 Too Many Requests
+  "POST /v1/chat/completions HTTP/1.1" 429 Too Many Requests

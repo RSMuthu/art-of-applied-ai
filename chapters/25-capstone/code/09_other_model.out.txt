@@ -1,0 +1,9 @@
+ollama_chat/llama3.1:8b    19 of 20 as wanted
+ollama_chat/mistral        14 of 20 as wanted
+
+what the second one gets wrong, and the first one doesn't
+  waiting   how to change invoice numbering to s a person had to look: no page; page 
+  waiting   Can I import my client list from a C a person had to look: no page; page 
+  answered  How do I add my company logo to the  doesn't say Design
+  answered  Our auditor needs all invoices from  doesn't say Export
+  waiting   How do I send an invoice by carrier  doesn't say colleague|can't|cannot|d

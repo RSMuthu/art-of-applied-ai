@@ -1,0 +1,13 @@
+                                 a month   per mail
+small  gpt-5.4-nano                586 $    0.16 cents
+middle claude-sonnet-5-5         5,176 $    1.44 cents
+large  claude-opus-5-5          10,351 $    2.88 cents
+90% small, 10% large             1,562 $    0.43 cents
+
+what if one number doubles? (small model)
+  mails                      +100%
+  calls per mail             +100%
+  input tokens per call       +54%
+  output tokens per call      +46%
+  of these from the cache     -44%
+  retries                      +4%

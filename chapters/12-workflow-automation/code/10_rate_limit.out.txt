@@ -1,0 +1,4 @@
+way                    done   lost   refusals     time
+all at once               8     92         92   0.02 s
+retry only              100      0        265   0.46 s
+eight and retry         100      0          0   0.39 s

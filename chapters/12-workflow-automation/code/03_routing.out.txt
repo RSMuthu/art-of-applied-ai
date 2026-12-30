@@ -1,0 +1,3 @@
+way          right kind   all right   calls   tokens
+one prompt           12           9      12    2,524
+router               12          10      23    2,814

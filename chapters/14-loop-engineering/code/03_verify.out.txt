@@ -1,0 +1,4 @@
+way              repaired   calls   tokens
+once              1 of 12      12    2,739
+second look       1 of 12      48   19,658
+with checks       4 of 12      40   12,995

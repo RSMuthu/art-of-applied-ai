@@ -1,0 +1,7 @@
+  vectors   memory, MB   ms per search
+    1,000            3            0.04
+   10,000           31            0.84
+  100,000          307            9.81
+1,000,000        3,072           98.98
+
+embedding one question: 14 ms

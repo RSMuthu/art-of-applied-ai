@@ -1,0 +1,17 @@
+English   49 characters   11 tokens  1.0x
+Spanish   62 characters   18 tokens  1.6x
+German    65 characters   21 tokens  1.9x
+Chinese   18 characters   16 tokens  1.5x
+Arabic    44 characters   21 tokens  1.9x
+Hindi     56 characters   29 tokens  2.6x
+Tamil     71 characters   96 tokens  8.7x
+
+a word          8 characters    1 tokens
+in capitals     8 characters    2 tokens
+with a typo     8 characters    3 tokens
+strawberry     10 characters    3 tokens
+a number       10 characters    4 tokens
+an id          14 characters    7 tokens
+a uuid         36 characters   33 tokens
+json           35 characters   15 tokens
+same as yaml   26 characters   11 tokens

@@ -1,0 +1,16 @@
+another question, and still very close:
+  0.99  Do you ship to Norway?  /  Do you ship from Norway?
+  0.98  Is the lock included?  /  Is the lock not included?
+  0.97  Can I ride it in the rain?  /  Can't I ride it in the rain?
+  0.91  How many vacation days do I have in 2025?  /  How many vacation days do I have in 2026?
+the same question, and further away:
+  0.83  Do you ship to Norway?  /  Can you send a bike to Norway?
+  0.84  Where can I park the company bike?  /  Where do I leave the company bike?
+  0.88  I forgot my password.  /  I can't remember my password, what now?
+
+limit   answered from the cache   and it was the wrong answer
+ 0.80             8 of 8                         5 of 8
+ 0.85             6 of 8                         4 of 8
+ 0.90             5 of 8                         4 of 8
+ 0.95             2 of 8                         3 of 8
+ 0.98             1 of 8                         1 of 8

@@ -1,0 +1,11 @@
+40 tickets, 8 of them with a wrong label
+
+read the tickets where ...               tickets   wrong   one in
+(any ten, on average)                         10     2.0      5.0
+a quick prompt, the same model disagrees      14       3      4.7
+a quick prompt, another model disagrees       21       3      7.0
+our own second prompt disagrees                8       4      2.0
+
+wrong, and nobody disagreed: 2
+  billing, and not bug: Recurring invoices didn't go out on the 1st for ANY of our
+  billing, and not bug: The tax total on invoices with a 0% line item is off by a 

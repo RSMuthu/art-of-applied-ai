@@ -1,0 +1,15 @@
+what we changed                        version   does git see it?
+nothing                                89baf171
+one word in the prompt                 7ad78264  yes
+temperature 0.8, in the settings page  f3321b1d  no
+the file behind the name of the model  20adc684  no
+
+T15: Tiny thing: in the client list the 'Last invoiced' column header is misspelled as 'Last invoced'.
+a person says: bug, low
+
+temperature 0, ten times
+  10 x bug, low
+
+temperature 0.8, ten times
+   8 x bug, low
+   2 x how_to, low

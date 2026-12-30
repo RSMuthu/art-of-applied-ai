@@ -1,0 +1,4 @@
+                                           works    tokens
+two agents                                 1 of 6    1,278   - - - - + -
+two agents, and a lead who decides first   3 of 6    2,863   + + - - - +
+one agent                                  3 of 6      925   + - - - + +

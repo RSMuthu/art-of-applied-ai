@@ -1,0 +1,7 @@
+expense                      free        masked      with an example too
+Team lunch                   meals       meals       meals
+Flowers for the reception    Other       travel      office
+Domain name                  Software    office      office
+Parking fine                 Other       travel      other
+Office plants                Office      office      office
+Birthday cake                Other       meals       meals

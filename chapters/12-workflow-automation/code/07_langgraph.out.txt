@@ -1,0 +1,7 @@
+first run
+  read the mail
+  check the sums
+  -- somebody pulls the plug --
+second run
+  ask for approval
+  post 1740.00 to the ledger

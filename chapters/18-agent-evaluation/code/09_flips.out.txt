@@ -1,0 +1,10 @@
+twelve builds of the same code, each task once
+  passed of 8:     2   4   2   4   4   3   2   3   3   4   3   4
+
+                                   false alarms in 1,000 builds
+  1 x each task, everything has to pass       1000
+  1 x each task, not below the usual rate      316
+  1 x each task, at most 15 points below it     42
+  5 x each task, everything has to pass       1000
+  5 x each task, not below the usual rate      377
+  5 x each task, at most 15 points below it      0

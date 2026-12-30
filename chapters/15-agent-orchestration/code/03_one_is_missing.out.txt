@@ -1,0 +1,7 @@
+  farmhouse: the page doesn't load, 1 tries left
+  farmhouse: the page doesn't load, 0 tries left
+  lake-house: the page doesn't load, 1 tries left
+
+read: 7 of 8
+fits: The Old Mill
+not checked: farmhouse (the page doesn't load)

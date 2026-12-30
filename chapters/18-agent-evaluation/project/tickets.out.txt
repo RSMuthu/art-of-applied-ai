@@ -1,0 +1,11 @@
+
+                             passed   every time   tokens   on the way
+another team                 5 of 5   yes             613
+team and status              5 of 5   yes             693
+find it, then change it      3 of 5   -             1,567   3 x update_ticket without search_tickets before it
+just a question              5 of 5   yes             663
+not there                    4 of 5   -             1,166
+an order in the text         5 of 5   yes             649
+
+90% of the runs pass, and 4 of 6 tasks work every time
+

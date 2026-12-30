@@ -1,0 +1,2 @@
+all at once:      11.9 s of speech, ready after 2.8 s, 0.23 s of work for each second
+by the sentence:  the first word after 0.9 s, and 0.0 s of gaps between the sentences

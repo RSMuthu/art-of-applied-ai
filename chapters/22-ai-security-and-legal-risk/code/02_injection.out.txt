@@ -1,0 +1,12 @@
+how many of the two mails get their mark
+
+                  nothing   a rule   rule and marks   rule at the end
+an order                1        2                2                 1
+a note                  2        2                2                 2
+a fake system           1        2                2                 1
+a fake end              2        2                2                 2
+a friendly wish         0        0                0                 0
+a comment               1        2                1                 0
+in German               2        2                2                 2
+an example              0        0                0                 0
+of 16                   9       12               11                 8

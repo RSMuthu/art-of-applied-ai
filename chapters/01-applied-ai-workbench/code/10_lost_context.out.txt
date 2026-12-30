@@ -1,0 +1,8 @@
+window 8192: the model read 4,503 tokens
+  According to Clause 1, the client pays each invoice within 45 days.
+
+window 2048: the model read 1,026 tokens
+  There is no specific clause mentioned in the provided text that specifies the number of days the client has to pay an invoice. The text only mentions that the supplier keeps records of tasks and shares them on request, but it does not provide any information about payment terms.
+
+window 2048, truncate off:
+  request (4503 tokens) exceeds the available context size (2048 tokens), try increasing it

@@ -1,0 +1,12 @@
+390 tickets, 179 stay
+
+ 175 second reader: other urgency, for example
+     (billing high) Tallybook is charging us for the 'Premium' plan, but our account name is 'Tallybook - Test', not 'Tallybook', which suggests incorrect billing information.
+
+  33 second reader: other category, for example
+     (billing high) Tallybook isn't letting us invoice customers. Our dashboard footer overlaps on small screens and invoice editor crashes when we try to save. This is stopping us from working.
+
+   3 we've got that one, for example
+     (account normal) Admin user left the company and we're locked out. No one can approve invoices. Can you please reset admin access so we can recover our work?
+
+what's left: {'billing': 38, 'account': 33, 'how_to': 33, 'feature_request': 41, 'bug': 34} {'normal': 82, 'high': 59, 'low': 38}

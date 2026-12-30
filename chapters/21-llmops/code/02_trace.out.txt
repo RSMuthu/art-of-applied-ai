@@ -1,0 +1,18 @@
+T01: We were charged twice for the March invoice run. $1,240 left our accou
+ticket         6714 ms                    I'm happy to help you with the duplicate cha
+  label         747 ms   545 in   14 out  billing, high
+  search        119 ms                    Delete your account
+  write        5848 ms   100 in   61 out  I'm happy to help you with the duplicate cha
+
+T02: Since about 9am nobody on our team can open any invoice. The page spin
+ticket         5321 ms                    "Sorry to hear that you're experiencing issu
+  label        1566 ms   547 in   14 out  bug, high
+  search        156 ms                    Delete your account
+  write        3600 ms   102 in   42 out  "Sorry to hear that you're experiencing issu
+
+T03: How do I add my company logo to the invoice template? I looked in sett
+ticket         4411 ms                    To add your company logo to the invoice temp
+  label        1464 ms   533 in   15 out  how_to, low
+  search         65 ms                    Your logo
+  write        2881 ms    82 in   37 out  To add your company logo to the invoice temp
+

@@ -1,0 +1,15 @@
+no token                     401
+    Bearer error="invalid_token"
+    error_description="Authentication required"
+    resource_metadata="https://tickets.kestrel.example/.well-known/oauth-protected-resource/mcp"
+a token for the photo server 401
+a token from yesterday       401
+Ines reads                   200  4711: The gears jump
+Ines assigns                 200  Error executing tool assign_ticket: ines may read tick
+Tarik assigns                200  4711 belongs to shop now.
+
+and at that address:
+  resource: https://tickets.kestrel.example/mcp
+  authorization_servers: ['https://login.kestrel.example']
+  scopes_supported: ['tickets:read']
+  bearer_methods_supported: ['header']

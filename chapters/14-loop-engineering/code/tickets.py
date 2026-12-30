@@ -1,0 +1,48 @@
+"""Mails to a bike company, and the team that gets them. The teams have their habits."""
+
+TEAMS = ["workshop", "shop", "accounts", "logistics"]
+# What nobody has written down: broken on arrival goes to logistics, leasing to
+# accounts, spare parts to the workshop, and praise and complaints to the shop.
+ALL = [
+    ("My brakes squeak since last week.", "workshop"),
+    ("The parcel is here, but the wheel in it is bent.", "logistics"),
+    ("Where can I find my invoice for the kids bike?", "accounts"),
+    ("Do you have the city bike in green?", "shop"),
+    ("The leasing company wants a signature for my contract.", "accounts"),
+    ("I need a new chain for a 2021 cargo bike. Which one fits?", "workshop"),
+    ("The man at the counter was so friendly last Friday!", "shop"),
+    ("My bike should have come on Monday.", "logistics"),
+    ("The box was open, and the lamp has a scratch.", "logistics"),
+    ("How much is a yearly inspection?", "workshop"),
+    ("You've charged my card twice.", "accounts"),
+    ("Nobody answers your phone. That's really annoying.", "shop"),
+    ("Can I lease an e-bike over my employer?", "accounts"),
+    ("Do you sell single spokes for a 26 inch wheel?", "workshop"),
+    ("Can I change the delivery address?", "logistics"),
+    ("Is there a discount for students?", "shop"),
+    ("The helmet arrived with a torn strap.", "logistics"),
+    ("My leasing ends in May. What happens to the bike?", "accounts"),
+    ("Which brake pads do I need for the Kids 20?", "workshop"),
+    ("I love my new bike. Thank you all!", "shop"),
+    ("The gears jump when I go uphill.", "workshop"),
+    ("Can I pay in three parts?", "accounts"),
+    ("Is the cargo bike in your window for sale?", "shop"),
+    ("The tracking says delivered, but I don't have anything.", "logistics"),
+    ("I waited 40 minutes in your shop, and then you closed.", "shop"),
+    ("The frame had a dent when I took it out of the box.", "logistics"),
+    ("Do you have a battery for a 2019 e-bike?", "workshop"),
+    ("My employer changes the leasing provider. What do I do?", "accounts"),
+    ("Can somebody look at my wheel today?", "workshop"),
+    ("Do you ship to Austria?", "logistics"),
+    ("I need the invoice with my company's name on it.", "accounts"),
+    ("Can I try the e-bike before I buy it?", "shop"),
+    ("One pedal was missing in the parcel.", "logistics"),
+    ("Your website is hard to read on a phone.", "shop"),
+    ("Is my insurance part of the leasing rate?", "accounts"),
+    ("Where do I get a new key for my battery lock?", "workshop"),
+    ("The courier left my bike in the rain.", "logistics"),
+    ("Best bike shop in town!", "shop"),
+    ("When do I get my deposit back?", "accounts"),
+    ("Do you have the small screws for the mudguard?", "workshop"),
+]
+PRACTICE, EXAM = ALL[:24], ALL[24:]

@@ -1,0 +1,15 @@
+four agents, and each waits for at most a second
+  price      gave up waiting
+  risks      gave up waiting
+  contracts  gave up waiting
+  staff      done
+
+the plan, checked first
+  a circle: price waits for risks waits for contracts waits for price
+
+the contracts don't need the price any more
+  contracts -> staff -> risks -> price
+  price      done
+  risks      done
+  contracts  done
+  staff      done

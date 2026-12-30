@@ -1,0 +1,36 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local config
+.env
+.DS_Store
+
+# Downloaded voice models (chapter 19)
+/build
+
+# A chapter has its README, code, data, project and tests, and nothing else
+chapters/*/*
+!chapters/*/README.md
+!chapters/*/code
+!chapters/*/data
+!chapters/*/project
+!chapters/*/tests
+!chapters/11-*/triage.yaml
+
+# Datasets that you download yourself (each project says how)
+chapters/*/project/data/
+chapters/*/project/results/
+chapters/*/project/jobs/
+chapters/*/project/published/
+
+# Caches that snippets write
+chapters/*/code/*.db
+
+# Adapters and merged models of chapter 11
+chapters/11-*/adapters
+chapters/11-*/merged
+chapters/11-*/project/*/work/
+

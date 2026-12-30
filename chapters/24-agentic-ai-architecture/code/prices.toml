@@ -1,0 +1,11 @@
+# US dollars per million tokens: input, input from the cache, output.
+# From the price list inside LiteLLM 1.113.4, read on 23 December 2026. Prices move, so
+# refresh this file before you show a number to anybody.
+
+[models]
+small = { name = "gpt-5.4-nano", input = 0.20, cached = 0.02, output = 1.25 }
+middle = { name = "claude-sonnet-5-5", input = 2.00, cached = 0.10, output = 10.00 }
+large = { name = "claude-opus-5-5", input = 4.00, cached = 0.20, output = 20.00 }
+
+[gpu]  # one H100 SXM on demand, runpod.io/pricing, 15 December 2026
+hour = 4.39

@@ -1,0 +1,10 @@
+before: 26 of 30, 1,156 tokens written
+after:  20 of 30, 159 tokens
+fixed 0, broke 6
+  medium: Parcel 18,49 €, insurance 3,00 € included
+    says '21.49', right is 18.49
+  hard: An invoice of 200 euros has a 10% discount, then 20% VAT is added. What's t
+    says '220', right is 216
+  hard: An invoice from 20 January 2026 has to be paid within 14 days. It was paid 
+    says '6', right is 7
+GATE: blocked

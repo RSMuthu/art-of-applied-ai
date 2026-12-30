@@ -1,0 +1,6 @@
+max_tokens=40: 40 tokens, finish_reason='length'
+  ...'ay in receiving payment, which can cause cash flow'
+
+timeout=1, short prompt  finished, 321 chunks, 24.5s
+timeout=1, deadline=2    stopped by our code, 27 chunks, 2.0s
+timeout=1, long prompt   Timeout, 0 chunks, 1.8s

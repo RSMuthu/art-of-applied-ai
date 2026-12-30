@@ -1,0 +1,11 @@
+copy      on paper      read   lines right   the sum says
+clear       718.47    718.47      4 of 4      fits
+clear       465.58    465.58      4 of 4      fits
+clear       740.09    740.09      4 of 4      fits
+clear       742.64    742.64      4 of 4      fits
+clear       430.50    430.50      4 of 4      fits
+blurred     718.47    718.47      3 of 4      doesn't add up, to a person
+blurred     465.58         -      0 of 4      no answer, to a person
+blurred     740.09         -      0 of 4      no answer, to a person
+blurred     742.64    742.64      4 of 4      fits
+blurred     430.50    430.50      3 of 4      doesn't add up, to a person

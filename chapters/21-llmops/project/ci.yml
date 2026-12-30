@@ -1,0 +1,37 @@
+# Copy this to .github/workflows/triage.yml. It needs a secret with the key of your
+# provider, and the name of the model in the settings of the repository.
+name: triage
+on:
+  pull_request:
+    paths: ["**/triage/**", "uv.lock"]
+  schedule:
+    - cron: "0 2 * * *"
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TRIAGE_MODEL: ${{ vars.TRIAGE_MODEL }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen --group llmops
+      - uses: actions/cache@v4
+        if: github.event_name == 'pull_request'
+        with:
+          path: gate-cache.db
+          key: gate-${{ github.run_id }}
+          restore-keys: gate-
+      - name: only what's new, and at most 200 calls
+        if: github.event_name == 'pull_request'
+        working-directory: chapters/21-llmops/project
+        run: >-
+          uv run python -m triage_ops.gate v2
+          --cache "$GITHUB_WORKSPACE/gate-cache.db" --most 200
+      - name: every night, without the cache
+        if: github.event_name == 'schedule'
+        working-directory: chapters/21-llmops/project
+        run: uv run python -m triage_ops.gate v1 --cache ":memory:"

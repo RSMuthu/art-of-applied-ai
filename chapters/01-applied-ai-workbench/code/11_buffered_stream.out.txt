@@ -1,0 +1,6 @@
+no proxy         /plain  first bytes 0.15s, last 1.92s
+no proxy         /sse    first bytes 0.02s, last 1.79s
+nginx, defaults  /plain  first bytes 0.02s, last 1.77s
+nginx, defaults  /sse    first bytes 0.02s, last 1.78s
+nginx, gzip on   /plain  first bytes 2.03s, last 2.03s
+nginx, gzip on   /sse    first bytes 0.02s, last 2.03s

@@ -1,0 +1,6 @@
+spy: I can see ['SHOP_API_KEY']
+spy: I can see ['SHOP_API_KEY']
+your program: 2 + 2 = 4
+
+found there:    helper_init.pth
+in our project: _virtualenv.pth, distutils-precedence.pth

@@ -1,0 +1,4 @@
+12 tickets taken in 0.50 s
+ 1 have a draft after   28 s
+ 6 have a draft after   90 s
+12 have a draft after  181 s

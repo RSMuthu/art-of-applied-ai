@@ -1,0 +1,17 @@
+the teacher, llama3.1:8b
+  yes        the name has to begin with Llama
+  yes        say 'Built with Llama' on your page
+  yes        put the licence next to the model
+  yes        above 700 million users, ask Meta first
+  yes        some uses are forbidden, so read the list
+the pupil, Llama-3.2-1B-Instruct-4bit
+  yes        the name has to begin with Llama
+  yes        say 'Built with Llama' on your page
+  yes        put the licence next to the model
+  yes        above 700 million users, ask Meta first
+  yes        some uses are forbidden, so read the list
+
+our model is called llama-triage: fine
+
+who wrote the exercises
+   390 ollama_chat/llama3.1:8b

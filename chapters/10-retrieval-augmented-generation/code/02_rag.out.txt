@@ -1,0 +1,18 @@
+Somebody stole my computer on the train.
+  Call the IT desk at once, on extension 4400, also at night. They lock the device from there. Then report a theft to the police and send the number of the report within 3 days. [1]
+    [1] equipment#Lost or stolen
+    [2] security-incidents#What to report
+    [3] remote-work-2026#Your desk at home
+
+How many vacation days do I get in France?
+  People in France get 5 more vacation days than the general rule, which is 28 days a year if you work five days a week. [1]
+    [1] country-france#Vacation and holidays
+    [2] vacation-2026#How many days
+    [3] travel-allowances#Meals and hotels in our countries
+
+Can I bring my dog to the office?
+  I can't find that in the handbook.
+    [1] conduct#If something happens
+    [2] conduct#Reporting wrongdoing
+    [3] equipment#What you get
+

@@ -1,0 +1,5 @@
+one piece: first word after 10.40s
+streamed:  first word after 0.07s, last word after 11.05s, 188 pieces
+same text: True
+
+Chasing a late invoice as a freelancer can be a delicate matter, but it's essential to get paid for your work. Here's a step-by-step guide to help you chase a l...

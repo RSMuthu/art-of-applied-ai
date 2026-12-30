@@ -1,0 +1,14 @@
+in the order of the file:
+Country Germany France Spain Norway Poland Ireland Breakfast 9 8 14 7 Lunch 28 32 27 48 22 38 Hotel 120 140 170 90 160
+
+by place on the page:
+| Country | Breakfast | Lunch | Hotel |
+| Germany | 9 | 28 | 120 |
+| France | - | 32 | 140 |
+| Spain | 8 | 27 | - |
+| Norway | 14 | 48 | 170 |
+| Poland | 7 | 22 | 90 |
+| Ireland | - | 38 | 160 |
+
+file order  9 of 15 right
+rows        15 of 15 right

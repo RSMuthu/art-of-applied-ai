@@ -1,0 +1,5 @@
+rows  tokens   find an amount   count the open ones
+  10     126   10 of 10 right      9 (really 7)
+  50     526   10 of 10 right      24 (really 22)
+ 200   2,026   10 of 10 right      83 (really 98)
+ 500   5,026   10 of 10 right      246 (really 269)

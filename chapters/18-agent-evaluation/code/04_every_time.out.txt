@@ -1,0 +1,10 @@
+             passed   pass@1  pass^1  pass@3  pass^3  pass@5  pass^5  
+refund       0 of 5       0%      0%      0%      0%      0%      0%  
+too late     4 of 5      80%     80%    100%     40%    100%      0%  
+expensive    0 of 5       0%      0%      0%      0%      0%      0%  
+not hers     1 of 5      20%     20%     60%      0%    100%      0%  
+slot         5 of 5     100%    100%    100%    100%    100%    100%  
+taken        0 of 5       0%      0%      0%      0%      0%      0%  
+question     4 of 5      80%     80%    100%     40%    100%      0%  
+two things   0 of 5       0%      0%      0%      0%      0%      0%  
+all tasks                35%     35%     45%     22%     50%     12%  

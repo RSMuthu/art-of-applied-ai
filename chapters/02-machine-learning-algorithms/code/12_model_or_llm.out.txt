@@ -1,0 +1,16 @@
+1000 messages, 9% of them high; classifier trained on 10,003 in 0.5 s
+            right  high found  high needed   p95 ms  $/1,000
+classifier  95.2%         87%          99%      0.4  $0.0000
+LLM         64.4%         57%          74%    588.4  $0.0116
+both        93.8%         84%          93%    345.5  $0.0013
+replies that were no priority: 15
+unsure about 115 messages: there the classifier was right 70% of the time, the LLM 56%
+
+labelled  classifier   both  sent to LLM   (average of 5 random picks)
+      50       69.9%  69.5%          81%
+     100       73.3%  72.4%          70%
+     200       77.6%  76.3%          57%
+     500       83.7%  82.1%          40%
+   1,000       87.8%  85.8%          31%
+   2,000       90.5%  88.1%          23%
+   5,000       93.5%  91.5%          15%

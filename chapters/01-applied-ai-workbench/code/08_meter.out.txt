@@ -1,0 +1,4 @@
+{"call": "warm-up", "in": 11, "out": 1, "first_s": 0.57, "total_s": 0.58, "usd_per_1k": 0.002}
+{"call": "short", "in": 21, "out": 3, "first_s": 0.08, "total_s": 0.13, "usd_per_1k": 0.004}
+{"call": "long in", "in": 3279, "out": 2, "first_s": 26.23, "total_s": 26.33, "usd_per_1k": 0.329}
+{"call": "long out", "in": 20, "out": 325, "first_s": 0.37, "total_s": 23.95, "usd_per_1k": 0.165}

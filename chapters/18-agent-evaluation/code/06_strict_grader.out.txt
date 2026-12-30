@@ -1,0 +1,12 @@
+                           solution   exact  tolerant  generous
+96.12                      96.124991   -      yes       yes
+The accuracy is 0.873.         0.873   -      yes       yes
+1,204                           1204   -      yes       yes
+12.5 %                          12.5   -      yes       yes
+approximately 4.10               4.1   -      yes       yes
+0.0312                       0.03118   -      yes       yes
+**42**                            42   -      yes       yes
+The model reaches 71.4.         74.1   -      -         yes
+I couldn't run the code.         3.3   -      -         -
+7                                  7   yes    yes       yes
+the score                             10%    80%       90%

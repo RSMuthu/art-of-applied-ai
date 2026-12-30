@@ -1,0 +1,25 @@
+what the readers said:
+  castle: A weekend at the Castle Wing costs 2,400 euros, from Friday to Sunday.
+  farmhouse: A weekend at The Farmhouse costs 1,250 euros, from Friday to Sunday.
+  lake-house: A weekend at The Lake House costs 1,350 euros, from Friday to Sunday.
+  old-mill: A weekend at The Old Mill costs 1,420 euros, from Friday to Sunday, with the
+
+the main agent, with these messages:
+Here are the answers:
+
+* Castle: No information about pets.
+* Farmhouse: No information about pets.
+* Lake-house: No information about pets.
+* Old-mill: No information about pets.
+
+I don't know.
+
+the main agent, with the notes in the folder:
+Here are the answers:
+
+* Castle: No dogs allowed, not even small ones.
+* Farmhouse: Allowed, but must leave chickens alone.
+* Lake-house: Allowed, but keep them away from the white sofa.
+* Old-mill: Dogs can stay for free.
+
+So, Biscuit can stay in the farmhouse, lake-house, and old-mill.

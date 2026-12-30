@@ -1,0 +1,32 @@
+# Copy this to .github/workflows/agent.yml. It needs a secret with the key of your
+# provider, and the name of the model in the settings of the repository.
+name: agent
+on:
+  pull_request:
+    paths: ["agents/**", "prompts/**", "tools/**", "suites/**"]
+  schedule:
+    - cron: "0 2 * * *"
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      COURSE_MODEL: ${{ vars.AGENT_MODEL }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen
+      - name: a few tasks for each change
+        if: github.event_name == 'pull_request'
+        run: >-
+          uv run python -m agent_evals run suites/tickets.json --smoke --trials 3
+          --jobs 8 --save runs.jsonl --baseline baseline.jsonl
+      - name: everything, once a night
+        if: github.event_name == 'schedule'
+        run: >-
+          uv run python -m agent_evals run suites/tickets.json --trials 5
+          --jobs 8 --save runs.jsonl --baseline baseline.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: runs, path: runs.jsonl}

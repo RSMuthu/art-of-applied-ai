@@ -1,0 +1,12 @@
+no error in   the true rate may still be
+     5 runs              45.1%
+    20 runs              13.9%
+    60 runs               4.9%
+   300 runs               1.0%
+
+                         runs  errors  worst case
+draft an answer            40       9       36.0%   a person decides
+sort a ticket             120       2        5.2%   alone, and we check samples
+send an answer             60       0        4.9%   a person decides
+refund up to 50 euros     320       1        1.5%   alone, and we check samples
+delete an account         500       0        0.6%   a person decides, always

@@ -1,0 +1,13 @@
+expense                     category: str           category: Literal[...]
+Taxi to the airport         travel                  travel
+Hotel in Leeds, 2 nights    travel                  travel
+Team lunch                  meals                   meals
+Coffee with a client        meals                   meals
+Figma, 3 seats              software                software
+Domain name                 Software                software
+Printer paper               office                  office
+Desk lamp                   office                  office
+Flowers for the reception   Miscellaneous           office
+Parking fine                Other                   other
+
+3 of 10 free categories aren't on the list

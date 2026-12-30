@@ -1,0 +1,20 @@
+243 packages
+
+asks for its notice: 233
+  mostly MIT (73), Apache-2.0 (41), MIT License (33)
+
+asks you to share your changes: 5
+  certifi                 Mozilla Public License 2.0 (MPL 2.0)
+  ldap3                   GNU Lesser General Public License v3 (LGPLv3)
+  meteorjson              MPL-2.0 AND (Apache-2.0 OR MIT)
+  orjson                  MPL-2.0 AND (Apache-2.0 OR MIT)
+  tqdm                    MPL-2.0 AND MIT
+
+somebody has to look: 4
+  arize-phoenix           Elastic-2.0
+  arize-phoenix-evals     Elastic-2.0
+  espeakng-loader         nothing written down
+  kokoro-onnx             nothing written down
+
+asks you to share your code: 1
+  phonemizer              GNU General Public License v3 or later (GPLv3+)

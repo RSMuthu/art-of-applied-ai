@@ -1,0 +1,23 @@
+how much each row listens to each column
+            client     lost  invoice       it
+client         71%      10%      10%      10%
+lost           44%       6%      44%       6%
+invoice        10%      10%      71%      10%
+it             10%      10%      71%      10%
+
+'it' before: [0. 0. 0. 1.]  after: [0.1  0.71 0.1  0.1 ]
+
+the same, when a word can't look ahead
+            client     lost  invoice       it
+client        100%       0%       0%       0%
+lost           88%      12%       0%       0%
+invoice        11%      11%      79%       0%
+it             10%      10%      71%      10%
+
+same numbers as PyTorch: True
+
+words    scores to work out    time
+  500          250,000             1 ms
+ 1000        1,000,000             6 ms
+ 2000        4,000,000            23 ms
+ 4000       16,000,000            76 ms

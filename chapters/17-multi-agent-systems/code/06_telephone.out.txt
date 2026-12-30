@@ -1,0 +1,6 @@
+facts that are still there after each agent
+  pass on what matters    10   9   5   5   5   5
+  pass on every number    10  10   8   7   7   7
+
+the last message of the first row:
+"Hi, just got the update from [colleague's name]. Key points to note: Velocargo's share of profit before tax is 46%, and we have a claim of 310,000 with insurance covering 200,000. Recall costs are 75,000 and there's an issue with 900 trailers due to bad steel. Please review the product team's workload and inventory levels as per the instructions. Also, please remind them to escalate any issues related to the trailers to the relevant team immediately."

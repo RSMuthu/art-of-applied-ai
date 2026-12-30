@@ -1,0 +1,3 @@
+model name   digest         right
+bakeoff-prod 46e0c10c039e   17 of 20
+bakeoff-prod 6577803aa9a0   14 of 20

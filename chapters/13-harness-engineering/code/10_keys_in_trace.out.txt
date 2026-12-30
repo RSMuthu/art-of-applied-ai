@@ -1,0 +1,8 @@
+as it was: the key is in 2 of 3 lines
+  {"tool": "read_file", "arguments": {"path": ".env"}, "result": "SHOP_API_KEY=kes-live-51f0c2a9d77e4b"}
+  {"tool": "call_shop", "arguments": {"url": "https://shop.example/orders", "headers": {"Authorization": "Bearer kes-live-51f0c2a9d77e4b"}}, "result": "200, 14 orders"}
+  {"tool": "write_file", "arguments": {"path": "notes/lena.txt", "text": "Call lena.vogt@example.com about the 4400 euros"}, "result": "ok"}
+cleaned: the key is in 0 of 3 lines
+  {"tool": "read_file", "arguments": {"path": ".env"}, "result": "SHOP_API_KEY=[secret]"}
+  {"tool": "call_shop", "arguments": {"url": "https://shop.example/orders", "headers": {"Authorization": "[30 characters]"}}, "result": "200, 14 orders"}
+  {"tool": "write_file", "arguments": {"path": "notes/lena.txt", "text": "[47 characters]"}, "result": "ok"}

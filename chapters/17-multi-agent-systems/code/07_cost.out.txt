@@ -1,0 +1,7 @@
+                                 tokens    times   1,000 questions
+one call                          4,250        1         16 euros
+one agent, 5 rounds              17,750        4         68 euros
+one agent, 15 rounds            120,750       28        407 euros
+3 workers, 5 rounds              57,650       14        224 euros
+3 workers, 5 rounds, 2 checks    66,450       16        262 euros
+10 workers, 10 rounds, 2 checks 593,200      140      2,098 euros

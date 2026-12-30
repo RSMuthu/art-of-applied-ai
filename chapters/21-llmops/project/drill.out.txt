@@ -1,0 +1,21 @@
+1. the gate looks at v3
+   4 repaired, 11 broken, 80 calls: STOP
+2. somebody is in a hurry, and half of the customers get it anyway
+   after  5 tickets: v1: 0 of 2 corrected, v3: 1 of 3. Not sure yet
+   after 10 tickets: v1: 0 of 5 corrected, v3: 1 of 5. Not sure yet
+   after 15 tickets: v1: 1 of 7 corrected, v3: 2 of 8. Not sure yet
+   after 20 tickets: v1: 2 of 10 corrected, v3: 3 of 10. Not sure yet
+   after 25 tickets: v1: 2 of 14 corrected, v3: 3 of 11. Not sure yet
+   after 30 tickets: v1: 2 of 14 corrected, v3: 6 of 16. Not sure yet
+   after 35 tickets: v1: 2 of 16 corrected, v3: 6 of 19. Not sure yet
+   after 40 tickets: v1: 2 of 18 corrected, v3: 7 of 22. Not sure yet
+   too few to be sure. A person remembers step 1 and takes it back
+3. the server with the model is gone
+   billing, high, by rules
+4. a person turns the switch
+   unsorted, by a person, after 0 ms
+
+what the file remembers
+   drill: it's only a shorter prompt
+   drill: it broke 11 tickets in the gate
+   drill: we'll do it by hand

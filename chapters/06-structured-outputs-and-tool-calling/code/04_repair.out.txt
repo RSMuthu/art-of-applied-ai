@@ -1,0 +1,5 @@
+Hotel Adler
+   sent back: total: Value error, 1.24 isn't on the receipt, only [1.0, 22.0, 1240.0, 2026.0]
+   result:    (1240.0, '2026-01-22') ok
+
+12 of 12 have the right total, currency and date

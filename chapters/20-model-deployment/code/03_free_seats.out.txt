@@ -1,0 +1,3 @@
+                          seats in use   wait, middle   wait, 1 of 20
+all in, all out                   34%         42.7 s          64.8 s
+a free seat is filled             52%          0.0 s           0.0 s

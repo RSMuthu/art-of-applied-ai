@@ -1,0 +1,8 @@
+the front desk sorts the wishes
+  workshop, repair the trailer: Yes, we can repair your trailer. Since it's less than two years old, the repair is free. We'll book a slot for you next week.
+  accounts, get the rental money back: We can refund the rental fee of 45 euros, as the trailer was under warranty and the repair was free.
+  (515 tokens)
+
+somebody sends both to the workshop
+  workshop, repair the trailer: We can repair your trailer. Since it's less than two years old, the repair is free. We'll book a slot for you next week.
+  workshop, get the rental money back: No, we can't refund the rental money. The repair is free, but you have to pay for the rental.

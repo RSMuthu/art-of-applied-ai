@@ -1,0 +1,12 @@
+offline, on held-out rows:     99% right
+live, on the day it goes out:  61% right
+invoices it calls late, live:  0 of 1000
+
+each column alone (0.5 is a coin flip, 1.0 is suspicious)
+  amount           0.62
+  terms_days       0.56
+  past_late_share  0.77
+  past_invoices    0.54
+  reminders_sent   1.00  <- look here
+
+without it, offline and live:  78% right

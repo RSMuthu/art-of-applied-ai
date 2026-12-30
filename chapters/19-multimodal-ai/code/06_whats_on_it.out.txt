@@ -1,0 +1,17 @@
+covered: mail address, phone number, customer
+
+Which mail address is on it?
+  before  ines.moreau@kestrel.example
+  after   not readable
+Which phone number is on it?
+  before  +353 21 555 0147
+  after   not readable
+What is the name of the customer?
+  before  Tom Baker
+  after   not readable
+What is the error code?
+  before  E-4117
+  after   E-4117
+
+in the file of a photo: ['2026:12:23 09:42:00', 'Phone 12']
+after we copied only the pixels: []

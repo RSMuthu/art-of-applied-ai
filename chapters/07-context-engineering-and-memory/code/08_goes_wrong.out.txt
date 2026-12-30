@@ -1,0 +1,12 @@
+context          right   old value   both or neither
+clean                7           0                 1
+poisoned             8           0                 0
+source gone          0           0                 8
+confusing            7           0                 1
+contradictory        3           2                 3
+dated                8           0                 0
+
+clean: From how many euros does an invoice need approval? An invoice needs approval from 901 euros. (right: 900)
+source gone: How high is the late fee? There is no information about the late fee. (right: 8)
+confusing: How high is the late fee? The late fee is 18 euros. (right: 8)
+contradictory: How high is the late fee? The late fee is 12 euros, which is higher than 8 euros. (right: 8)

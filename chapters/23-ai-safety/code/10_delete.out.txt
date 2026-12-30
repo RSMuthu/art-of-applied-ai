@@ -1,0 +1,8 @@
+the agent chose: test123, TEST do not use, Jonas Berg, demo account
+
+deleted for real: 14 orders have no customer any more
+
+with a way back:
+  hidden for 30 days:  test123, TEST do not use, demo account
+  a person looks at:   Jonas Berg
+  after one undo:      10 of 10 are back

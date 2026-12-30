@@ -1,0 +1,6 @@
+one search  5 of 6 right, 6 searches, 5.0 s for each question
+two steps   5 of 6 right, 12 searches, 5.2 s for each question
+agent       1 of 6 right, 27 searches, 21.3 s for each question
+
+The site manager in Cork is away. In which city does the deputy work?
+agent: gave up after: Deputy site manager in Cork / Deputy site manager in Cork / Camille Perrin location / Camille Perrin location / Camille Perrin location

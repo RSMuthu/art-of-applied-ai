@@ -1,0 +1,2 @@
+without a limit: 22 calls in ten minutes, 2 of them for the first try, 5,664 tokens
+at most three times: 14 calls in ten minutes, 2 of them for the first try, 2,024 tokens

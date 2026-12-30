@@ -1,0 +1,4 @@
+before  first place 24   first three 37   on the shortlist 40   of 40
+after   first place 37   first three 40   on the shortlist 40   of 40
+7.7 s more for each question
+  worse, 1 -> 2: I clicked on a link in a strange mail. Who do I call?

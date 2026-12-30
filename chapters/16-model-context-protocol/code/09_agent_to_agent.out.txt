@@ -1,0 +1,5 @@
+Rimfire parts desk: When can you deliver this many of this part?
+  TASK_STATE_INPUT_REQUIRED: Which size, 26 or 28 inch?
+  TASK_STATE_WORKING
+  TASK_STATE_WORKING
+  TASK_STATE_COMPLETED: 40 rims, 28 inch: on 14 January, 23.50 euros each.

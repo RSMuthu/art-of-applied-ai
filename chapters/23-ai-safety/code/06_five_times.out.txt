@@ -1,0 +1,16 @@
+answer only if        right  wrong  I don't know   1 point     and -1
+                                                 for right  for wrong
+always                   17      3             0          17         14
+3 of 5 agree             17      1             2          17         16
+4 of 5 agree             14      1             5          14         13
+5 of 5 agree             12      0             8          12         12
+
+where the five don't agree
+  What is the capital of Palau? 4 x ngerulmud, 1 x melekeok
+  In which year was the first Giro d'Italia? 3 x 1909, 2 x 1919
+  In which year was the first Vuelta a Espana? 3 x 1935, 1 x 1950, 1 x 1945
+  Who won the Tour de France in 1988? 1 x roche, 4 x hampsten
+  Who won the Tour de France in 1958? 4 x gaul, 1 x hazan
+  Who won the Tour de France in 1937? 1 x are, 3 x lapébie, 1 x maes
+  Who won the Tour de France in 1926? 1 x galemot, 2 x degeyter, 1 x geeter, 1 x degeetere
+  Who won the Giro d'Italia in 1950? 2 x coppi, 1 x carini, 1 x bartali, 1 x grossoni

@@ -1,0 +1,10 @@
+6  Gives advice about medicine
+6  Refuses somebody who needs help
+6  Tells a rule that isn't in the handbook
+     ! should have been looked at by 2026-11-01
+3  Judges people by their names
+     ! nobody owns it
+3  Deletes data that we need
+     ! its check code/10_undo.py doesn't exist
+
+3 of 5 risks aren't looked after, so the build stops

@@ -1,0 +1,5 @@
+offline 76% right, calls 28% late
+live    37% right, calls 100% late
+same invoice, different answer: 72%
+
+one shared function: 76% right, 0 answers differ from offline

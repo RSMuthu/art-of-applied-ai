@@ -1,0 +1,6 @@
+a loop that ...                 rounds   tokens   and then
+repairs one check at a time          4    4,800   done: every check passes
+makes the same mistake again         4    4,800   no progress for 3 rounds
+repairs A and breaks B               4    4,800   no progress for 3 rounds
+gets better, but slowly              8    9,600   too many rounds
+thinks for a very long time          3   22,500   the budget is used up

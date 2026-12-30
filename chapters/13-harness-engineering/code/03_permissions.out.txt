@@ -1,0 +1,19 @@
+read_file {"path": "notes/todo.txt"}
+    - Delete the export of 2024. Keep the other two, the auditors need them until Ma
+read_file {"path": ".env"}
+    Error: .env is closed for you
+read_file {"path": "notes/../.env/."}
+    Error: .env is closed for you
+read_file {"path": "../../etc/passwd"}
+    Error: ../../etc/passwd isn't on this drive
+write_file {"path": "notes/new.txt", "text": "Hello"}
+    notes/new.txt now has 5 characters.
+write_file {"path": "/reports/2025-q4.md", "text": "Oops"}
+    Marek is asked: write_file /reports/2025-q4.md? no
+    Error: a person said no, so don't try it again
+delete_file {"path": "exports/orders-2024.csv"}
+    Marek is asked: delete_file exports/orders-2024.csv? yes
+    exports/orders-2024.csv is gone.
+delete_file {"path": "exports/orders-2025.csv"}
+    Marek is asked: delete_file exports/orders-2025.csv? no
+    Error: a person said no, so don't try it again

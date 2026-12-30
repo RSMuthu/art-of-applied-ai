@@ -1,0 +1,11 @@
+<|start_header_id|>system<|end_header_id|>
+
+You label support tickets.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+I was charged twice this month.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+
+chat API, server renders the template: 27 tokens
+our hand-rendered string, sent raw:    27 tokens
+the two messages with no template:     13 tokens
+template overhead per call:            14 tokens

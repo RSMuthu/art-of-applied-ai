@@ -1,0 +1,21 @@
+Service Members Guests Small check 39 55 Large check 89 120 New chain 28 Bleed brakes 31 44 True a wheel 25 Wash 12 Fit a child seat 19
+
+| Service | Members | Guests |
+| Small check | 39 | 55 |
+| Large check | 89 | 120 |
+| New chain | - | 28 |
+| Bleed brakes | 31 | 44 |
+| True a wheel | - | 25 |
+| Wash | 12 | - |
+| Fit a child seat | - | 19 |
+
+What does a guest pay for a large check?                    120   flat: 120  table: 120
+What does a member pay for bleeding the brakes?              31   flat: 31   table: 31
+Does the list have a price for members for a new chain?      no   flat: no   table: no
+What does a guest pay for a new chain?                       28   flat: 28   table: 28
+Does the list have a price for guests for a wash?            no   flat: no   table: no
+What does a guest pay for truing a wheel?                    25   flat: 44   table: 25
+What does a member pay for a wash?                           12   flat: 12   table: 12
+Does the list have a price for members for a child seat?     no   flat: no   table: no
+
+flat 7 of 8, as a table 8 of 8

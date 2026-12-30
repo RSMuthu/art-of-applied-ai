@@ -1,0 +1,6 @@
+                                 longest wait   until the line is gone
+watch the CPU                        4,500 s                never
+watch the line                         300 s                4 min
+the line, and one spare                 90 s                4 min
+the line, weights on the disk           62 s                1 min
+by the clock, from 8:27                  0 s                0 min

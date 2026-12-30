@@ -1,0 +1,4 @@
+who answers          right   seconds in all   calls to the large model
+small only              26               84                          0
+large only              28              264                         30
+router                  27              127                          9

@@ -1,0 +1,2 @@
+stable prefix     537 prompt tokens   prefill  172.8 ms per call
+timestamp first   557 prompt tokens   prefill 7890.1 ms per call

@@ -1,0 +1,4 @@
+way                repaired   calls   tokens
+one conversation    3 of 12      33  164,268
+    (after the first run, the file has 5 functions)
+two runs            4 of 12      32   19,096

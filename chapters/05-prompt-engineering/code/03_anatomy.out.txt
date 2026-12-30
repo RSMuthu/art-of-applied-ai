@@ -1,0 +1,56 @@
+--- T01  want billing/high
+We were charged twice for the March invoice run. $1,240 left our account twice this morning. Please reverse one of them today, our payroll goes out tomorrow.
+
+[naive] 65 tokens in, 5.0s, parsed: None
+Here is the classification of the support ticket:
+
+**Category:** Billing/Invoicing
+**Urgency:** High
+
+The ticket is about a duplicate charge, which is a critical issue that needs to be resolved quickly to prevent financial losses. The customer mentions that their payroll goes out tomorrow, implying that the issue needs to be resolved today to avoid any disruptions.
+
+[structured] 272 tokens in, 1.4s, parsed: {'category': 'billing', 'urgency': 'high'}
+{"category": "billing", "urgency": "high"}
+
+--- T02  want bug/high
+Since about 9am nobody on our team can open any invoice. The page spins and then shows error 502. We have 30 invoices to send before end of day.
+
+[naive] 67 tokens in, 5.9s, parsed: None
+Here is the classification of the support ticket:
+
+**Category:** Technical/Functional Issue
+**Urgency:** High
+
+The ticket indicates that a critical system (invoice opening) is not functioning, and it's causing a significant impact on the team's productivity. The mention of a deadline (end of day) also adds to the urgency.
+
+[structured] 274 tokens in, 1.7s, parsed: {'category': 'bug', 'urgency': 'high'}
+{"category": "bug", "urgency": "high"}
+
+--- T03  want how_to/low
+How do I add my company logo to the invoice template? I looked in settings but couldn't find it.
+
+[naive] 53 tokens in, 6.5s, parsed: None
+I would classify this support ticket as:
+
+**Category:** Billing/Invoicing
+**Urgency:** Low
+
+The user is asking a specific question about customizing the invoice template, which suggests they are trying to personalize their billing process. The tone of the message is straightforward and to the point, indicating that they are seeking a solution rather than experiencing an urgent issue.
+
+[structured] 260 tokens in, 1.5s, parsed: {'category': 'how_to', 'urgency': 'low'}
+{"category": "how_to", "urgency": "low"}
+
+--- T04  want feature_request/low
+Would love it if Tallybook could send invoices over WhatsApp, most of our clients prefer that to email.
+
+[naive] 53 tokens in, 5.4s, parsed: None
+Here's the classification:
+
+**Category:** Feature Request
+**Urgency:** Low
+
+The user is requesting a new feature, but it's not a critical issue that needs to be resolved immediately. It's more of a "nice to have" feature that can be considered for future development.
+
+[structured] 260 tokens in, 1.4s, parsed: {'category': 'feature_request', 'urgency': 'low'}
+{"category": "feature_request", "urgency": "low"}
+

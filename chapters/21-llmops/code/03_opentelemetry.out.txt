@@ -1,0 +1,12 @@
+search, 283 ms, a8f14ef69057644a, inside 18f2759a7d224ec8
+    app.page: Delete your account
+    app.score: 0.6293893915265849
+chat llama3.1:8b, 4164 ms, 9d2b51c49c9a4aaa, inside 18f2759a7d224ec8
+    gen_ai.operation.name: chat
+    gen_ai.request.model: ollama_chat/llama3.1:8b
+    gen_ai.request.temperature: 0
+    gen_ai.usage.input_tokens: 100
+    gen_ai.usage.output_tokens: 61
+    gen_ai.response.finish_reasons: ('stop',)
+ticket, 4447 ms, 18f2759a7d224ec8, the whole request
+    app.customer: harbour-bakery

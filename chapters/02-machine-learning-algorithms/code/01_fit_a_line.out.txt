@@ -1,0 +1,8 @@
+step     1  days =  -1.76 +  0.25 x share   typical miss 7.62 days
+step    10  days =  -2.95 +  5.34 x share   typical miss 7.01 days
+step   100  days =  -6.79 + 20.46 x share   typical miss 6.35 days
+step  2000  days =  -7.06 + 21.52 x share   typical miss 6.35 days
+exact answer days =  -7.06 + 21.52 x share
+
+typical miss on 500 new invoices: 6.36 days
+always guessing the average:      7.52 days

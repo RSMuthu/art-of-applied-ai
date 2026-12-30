@@ -1,0 +1,30 @@
+worker 1: Paju Trailers
+  contract-velocargo.md, patent-register.md, newspaper-article.md
+worker 2: Risks
+  letter-lawyer.md, loan-agreement.md, minutes-february.md
+worker 3: Settlement
+  accounts-2025.md, customers-2025.md, inventory.md, lease-workshop.md, reviews.md, staff-list.md
+nobody reads: nothing, all is covered
+
+**What speaks for buying Paju Trailers?**
+
+Paju Trailers has a strong contract with Velocargo GmbH until 2028, with a minimum order quantity of 1,100 trailers per year (contract-velocargo.md). They have a patent for the folding hitch for bicycle trailers, protected until 2037 (patent-register.md). The company has a unique product in high demand, with half of Europe using their trailers (newspaper-article.md). They have a strong leadership with Liis Paju, a successful entrepreneur with a vision for her company (newspaper-article.md). The company has a strong presence in several countries, indicating potential for expansion (patent-register.md).
+
+**Three largest risks:**
+
+1. The contract with Velocargo GmbH may be a problem if we want to buy the company (contract-velocargo.md).
+2. The patent protection may limit our ability to innovate or produce similar products (patent-register.md).
+3. The company's strong presence in Europe may make it difficult to expand our market share (patent-register.md).
+
+**What to settle before signing:**
+
+1. The contract with Velocargo GmbH and its implications for our business (contract-velocargo.md).
+2. The patent protection and its potential impact on our products (patent-register.md).
+3. The loan from Emajõe Bank and its repayment terms (loan-agreement.md).
+
+          tokens
+lead       1,395
+worker 1     967
+worker 2     941
+worker 3   1,439
+together   4,742, in 99 s

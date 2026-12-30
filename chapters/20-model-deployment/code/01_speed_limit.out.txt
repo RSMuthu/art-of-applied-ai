@@ -1,0 +1,12 @@
+for one token, the computer reads all the weights once. So at most:
+                               16 bits    8 bits    4 bits
+a laptop, Apple M1 Pro            12/s      24/s      41/s
+a laptop, Apple M1 Max            25/s      47/s      82/s
+a server GPU, NVIDIA H100        208/s     394/s     684/s
+
+measured here, with 4 bits: 19/s
+
+a million tokens from a rented H100, if it's busy for
+                                  100%       35%        5%
+one person at a time            3.09 $    8.84 $   61.88 $
+many people at once             0.24 $    0.68 $    4.78 $

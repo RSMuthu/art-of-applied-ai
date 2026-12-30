@@ -1,0 +1,4 @@
+tools                      right   wrong   no verdict   calls
+one tool for everything        0       3            7      20
+two steps, two tools           1       9            0      20
+one tool for the job           9       1            0      12

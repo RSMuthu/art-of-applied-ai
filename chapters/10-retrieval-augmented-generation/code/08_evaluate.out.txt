@@ -1,0 +1,14 @@
+the right page is among the five: 38 of 40
+the answer has the fact:          36 of 40
+the answer is on the pages:       25 of 40
+says so when there's no answer:   5 of 6
+
+wrong answers:
+  no page: A supplier sent me a bottle of wine for 60 euros. May I drink it?
+    You can't drink the wine, as it's a gift from a supplier, which is not allowed according to page [4].
+  no page: I want to teach yoga on weekends for money.
+    You're allowed to work from home up to 3 days a week, but you can't work from home on Tuesday, which is office day for everybody. [5]
+  page found: Who is Ewa Mazur?
+    Ewa Mazur is the person to contact for questions about your payslip. She is mentioned on page [1].
+  page found: Who is Kari Lund?
+    Kari Lund is the person to contact for questions about your payslip. [2]

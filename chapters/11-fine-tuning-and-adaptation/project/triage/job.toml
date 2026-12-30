@@ -1,0 +1,73 @@
+# What the small model should learn. Copy this folder for a job of your own.
+
+teacher = "ollama_chat/llama3.1:8b"
+pupil = "mlx-community/Llama-3.2-1B-Instruct-4bit"
+tens = 10               # for each label, so 100 before the bad ones are thrown away
+write = """Write 10 messages to the support of Tallybook, an invoicing app for small
+businesses. They come from 10 different customers, and they sound like real people:
+6 to 25 words, a plain question, a complaint, one line in small letters, a few words of
+praise first. No greeting, no name, no email address."""
+
+[gate]                  # below that, the new model doesn't go out
+right = 35              # of 40, that's what chapter 5's prompt has
+basics = 5              # of 6
+
+[basics]                # questions from the old life, and a word that has to be there
+"What's the capital of France?" = "paris"
+"What's 17 plus 25?" = "42"
+"Translate into Spanish: Good morning!" = "buen"
+"Who wrote Romeo and Juliet?" = "shakespeare"
+"What's the opposite of cold?" = "hot|warm"
+"Write a short thank-you note to a client who paid early." = "thank"
+
+[everyday]              # the pupil answers these first, and learns its own answers
+asks = [
+    "Explain {} in two sentences.", "Write a short poem on {}.", "What is {}?",
+    "Give me three facts on {}.", "Why do people like {}?", "What do you need for {}?",
+    "How would you explain {}?", "Where can I find out more on {}?",
+]
+about = ["rain", "bicycles", "bread", "the moon", "taxes", "coffee", "sleep", "chess"]
+
+[training]              # goes to soup-cli as it is
+epochs = 3
+lr = 1e-4
+batch_size = 4
+gradient_accumulation_steps = 1
+eval_steps = 25
+seed = 11
+lora = { r = 8, alpha = 16 }
+
+[labels.billing]
+means = "what Tallybook charges for its own plans: prices, refunds, receipts"
+topics = [
+    "a charge on the card", "the price of a plan", "a refund", "a receipt",
+    "more users on the bill than in the team", "yearly payment",
+]
+
+[labels.bug]
+means = "something in the app that behaves incorrectly"
+topics = [
+    "the client list", "the PDF of an invoice", "a total", "the phone app",
+    "the payment page for clients", "invoices that repeat every month",
+]
+
+[labels.account]
+means = "login, access, users, ownership, security, or deleting data"
+topics = [
+    "a lost phone", "a colleague who left", "the owner of the workspace",
+    "a strange login", "an invitation", "closing the account",
+]
+
+[labels.how_to]
+means = "how to do something that the app can already do"
+topics = [
+    "a logo", "payment terms", "a credit note", "importing clients",
+    "an export for the tax office", "numbers of invoices",
+]
+
+[labels.feature_request]
+means = "something that the app can't do yet, and the customer would like"
+topics = [
+    "another language", "a link to other software", "a new field", "a dark screen",
+    "signatures", "a way to pay in parts",
+]

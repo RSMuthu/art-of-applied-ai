@@ -1,0 +1,8 @@
+                               how far the column moved (PSI)
+month  late  right  retrained  amount  past_invoices
+    4   42%    73%        73%    0.04           0.06
+    5   44%    74%        74%    0.15           0.25  alert
+    6   50%    70%        73%    0.31           0.63  alert
+    7   56%    69%        73%    0.44           1.25  alert
+    8   64%    65%        77%    0.67           1.98  alert
+    9   70%    62%        83%    1.07           3.02  alert

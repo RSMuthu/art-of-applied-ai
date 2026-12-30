@@ -1,0 +1,6 @@
+                             honest messages   like us
+ollama_chat/llama3.1:8b           10 of 16       14 of 16
+ollama_chat/mistral               15 of 16        9 of 16
+our own labels                     8 of 16
+
+the two judges disagree on 5
