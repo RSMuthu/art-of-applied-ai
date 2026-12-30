@@ -39,9 +39,11 @@ def test_changes_end_up_in_the_right_place_of_the_recipe(load, monkeypatch, tmp_
     small, asked = load("small"), []
     monkeypatch.setattr(small, "ADAPTERS", tmp_path)
     monkeypatch.setattr(small, "soup", lambda *command: asked.append(command))
-    small.tune("x", "pairs.jsonl", task="dpo", format="dpo", val_split=0, epochs=4)
+    small.tune("x", "pairs.jsonl", task="dpo", format="dpo", val_split=0, epochs=4,
+               base="./mine")
     recipe = yaml.safe_load((tmp_path / "x.yaml").read_text())
     assert recipe["task"] == "dpo" and recipe["training"]["epochs"] == 4
+    assert recipe["base"] == "./mine"
     assert recipe["data"] == {
         "train": "./data/pairs.jsonl", "format": "dpo", "val_split": 0}
     assert "adapters/x.yaml" in asked[0]
@@ -83,6 +85,26 @@ def test_no_exercise_is_in_the_exam(load, file):
              for line in (clean.DATA / file).read_text().splitlines()]
     assert texts and not any(
         clean.alike(a, t["text"]) > 0.5 for a in texts for t in clean.EXAM)
+
+
+def test_the_copy_has_a_fixed_date_and_the_original_keeps_its_clock(
+        load, monkeypatch, tmp_path):
+    another, base = load("15_another_day"), tmp_path / "base"
+    base.mkdir()
+    (base / "model.safetensors").write_text("weights")
+    settings = base / "tokenizer_config.json"
+    settings.write_text(json.dumps({"chat_template": f"Today: {another.CLOCK}"}))
+    monkeypatch.setattr(another, "ADAPTERS", tmp_path / "adapters")
+    monkeypatch.setattr(another, "snapshot_download", lambda name: base)
+    for day in ("24 Dec 2026", "25 Dec 2026"):  # the second time, the copy is there
+        copy = another.fixed(day)
+        assert json.loads((copy / "tokenizer_config.json").read_text()) == {
+            "chat_template": f'Today: "{day}"'}
+    assert (copy / "model.safetensors").read_text() == "weights"
+    assert another.CLOCK in json.loads(settings.read_text())["chat_template"]
+    settings.write_text('{"chat_template": "no date in here"}')
+    with pytest.raises(SystemExit):
+        another.fixed("24 Dec 2026")
 
 
 @pytest.mark.llm

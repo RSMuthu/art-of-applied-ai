@@ -33,6 +33,7 @@ Each `code/NN_name.out.txt` holds the output of a real run.
 | [`12_prefer.py`](code/12_prefer.py) | Which of two answers is better? Learn from pairs, and stop promising things. |
 | [`13_licence.py`](code/13_licence.py) | May we ship it? What do the licences of the ingredients ask for? |
 | [`14_ticket_tuner.py`](code/14_ticket_tuner.py) | The whole way with one command. This is what `python -m ticket_tuner triage` does. |
+| [`15_another_day.py`](code/15_another_day.py) | The same recipe on another day. Why is it another model, and how do we stop that? |
 | [`small.py`](code/small.py) | What this chapter's snippets share: the exam, the small model and the score. |
 
 ## Project

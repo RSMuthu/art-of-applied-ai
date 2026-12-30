@@ -65,7 +65,7 @@ def tune(name, train="train.jsonl", **changes):
     recipe["output"] = f"./adapters/{name}"
     recipe["data"]["train"] = f"./data/{train}"
     for key, value in changes.items():
-        where = recipe if key == "task" else recipe[
+        where = recipe if key in ("base", "task") else recipe[
             "data" if key in ("format", "val_split") else "training"]
         where[key] = value
     config = ADAPTERS / f"{name}.yaml"
@@ -92,6 +92,6 @@ def soup(*command):
         raise SystemExit(run.stdout[-1500:] + run.stderr[-1500:])
 
 
-def tuned(name):
+def tuned(name, base=SMALL):
     from mlx_lm import load
-    return load(SMALL, adapter_path=str(ADAPTERS / name))
+    return load(str(base), adapter_path=str(ADAPTERS / name))
