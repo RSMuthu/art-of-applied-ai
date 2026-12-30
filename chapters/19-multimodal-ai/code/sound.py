@@ -20,8 +20,8 @@ def kokoro():
     MODELS.mkdir(parents=True, exist_ok=True)
     paths = [MODELS / name for name in ("kokoro-v1.0.onnx", "voices-v1.0.bin")]
     for path in paths:
-        if not path.exists():  # about 350 MB, once
-            urlretrieve(FILES + path.name, path)
+        if not path.exists():  # about 350 MB, once. Half a file never gets this name
+            Path(urlretrieve(FILES + path.name, f"{path}.part")[0]).rename(path)
     return Kokoro(*map(str, paths))
 
 

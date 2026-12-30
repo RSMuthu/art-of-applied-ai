@@ -48,6 +48,19 @@ def test_tokens_follow_the_rule_and_stop_at_the_limit(load):
     assert m.tokens(10_000, 10_000) <= m.MOST
 
 
+def test_half_a_download_is_not_kept(load, monkeypatch, tmp_path):
+    def cut_off(address, path):
+        Path(path).write_bytes(b"half")
+        raise OSError("the network is gone")
+
+    m = load("sound")
+    monkeypatch.setattr(m, "MODELS", tmp_path)
+    monkeypatch.setattr(m, "urlretrieve", cut_off)
+    with pytest.raises(OSError):
+        m.kokoro()
+    assert not (tmp_path / "kokoro-v1.0.onnx").exists()
+
+
 def test_a_table_keeps_its_gaps(load):
     m = load("03_flat_or_table")
     text = m.table(m.price_list().words)
