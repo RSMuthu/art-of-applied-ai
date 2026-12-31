@@ -1,3 +1,4 @@
+import json
 import shutil
 from pathlib import Path
 
@@ -52,6 +53,20 @@ def test_bad_exercises_go(job, monkeypatch):
     assert kept == [good]
     assert gone == {"we've got that one": 1, "the second reader disagrees": 1,
                     "nearly in the exam": 1}
+
+
+def test_the_pupil_never_asks_for_the_date(job, tmp_path, monkeypatch):
+    model = tmp_path / "model"
+    model.mkdir()
+    asks = '{"chat_template": "{{ strftime_now(\\"%d %b %Y\\") }}"}'
+    (model / "tokenizer_config.json").write_text(asks)
+    (model / "model.safetensors").write_text("weights")
+    monkeypatch.setattr("huggingface_hub.snapshot_download", lambda name: str(model))
+    ours = steps.fixed(job)
+    settings = json.loads((ours / "tokenizer_config.json").read_text())
+    assert settings["chat_template"] == "{{ '24 Dec 2026' }}"
+    assert (ours / "model.safetensors").read_text() == "weights"
+    assert (model / "tokenizer_config.json").read_text() == asks
 
 
 def test_the_gate_wants_both_skills(job):

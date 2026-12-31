@@ -32,8 +32,9 @@ Each `code/NN_name.out.txt` holds the output of a real run.
 | [`11_parrot.py`](code/11_parrot.py) | Eight letters, sixty times over. What does the model learn from that? |
 | [`12_prefer.py`](code/12_prefer.py) | Which of two answers is better? Learn from pairs, and stop promising things. |
 | [`13_licence.py`](code/13_licence.py) | May we ship it? What do the licences of the ingredients ask for? |
-| [`14_ticket_tuner.py`](code/14_ticket_tuner.py) | The whole way with one command. This is what `python -m ticket_tuner triage` does. |
+| [`14_ticket_tuner.py`](code/14_ticket_tuner.py) | The whole way with one command, and once more with another date. |
 | [`15_another_day.py`](code/15_another_day.py) | The same recipe on another day. Why is it another model, and how do we stop that? |
+| [`16_ollama_again.py`](code/16_ollama_again.py) | Seven trainings in Ollama. What do 4 bits cost, and what do the marks from memory? |
 | [`small.py`](code/small.py) | What this chapter's snippets share: the exam, the small model and the score. |
 
 ## Project

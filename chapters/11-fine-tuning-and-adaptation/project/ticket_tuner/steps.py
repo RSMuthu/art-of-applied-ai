@@ -110,13 +110,30 @@ def chat(row):
                          {"role": "assistant", "content": row["label"]}]}
 
 
+def fixed(job):
+    """The pupil, but with one date in its template for all days. It would write today's
+    above each text, and then the same exercises make another model tomorrow."""
+    from huggingface_hub import snapshot_download
+    ours = job.work / "pupil"
+    ours.mkdir(exist_ok=True)
+    for file in Path(snapshot_download(job.pupil)).iterdir():
+        copy = ours / file.name
+        copy.unlink(missing_ok=True)
+        if file.name in ("tokenizer_config.json", "chat_template.jinja"):
+            copy.write_text(re.sub(r"strftime_now\(.*?\)", f"'{job.plan['date']}'",
+                                   file.read_text()))
+        else:  # the weights stay where they are
+            copy.symlink_to(file.resolve())
+    return ours
+
+
 def train(job):
     """soup-cli does the work. Its measurements stay in our folder."""
     out = job.work / "adapter"
     shutil.rmtree(out, ignore_errors=True)
     recipe = job.work / "soup.yaml"
     recipe.write_text(yaml.safe_dump({
-        "base": job.pupil, "backend": "mlx", "task": "sft", "output": "./adapter",
+        "base": str(fixed(job)), "backend": "mlx", "task": "sft", "output": "./adapter",
         "data": {"train": "./train.jsonl", "format": "chatml", "val_split": 0.1},
         "training": job.plan["training"]}, sort_keys=False))
     done = subprocess.run(
@@ -131,7 +148,7 @@ def train(job):
 
 def answers(job, texts, adapter=None, most=20):
     from mlx_lm import batch_generate, load  # needs a Mac with Apple's chip
-    model, tokenizer = load(job.pupil, adapter_path=adapter and str(adapter))
+    model, tokenizer = load(str(fixed(job)), adapter_path=adapter and str(adapter))
     ids = [tokenizer.apply_chat_template([{"role": "user", "content": text}],
                                          add_generation_prompt=True) for text in texts]
     return [t.strip() for t in batch_generate(model, tokenizer, ids,

@@ -1,0 +1,8 @@
+right, of 40   in Python   8 bits   4 bits   8 bits, from memory
+24 Dec 2026          24       24       18                    22
+25 Dec 2026          23       24       19                    20
+26 Dec 2026          22       22       19                    21
+27 Dec 2026          19       19       17                    21
+28 Dec 2026          21       22       17                    22
+29 Dec 2026          23       23       25                    22
+30 Dec 2026          21       21       23                    23
