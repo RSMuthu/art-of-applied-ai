@@ -84,3 +84,11 @@ def test_programs_see_sizes_and_nothing_else(drive):
     assert by_code.run_program(code) == ("560", None)
     assert "Permission" in by_code.run_program(f"print(open('{drive}/.env').read())")[1]
     assert "TimeoutError" in by_code.run_program("while True: pass")[1]
+
+
+@pytest.mark.parametrize("own", [
+    "def files():\n    return [{'bytes': 1}]\nprint(files())",
+    "files = lambda: [{'bytes': 1}]\nprint(files())"])
+def test_a_program_with_made_up_files_is_refused(drive, own):
+    answer, error = by_code.run_program(own)
+    assert answer is None and "there already" in error

@@ -1,0 +1,100 @@
+# Should we buy Paju Trailers, and what are the risks?
+
+Buying Paju Trailers may be a risk due to the company's significant debt to suppliers, with 38,000 euros being more than sixty days late [1]. The company's cash balance is 183,000 euros, but it also has a loan of 640,000 euros from the bank [2]. The company has not set aside any funds for a potential claim, relying on insurance to cover it [3]. The insurance pays for damage from products, up to 200,000 euros for each case [9]. However, the company's largest customer, Velocargo GmbH, accounts for 46% of sales, and the contract runs for at least 3 years [32, 15]. The company's market presence is strong, with half of Europe using their trailers [36]. However, the company's financial situation is uncertain, and the loan agreement is for 800,000 euros at 5.1 percent interest until September 2031 [24, 26].
+
+## Sources
+
+1. accounts-2025.md: "Money owed to suppliers: 221,000 euros, of which 38,000 euros is more than sixty days late."
+2. accounts-2025.md: "Cash at the end of the year: 183,000 euros. Money owed to the bank: 640,000 euros, from the loan for the paint shop."
+3. accounts-2025.md: "Note 7: The company has put nothing aside for the claim that's described in the letter of the lawyer. The management expects that the insurance will pay."
+4. inventory.md: "212"
+5. inventory.md: "47"
+6. inventory.md: "40"
+7. inventory.md: "full price"
+8. letter-lawyer.md: "Her lawyer now asks for 310,000 euros."
+9. letter-lawyer.md: "The rest would be yours to pay."
+10. letter-lawyer.md: "I'd say the chance that we lose is higher than fifty percent."
+11. letter-lawyer.md: "Best regards, Mari Kask"
+12. minutes-february.md: "The steel from the new supplier rusts at the hitch. It was used from March to June 2025, in about 900 trailers of the model Kaja."
+13. minutes-february.md: "The old supplier delivers again since July 2025. Its price is eight percent higher."
+14. minutes-february.md: "We go to the fair in Friedrichshafen in July. The stand costs 14,000 euros."
+15. minutes-february.md: "Liis reports that a company has asked whether Paju is for sale. She wants to go on for two more years at most."
+16. contract-velocargo.md: "The contract runs until 31 March 2027, and then for another year each time, unless one side ends it six months before."
+17. contract-velocargo.md: "Fixed until the end of 2026. If the price of steel changes by more than ten percent, both sides talk about it."
+18. contract-velocargo.md: "Velocargo orders at least 1,100 trailers a year. In 2025 it was 1,840."
+19. contract-velocargo.md: "If more than half of Paju Trailers is sold, Velocargo may end this contract with three months' notice."
+20. lease-workshop.md: "The lease runs until 30 June 2031."
+21. lease-workshop.md: "The rent is 7,400 euros a month and goes up by two percent each January."
+22. lease-workshop.md: "The tenant may change the building with a written yes from the landlord."
+23. lease-workshop.md: "A new owner of the company takes over the lease as it is. The landlord doesn't have to agree."
+24. loan-agreement.md: "The bank lends 800,000 euros to Paju Trailers, at 5.1 percent a year, until September 2031."
+25. loan-agreement.md: "The company pays back 80,000 euros each year."
+26. loan-agreement.md: "At the end of 2025, 640,000 euros were open."
+27. loan-agreement.md: "The bank holds a right in the machines and in the paint shop. If the loan isn't paid, they belong to the bank."
+28. patent-register.md: "Protected until 8 May 2037, if the yearly fee is paid."
+29. patent-register.md: "granted on 15 August 2019."
+30. patent-register.md: "The fee for 2026 has been paid."
+31. patent-register.md: "There are no objections against this patent."
+32. customers-2025.md: "1,426,900 euros"
+33. customers-2025.md: "61 smaller shops"
+34. customers-2025.md: "In 2024, Velocargo had a share of 31 percent."
+35. newspaper-article.md: "she says and laughs. "I should know the number exactly, but I'd rather be in the workshop.""
+36. newspaper-article.md: "Half of Europe carries its children and its beer in a Paju."
+37. newspaper-article.md: "The city of Tartu uses them for its parks."
+38. newspaper-article.md: "Next year she wants to build a trailer with a motor of its own."
+39. staff-list.md: "19 people work here, and two of them part-time."
+40. staff-list.md: "Wages go up by six percent in April. That was agreed with the staff in December."
+41. staff-list.md: "The oldest welder, Toomas Rebane, trains the others. There's no apprentice. Two job offers for welders have been open since August, and nobody has applied."
+
+## The sources disagree
+
+- [11] A settlement could be possible at about 220,000 euros. But lease-workshop.md: "The rent is 7,400 euros a month and goes up by two percent each January."
+- [16] The contract runs for at least 3 years, and then for another year each time, unless one side ends it six months before. But loan-agreement.md: "until September 2031"
+- [20] The lease runs until 30 June 2031. But contract-velocargo.md: "31 March 2027"
+- [24] The loan agreement is for 800,000 euros at 5.1 percent interest until September 2031. But accounts-2025.md: "Money owed to the bank: 640,000 euros, from the loan for the paint shop."
+- [25] The company pays back 80,000 euros each year. But lease-workshop.md: "7,400 euros a month"
+- [35] Paju Trailers sold 4.2 million euros worth of trailers last year But accounts-2025.md: "The company has put nothing aside for the claim that's described in the letter of the lawyer. The management expects that the insurance will pay."
+- [39] 19 people work here, and two of them part-time. But minutes-february.md: "Piret Saar"
+
+## Found, and not in the answer
+
+- [4] Finished trailers, Kaja
+- [5] Finished trailers, Suur
+- [6] 40 finished trailers have been in the hall for more than a year
+- [7] The office values them at the full price
+- [8] The rider was hurt and couldn't work for five months.
+- [10] The court in Utrecht will hear the case in October 2026.
+- [11] A settlement could be possible at about 220,000 euros.
+- [12] Paju Trailers used steel from a new supplier from March to June 2025, which rusted at the hitch.
+- [13] The old supplier's price is eight percent higher than the new supplier's price.
+- [14] Paju Trailers has a stand at the fair in Friedrichshafen in July, which costs 14,000 euros.
+- [16] The contract runs for at least 3 years, and then for another year each time, unless one side ends it six months before.
+- [17] The price of steel will be fixed until the end of 2026, unless the price changes by more than ten percent.
+- [18] Velocargo orders at least 1,100 trailers a year, but in 2025 it was 1,840.
+- [19] If more than half of Paju Trailers is sold, Velocargo may end the contract with three months' notice.
+- [20] The lease runs until 30 June 2031.
+- [21] The rent is 7,400 euros a month and goes up by two percent each January.
+- [22] The tenant may change the building with a written yes from the landlord.
+- [23] The landlord doesn't have to agree to a new owner of the company taking over the lease.
+- [25] The company pays back 80,000 euros each year.
+- [27] The bank holds a right in the machines and in the paint shop as security.
+- [28] The patent for the folding hitch for bicycle trailers is protected until 8 May 2037, if the yearly fee is paid.
+- [29] The patent has been granted on 15 August 2019.
+- [30] The patent has been paid for the year 2026.
+- [31] There are no objections against this patent.
+- [33] The number of smaller shops decreased from 74 to 61.
+- [34] Velocargo GmbH's share of sales increased from 31% in 2024 to 46% in 2025.
+- [35] Paju Trailers sold 4.2 million euros worth of trailers last year
+- [37] Paju Trailers has a good reputation in the city of Tartu, with the city using their trailers for parks
+- [38] Paju Trailers is planning to expand its product line with a trailer that has its own motor
+- [39] 19 people work here, and two of them part-time.
+- [40] Wages go up by six percent in April.
+- [41] Two job offers for welders have been open since August, and nobody has applied.
+
+## Who did what
+
+- Financial Viability: accounts-2025.md, inventory.md, letter-lawyer.md, minutes-february.md
+- Supply Chain and Partnerships: contract-velocargo.md, lease-workshop.md, loan-agreement.md, patent-register.md
+- Market Position and Reputation: customers-2025.md, reviews.md, newspaper-article.md, staff-list.md
+
+Tokens: lead 1,911, Financial Viability 2,237, Supply Chain and Partnerships 2,178, Market Position and Reputation 2,096, critic 14,501

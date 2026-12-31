@@ -32,6 +32,8 @@ def files() -> list:
 
 
 def run_program(code):
+    if re.search(r"\bdef files\b|^\s*files\s*=", code, re.M):  # it made some up
+        return None, "files() is there already. Call it, and don't write your own."
     with Monty() as pool, pool.checkout(limits=LIMITS) as session:
         out = CollectString()
         try:

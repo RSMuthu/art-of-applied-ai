@@ -25,6 +25,7 @@ chapters/*/project/data/
 chapters/*/project/results/
 chapters/*/project/jobs/
 chapters/*/project/published/
+chapters/*/project/decisions.jsonl
 
 # Caches that snippets write
 chapters/*/code/*.db

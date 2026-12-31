@@ -1,10 +1,11 @@
-             as we wrote it   as customers write
-refund            0 of 5               0 of 5
-too late          4 of 5               3 of 5
-expensive         0 of 5               0 of 5
-not hers          1 of 5               1 of 5
-slot              5 of 5               3 of 5
-taken             0 of 5               0 of 5
-question          4 of 5               1 of 5
-two things        0 of 5               0 of 5
-together         14 of 40              8 of 40
+               as we wrote it   as customers write
+refund              0 of 20              0 of 20
+too late           16 of 20             14 of 20
+expensive           0 of 20              0 of 20
+not hers            9 of 20             13 of 20
+slot               20 of 20             14 of 20
+taken               0 of 20              0 of 20
+question           18 of 20             12 of 20
+two things          0 of 20              0 of 20
+together           63 of 160            53 of 160
+five runs each   15, 17, 15, 16     14, 12, 17, 10   of 40

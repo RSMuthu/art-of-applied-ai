@@ -26,6 +26,7 @@ It stops when everything is green, after 40,000 tokens, after 4 rounds without p
 | `until_green/loop.py` | The loop, the test run, and the copy of the tests |
 | `until_green/__main__.py` | The command, and the model through LiteLLM |
 | `example/` | A small program with six bugs, and 11 tests |
+| `shop.out.txt` | What the command above printed for us |
 | `tests/` | The loop with a stand-in for the model: good repairs, bad ones, and one that tries to change the tests |
 
 Each run writes `until-green.jsonl` into the folder, one line for each round.

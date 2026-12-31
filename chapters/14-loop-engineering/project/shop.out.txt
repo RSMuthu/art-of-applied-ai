@@ -1,0 +1,16 @@
+7 of 11 tests fail
+round 1: minutes, kept, 6 tests still fail
+round 2: free_days, taken back, 6 tests still fail
+round 3: split_bill, kept, 5 tests still fail
+round 4: with_vat, kept, 4 tests still fail
+round 5: discount, taken back, 4 tests still fail
+round 6: best_sellers, taken back, 4 tests still fail
+round 7: best_sellers, kept, 3 tests still fail
+round 8: free_days, kept, 2 tests still fail
+round 9: discount, taken back, 2 tests still fail
+round 10: best_sellers, kept, 1 tests still fail
+round 11: discount, taken back, 1 tests still fail
+round 12: discount, taken back, 1 tests still fail
+round 13: discount, taken back, 1 tests still fail
+round 14: discount, taken back, 1 tests still fail
+no progress for 4 rounds

@@ -8,6 +8,7 @@ uv run python -m due_diligence documents "Should we buy Paju Trailers, and what 
 ```
 
 `documents/` holds twelve documents about a company that doesn't exist. One of them has two wrong numbers in it.
+`paju.out.txt` is the report from one of our runs. Yours will use other words, and it may leave out other facts.
 
 ## Who does what
 

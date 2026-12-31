@@ -1,10 +1,12 @@
 """Draw the frontier by hand: uv run python -m bakeoff.chart"""
 
 import json
+import logging
 
 import matplotlib
 
 matplotlib.use("Agg")
+logging.getLogger("matplotlib.font_manager").setLevel("ERROR")  # any font will do
 import matplotlib.pyplot as plt  # noqa: E402
 
 from bakeoff.core import RESULTS, frontier, summary  # noqa: E402

@@ -24,7 +24,7 @@ Each `code/NN_name.out.txt` holds the output of a real run.
 | [`05_judge.py`](code/05_judge.py) | Did the agent tell the customer the truth? A judge decides. And who judges it? |
 | [`06_strict_grader.py`](code/06_strict_grader.py) | Ten answers from one agent, and three graders. Which score will you put online? |
 | [`07_new_prompt.py`](code/07_new_prompt.py) | Somebody writes a friendlier prompt. The suite runs again, and says what it broke. |
-| [`08_too_easy.py`](code/08_too_easy.py) | The same eight wishes, the way customers really write. Does the score hold? |
+| [`08_too_easy.py`](code/08_too_easy.py) | The same eight wishes, the way customers really write. Does the score hold? Reads 320 saved runs from `wishes.jsonl`. With `again`, it makes new ones, in about 45 minutes. |
 | [`09_flips.py`](code/09_flips.py) | Nobody changes a line, and the build is green, red, red, green. Why? |
 | [`10_new_judge.py`](code/10_new_judge.py) | The judge gets replaced by another model. Same runs, same rubric, another score. |
 | [`11_tiers.py`](code/11_tiers.py) | What does the suite cost for a day with 30 commits? And if most of them get less? |

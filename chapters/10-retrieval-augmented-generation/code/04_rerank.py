@@ -45,8 +45,9 @@ if __name__ == "__main__":
     asked = embed([q[1] for q in QUESTIONS], "query")
     before, after, seconds = [], [], 0
     for question, vector in zip(QUESTIONS, asked):
-        short = search["fuse"](search["ranked"](list(vectors @ vector)),
-                               search["ranked"](search["bm25"](question[1], texts)))
+        short = search["fuse"](
+            search["ranked"](list(vectors @ vector)),
+            search["ranked"](search["bm25"](question[1], texts)))[:10]
         before.append(place([ids[i] for i in short], question))
         start = time.perf_counter()
         order = rerank(question[1], short, texts)

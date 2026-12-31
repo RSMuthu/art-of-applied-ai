@@ -4,7 +4,7 @@ Chapter 10's assistant answers questions about the handbook. This project puts c
 
 ```bash
 cd chapters/23-ai-safety/project
-uv run python -m safety_layer "From which day do I need a doctor's note?"
+uv run python -m safety_layer "How many vacation days do I have?"
 uv run python -m safety_layer --exam
 ```
 
