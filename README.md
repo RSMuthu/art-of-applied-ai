@@ -107,7 +107,7 @@ make test-llm   # calls the local model
 
 News about the book and corrections to its text are listed here. There are none so far.
 
-The printed book shows links as numbers. [`links/first-edition`](links/first-edition/README.md) has them all, by chapter.
+The printed book shows links as numbers. [`links/first-edition`](links/first-edition/README.md) has them all, by chapter. The code that it quotes has the tag `first-edition`, so `git checkout first-edition` gives you the lines that you see on the page.
 
 If a snippet doesn't run, or a page is wrong, open an [issue](https://github.com/RSMuthu/art-of-applied-ai/issues) with the name of the file and the error, or with the number of the page. The book quotes these files by line, so read [AGENTS.md](AGENTS.md) before you send a change.
 

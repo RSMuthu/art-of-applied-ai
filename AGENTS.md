@@ -38,5 +38,5 @@ Code never names a model without a variable. Write the default into the code, as
 - Mark deliberate shortcuts with `# ponytail:`, and name the limit and the way out: `# ponytail: in-memory list, swap for Qdrant past ~100k chunks`.
 - Never simplify away input validation, the handling of secrets, or security controls. Readers copy this code into production.
 - Each piece of logic that could break has a small test. Tests that need Ollama are marked `@pytest.mark.llm`.
-- The numbers in `links/` are printed in the book. Correct a title or an address there, and never a number.
+- The numbers in `links/` are printed in the book. Correct a title or an address there, and never a number. The tag `first-edition` marks the code that the printed book quotes, so it stays where it is.
 - Never commit `.env`, downloaded datasets or model weights.
